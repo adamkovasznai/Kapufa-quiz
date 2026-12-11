@@ -215,3 +215,7 @@ input.bad{border-color:var(--er)!important;animation:shake .25s}
 .chat{display:flex;flex-direction:column;gap:8px;min-height:40vh}
 .bub{max-width:80%;align-self:flex-start;background:var(--sf2);border:1px solid var(--ln);border-radius:var(--r);padding:8px 12px}.bub p{margin:0;white-space:pre-wrap;word-break:break-word}.bub small{display:block;color:var(--mu);font-size:11px;margin-top:2px}
 .bub.mine{align-self:flex-end;background:var(--okbg);border-color:var(--ok)}
+/* saját bajnokság */
+.feed li:has(.lgrow){padding:0}
+.lgrow{display:flex;justify-content:space-between;gap:10px;width:100%;padding:12px 0;text-decoration:none;text-align:left;font-weight:400}
+.lgrow .fr{text-align:right;white-space:nowrap}

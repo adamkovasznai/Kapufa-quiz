@@ -87,8 +87,15 @@ export function makeBackend() {
         const { data } = await sb.from('players').select('*').eq('id', cur.user.id).maybeSingle();
         old = (data as Row) || null;
       }
+      // a névtelen játékos saját bajnokságai: belépés után a fiókkal is csatlakozunk hozzájuk
+      let codes: string[] = [];
+      if (cur.user?.is_anonymous) {
+        const { data: lg } = await sb.from('leagues').select('code');
+        codes = ((lg as { code: string }[]) || []).map((x) => x.code);
+      }
       const { data, error } = await sb.auth.signInWithPassword({ email, password });
       if (error) throw error;
+      for (const c of codes) await sb.rpc('join_league', { p_code: c }).then(() => {}, () => {});
       const id = data.user.id;
       uidP = Promise.resolve(id);
       if (old && old.id !== id) {
@@ -128,8 +135,46 @@ export function makeBackend() {
     },
   };
 
+  // Saját bajnokságok: a tagság és a beállítás itt van, a pontok a players.days-ből jönnek
+  type Modes = { who?: string[]; tr?: boolean };
+  const leagues = {
+    async mine() {
+      await uid();
+      const { data, error } = await sb.from('leagues').select('id, code, name, owner, modes, created_at, league_members(user_id, joined_at)').order('created_at');
+      if (error) throw error;
+      return data as { id: string; code: string; name: string; owner: string; modes: Modes; created_at: string; league_members: { user_id: string; joined_at: string }[] }[];
+    },
+    async create(name: string, modes: Modes) {
+      await uid();
+      const { data, error } = await sb.rpc('create_league', { p_name: name, p_modes: modes });
+      if (error) throw error;
+      return (Array.isArray(data) ? data[0] : data) as { id: string; code: string };
+    },
+    async preview(code: string) {
+      await uid();
+      const { data, error } = await sb.rpc('league_preview', { p_code: code });
+      if (error) throw error;
+      return ((data as unknown[]) || [])[0] as { id: string; name: string; modes: Modes; members: number; joined: boolean } | undefined;
+    },
+    async join(code: string) {
+      await uid();
+      const { data, error } = await sb.rpc('join_league', { p_code: code });
+      if (error) throw error;
+      return data as string;
+    },
+    async update(id: string, name: string, modes: Modes) {
+      const { error } = await sb.rpc('update_league', { p_id: id, p_name: name, p_modes: modes });
+      if (error) throw error;
+    },
+    async leave(id: string) {
+      const { error } = await sb.rpc('leave_league', { p_id: id });
+      if (error) throw error;
+    },
+  };
+
   return {
     async use(name: string) {
+      if (name === 'leagues') return leagues;
       if (name === 'auth') return auth;
       if (name === 'feedback') return {
         async send(r: { nick?: string; page?: string; msg: string; contact?: string }) {
