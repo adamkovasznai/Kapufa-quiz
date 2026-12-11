@@ -75,6 +75,7 @@ CL={
 CD=[('real','barca',50,'3–3'),('mu','liverpool',50,'2–2'),('milan','inter',54,'2–1 Milan'),('bayern','bvb',60,'3–1 Bayern'),('arsenal','chelsea',51,'2–2')]
 cd=[dict(id='cl_'+a+'_'+b,a=a,b=b,pa=pa,tip=tip) for a,b,pa,tip in CD]
 CLNOTE='1990–2026 közötti álomcsapatok 4-3-3-ban, csak olyan játékosokkal és edzőkkel, akik ebben az időszakban a klubnál voltak. Az összeállítás, az esély és a tipp a Kapufa véleménye; ezért van a szavazás.'
+nat+=json.load(open('/tmp/build/nat_sets.json'))  # mk_nat.py: 2000/01–2024/25 Transfermarkt-listák
 names=sorted({r['n'] for s in tr for r in s['rows']}|{n for s in tr for n in s['next']}|{r['n'] for s in nat for r in s['rows']}|{n for s in nat for n in s['next']})
 out=dict(tr=tr,nat=nat,names=names)  # a párbajokat Ádám kérésére kivettük
 json.dump(out,open('/home/user/kapufa-quiz/lib/modes-data.json','w'),ensure_ascii=False)
