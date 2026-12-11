@@ -61,8 +61,9 @@ h1{font-size:30px;font-weight:800}h2{font-size:30px;font-weight:800}h3{font-size
 input[type=text],input[type=email],input[type=password]{width:100%;height:54px;border-radius:var(--r);border:1px solid var(--bd);background:var(--sf);color:var(--tx);font:500 17px var(--f-b),sans-serif;padding:0 14px}
 input[type=text]:focus,input[type=email]:focus,input[type=password]:focus{border-color:var(--tx);outline:none;box-shadow:0 0 0 3px var(--sf2)}
 .inp{position:relative}
-.sug{position:absolute;left:0;right:0;top:82px;background:var(--sf);border:1px solid var(--tx);border-radius:var(--r);z-index:5;overflow:hidden;box-shadow:0 8px 24px rgba(0,0,0,.4)}
-.sug button{display:block;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--ln);color:var(--tx);font:500 16px var(--f-b),sans-serif;padding:12px 14px;min-height:48px;cursor:pointer}
+.irow{display:flex;gap:8px;align-items:stretch}.irow input{flex:1;min-width:0}.irow .btn{flex:0 0 auto;width:auto;padding-left:18px;padding-right:18px}
+.sug{margin-top:6px;background:var(--sf);border:1px solid var(--tx);border-radius:var(--r);overflow:hidden}
+.sug button{display:block;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--ln);color:var(--tx);font:500 16px var(--f-b),sans-serif;padding:10px 14px;min-height:44px;cursor:pointer}
 .sug button:last-child{border-bottom:0}
 .sug button:hover,.sug button:focus-visible{background:var(--sf2)}
 
