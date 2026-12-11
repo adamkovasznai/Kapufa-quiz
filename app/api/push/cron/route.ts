@@ -31,16 +31,20 @@ export async function GET(req: Request) {
   const priv = process.env.VAPID_PRIVATE_KEY, svc = process.env.SUPABASE_SERVICE_ROLE_KEY;
   if (!priv || !svc) return Response.json({ error: 'missing VAPID_PRIVATE_KEY or SUPABASE_SERVICE_ROLE_KEY' }, { status: 500 });
 
-  const kind = new URL(req.url).searchParams.get('kind') === 'evening' ? 'evening' : 'morning';
+  const q = new URL(req.url).searchParams;
+  // kind=custom: egyedi üzenet mindenkinek (csak a CRON_SECRET birtokában, kézzel indítva)
+  const custom = q.get('kind') === 'custom' ? { title: (q.get('title') || 'Kapufa').slice(0, 80), body: (q.get('body') || '').slice(0, 200), tag: 'kapufa-custom-' + Date.now() } : null;
+  const kind = q.get('kind') === 'evening' ? 'evening' : 'morning';
   const dry = new URL(req.url).searchParams.get('dry') === '1';
   webpush.setVapidDetails('https://kapufa-quiz-ysxx.vercel.app', VAPID_PUBLIC, priv);
   const sb = createClient(URL_, svc, { auth: { persistSession: false, autoRefreshToken: false } });
 
-  const { data: subs, error } = await sb.from('push_subs').select('*').eq(kind, true);
+  const base = sb.from('push_subs').select('*');
+  const { data: subs, error } = await (custom ? base : base.eq(kind, true));
   if (error) return Response.json({ error: error.message }, { status: 500 });
   let list = (subs || []) as Sub[];
 
-  if (kind === 'evening' && list.length) {
+  if (!custom && kind === 'evening' && list.length) {
     // aki ma már bármit játszott a Bajnokságban (Ki vagyok? vagy napi átigazolás-lista), az nem kap emlékeztetőt
     const today = todayBudapest();
     const ids = [...new Set(list.map((s) => s.user_id))];
@@ -49,9 +53,9 @@ export async function GET(req: Request) {
     const played = new Set((ps || []).filter((p) => Object.values((p.days || {}) as Record<string, { d?: string }>).some((v) => v && v.d === today)).map((p) => p.id));
     list = list.filter((s) => !played.has(s.user_id));
   }
-  if (dry) return Response.json({ kind, would_send: list.length });
+  if (dry) return Response.json({ kind: custom ? 'custom' : kind, would_send: list.length });
 
-  const payload = JSON.stringify({ ...MSG[kind], url: '/' });
+  const payload = JSON.stringify({ ...(custom || MSG[kind]), url: '/' });
   let sent = 0, gone = 0, failed = 0;
   const dead: string[] = [];
   await Promise.all(list.map(async (s) => {
@@ -64,5 +68,5 @@ export async function GET(req: Request) {
     }
   }));
   if (dead.length) await sb.from('push_subs').delete().in('endpoint', dead);
-  return Response.json({ kind, sent, gone, failed });
+  return Response.json({ kind: custom ? 'custom' : kind, sent, gone, failed });
 }
