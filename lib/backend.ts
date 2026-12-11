@@ -125,6 +125,13 @@ export function makeBackend() {
   return {
     async use(name: string) {
       if (name === 'auth') return auth;
+      if (name === 'feedback') return {
+        async send(r: { nick?: string; page?: string; msg: string; contact?: string }) {
+          const id = await uid();
+          const { error } = await sb.from('feedback').insert({ user_id: id, nick: r.nick ?? null, page: r.page ?? null, msg: r.msg, contact: r.contact || null, ua: typeof navigator !== 'undefined' ? navigator.userAgent.slice(0, 200) : null });
+          if (error) throw error;
+        },
+      };
       if (name === 'push') return push;
       await uid();
       if (name === 'db') return db;

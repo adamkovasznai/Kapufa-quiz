@@ -200,3 +200,6 @@ p.per{margin:0 0 8px;font-size:14px;white-space:normal}
 input[type=search]{width:100%;height:48px;border-radius:var(--r);border:1px solid var(--bd);background:var(--sf);color:var(--tx);font:500 16px var(--f-b),sans-serif;padding:0 14px}
 input[type=search]:focus{border-color:var(--tx);outline:none}
 .pklist{margin-top:4px}
+textarea{width:100%;border-radius:var(--r);border:1px solid var(--bd);background:var(--sf);color:var(--tx);font:500 16px/1.45 var(--f-b),sans-serif;padding:12px 14px;resize:vertical}
+textarea:focus{border-color:var(--tx);outline:none}
+a.lnk{color:var(--tx)}
