@@ -24,8 +24,10 @@ const MSG = {
 };
 
 export async function GET(req: Request) {
-  const secret = process.env.CRON_SECRET;
-  if (!secret || req.headers.get('authorization') !== `Bearer ${secret}`) return new Response('Unauthorized', { status: 401 });
+  const secret = (process.env.CRON_SECRET || '').trim();
+  // a hibaüzenet megmondja, hiányzik-e a változó (az értékét nem árulja el)
+  if (!secret) return new Response('Unauthorized: CRON_SECRET is not set on this deployment', { status: 401 });
+  if ((req.headers.get('authorization') || '').trim() !== `Bearer ${secret}`) return new Response('Unauthorized', { status: 401 });
   const priv = process.env.VAPID_PRIVATE_KEY, svc = process.env.SUPABASE_SERVICE_ROLE_KEY;
   if (!priv || !svc) return Response.json({ error: 'missing VAPID_PRIVATE_KEY or SUPABASE_SERVICE_ROLE_KEY' }, { status: 500 });
 
