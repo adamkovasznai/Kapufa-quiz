@@ -9,6 +9,9 @@ create table if not exists public.players (
 
 alter table public.players enable row level security;
 
+-- az újabb Supabase-projektek nem adnak automatikus táblajogot; a sorokat az alábbi RLS-szabályok szűrik
+grant select, insert, update on public.players to authenticated;
+
 drop policy if exists "players are readable by signed-in users" on public.players;
 drop policy if exists "insert own row" on public.players;
 drop policy if exists "update own row" on public.players;
