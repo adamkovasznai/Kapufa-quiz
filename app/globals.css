@@ -222,3 +222,5 @@ input.bad{border-color:var(--er)!important;animation:shake .25s}
 .bub .who{display:block;font-size:12px;color:var(--ac);margin-bottom:2px}
 .sec{margin:22px 0 10px}.sec h2{margin:0;font-size:22px}.sec p{margin:2px 0 0;color:var(--mu);font-size:14px}
 .lgi{padding:4px 0 12px;border-bottom:1px solid var(--ln);margin-bottom:12px}.lgi .meta{margin-bottom:8px}
+.btn.r{background:var(--er);border-color:var(--er);color:#fff}
+.card.warn{border-color:var(--er);margin-top:14px}

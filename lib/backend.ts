@@ -170,6 +170,10 @@ export function makeBackend() {
       const { error } = await sb.rpc('leave_league', { p_id: id });
       if (error) throw error;
     },
+    async remove(id: string) {
+      const { error } = await sb.rpc('delete_league', { p_id: id });
+      if (error) throw error;
+    },
   };
 
   return {

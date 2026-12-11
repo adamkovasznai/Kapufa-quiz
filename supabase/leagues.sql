@@ -123,3 +123,13 @@ grant execute on function public.league_preview(text) to authenticated;
 grant execute on function public.join_league(text) to authenticated;
 grant execute on function public.leave_league(uuid) to authenticated;
 grant execute on function public.update_league(uuid, text, jsonb) to authenticated;
+
+-- bajnokság törlése (csak a létrehozó); a tagságok a cascade miatt törlődnek, a pontok a players.days-ben maradnak
+create or replace function public.delete_league(p_id uuid)
+returns void language plpgsql security definer set search_path = public as $$
+begin
+  delete from public.leagues where id = p_id and owner = auth.uid();
+  if not found then raise exception 'not owner'; end if;
+end $$;
+revoke all on function public.delete_league(uuid) from public, anon;
+grant execute on function public.delete_league(uuid) to authenticated;
