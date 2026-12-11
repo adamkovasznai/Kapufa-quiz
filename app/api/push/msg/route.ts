@@ -19,7 +19,8 @@ export async function POST(req: Request) {
   try { id = Number((await req.json()).id); } catch { /* üres törzs */ }
   if (!id) return new Response('Bad request', { status: 400 });
 
-  const { data: m } = await sb.from('messages').select('id, from_id, to_id, body, created_at').eq('id', id).maybeSingle();
+  const { data: m, error: me_ } = await sb.from('messages').select('id, from_id, to_id, body, created_at').eq('id', id).maybeSingle();
+  if (me_) return Response.json({ error: 'db', code: me_.code }, { status: 500 });
   if (!m || m.from_id !== u.user.id) return new Response('Not found', { status: 404 });
   if (Date.now() - new Date(m.created_at).getTime() > 2 * 60 * 1000) return Response.json({ sent: 0, old: true });
 
