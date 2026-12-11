@@ -175,3 +175,5 @@ mark{background:var(--ac);color:var(--dk);border-radius:2px;padding:0 4px;font-w
 .btn.mcer{background:var(--erbg);color:var(--er);border:1px solid var(--er)}
 .btn:disabled.o{opacity:.6}
 .msg+.inp{margin-top:12px}
+.per{color:var(--ac);font-weight:600;white-space:nowrap}
+p.per{margin:0 0 8px;font-size:14px;white-space:normal}
