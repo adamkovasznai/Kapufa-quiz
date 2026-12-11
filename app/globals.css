@@ -3,18 +3,20 @@
    egymás alatti, keretes válaszcsempék; lent zöld/piros visszajelző sáv + széles gomb.
    Ádám kérése: csak enyhe (4px) lekerekítés, ne legyen "AI-os" buborék. */
 :root{color-scheme:dark;
-  --bg:#0E1726;--sf:#172338;--sf2:#1E2D47;--ln:#2A3A57;--bd:#4B5D7A;
-  --tx:#F3F0E8;--mu:#94A3B8;--dk:#0E1726;
-  --ok:#22C55E;--okbg:#14361F;--er:#F87171;--erbg:#3B1820;--ac:#FACC15;--acbg:#3A3413;
-  --pitch:#22C55E;--r:4px}
+  /* „Játékvezető” paletta, visszafogva (Ádám: túl színes): sötét gyep, krém, a szín csak jelentést hordoz
+     (zöld = talált, sárga lap = segítség/joker, piros lap = hiba) */
+  --bg:#0D1611;--sf:#14211A;--sf2:#1B2B22;--ln:#2C4034;--bd:#6F8A77;
+  --tx:#EEF1E6;--mu:#A3B3A6;--dk:#0D1611;
+  --ok:#5DB97C;--okbg:#17301F;--er:#E5676A;--erbg:#33191B;--ac:#E2BC45;--acbg:#2A2715;
+  --pitch:#5DB97C;--r:4px}
 *{box-sizing:border-box;min-width:0}
-html,body{margin:0;background:radial-gradient(120% 50% at 50% -10%,#1d3357 0%,var(--bg) 60%) fixed var(--bg);color:var(--tx);font:16px/1.5 var(--f-b),system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+html,body{margin:0;background:radial-gradient(120% 50% at 50% -10%,#16271D 0%,var(--bg) 60%) fixed var(--bg);color:var(--tx);font:16px/1.5 var(--f-b),system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
 .app{max-width:520px;margin:0 auto;padding:12px 18px 48px;min-height:100vh}
 h1,h2,h3,.dsp{font-family:var(--f-d),var(--f-b),sans-serif;margin:0;line-height:1.05;letter-spacing:.005em}
 h1{font-size:30px;font-weight:800}h2{font-size:30px;font-weight:800}h3{font-size:21px;font-weight:700}
 
 /* fejléc */
-.top{display:flex;align-items:center;gap:8px;min-height:56px;margin:0 -4px 14px;position:sticky;top:0;z-index:4;background:rgba(14,23,38,.92);backdrop-filter:blur(6px)}
+.top{display:flex;align-items:center;gap:8px;min-height:56px;margin:0 -4px 14px;position:sticky;top:0;z-index:4;background:rgba(13,22,17,.94);backdrop-filter:blur(6px)}
 .top h2{font-size:24px;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .top .sp{flex:1}
 .top .back.acc{color:var(--mu);display:grid;place-items:center;position:relative}
@@ -36,31 +38,31 @@ h1{font-size:30px;font-weight:800}h2{font-size:30px;font-weight:800}h3{font-size
 .mode:disabled{opacity:.55;cursor:wait}
 .mode::after{content:"→";position:absolute;right:18px;top:50%;transform:translateY(-50%);font-size:20px;color:var(--mu)}
 .mode h2{font-size:26px;padding-right:28px}
-.mode .tag{display:inline-block;font:700 11px var(--f-b),sans-serif;text-transform:uppercase;letter-spacing:.1em;color:var(--ac);background:var(--acbg);border-radius:var(--r);padding:3px 8px;margin-bottom:8px}
-.mode .tag.g{background:var(--okbg);color:var(--ok)}
+.mode .tag{display:inline-block;font:700 11px var(--f-b),sans-serif;text-transform:uppercase;letter-spacing:.1em;color:var(--mu);background:transparent;border:1px solid var(--ln);border-radius:var(--r);padding:3px 8px;margin-bottom:8px}
+.mode .tag.g{background:transparent;color:var(--mu)}
 .mode p{margin:6px 0 0;color:var(--mu);padding-right:28px}
 .mode.set{border-left:5px solid var(--a)}
 .mode.big{padding:26px 20px;min-height:150px}
 .mode.big h2{font-size:38px}
 
 /* gombok */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 20px;border-radius:var(--r);border:1px solid var(--tx);font:600 16px var(--f-b),sans-serif;cursor:pointer;background:var(--ok);color:var(--dk);border-color:var(--ok)}
-.btn:hover{background:#34d36d}
-.btn.y{background:var(--ac);border-color:var(--ac);color:var(--dk)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 20px;border-radius:var(--r);border:1px solid var(--tx);font:600 16px var(--f-b),sans-serif;cursor:pointer;background:var(--tx);color:var(--dk);border-color:var(--tx)}
+.btn:hover{background:#fff}
+.btn.y{background:var(--tx);border-color:var(--tx);color:var(--dk)}
 .btn.o{background:var(--sf);color:var(--tx);border-color:var(--bd)}
 .btn.o:hover{border-color:var(--tx);background:var(--sf)}
 .btn.w{width:100%}
 .btn.sm{min-height:40px;padding:0 12px;font-size:14px}
 .btn:disabled{opacity:.4;cursor:default}
-:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+:focus-visible{outline:3px solid var(--tx);outline-offset:2px}
 .row{display:flex;gap:10px;flex-wrap:wrap}.row>*{flex:1}
 
 /* bevitel */
 input[type=text],input[type=email],input[type=password]{width:100%;height:54px;border-radius:var(--r);border:1px solid var(--bd);background:var(--sf);color:var(--tx);font:500 17px var(--f-b),sans-serif;padding:0 14px}
-input[type=text]:focus,input[type=email]:focus,input[type=password]:focus{border-color:var(--tx);outline:none;box-shadow:0 0 0 3px var(--acbg)}
+input[type=text]:focus,input[type=email]:focus,input[type=password]:focus{border-color:var(--tx);outline:none;box-shadow:0 0 0 3px var(--sf2)}
 .inp{position:relative}
 .sug{position:absolute;left:0;right:0;top:82px;background:var(--sf);border:1px solid var(--tx);border-radius:var(--r);z-index:5;overflow:hidden;box-shadow:0 8px 24px rgba(0,0,0,.4)}
-.sug button{display:block;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--ln);color:var(--tx);font:500 16px var(--f-b),sans-serif;padding:12px 14px;min-height:46px;cursor:pointer}
+.sug button{display:block;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--ln);color:var(--tx);font:500 16px var(--f-b),sans-serif;padding:12px 14px;min-height:48px;cursor:pointer}
 .sug button:last-child{border-bottom:0}
 .sug button:hover,.sug button:focus-visible{background:var(--sf2)}
 
@@ -75,14 +77,14 @@ input[type=text]:focus,input[type=email]:focus,input[type=password]:focus{border
 
 /* haladásjelző */
 .pips{display:flex;gap:4px;margin:8px 0 18px}.pips i{flex:1;height:6px;border-radius:var(--r);background:var(--ln)}
-.pips i.on{background:var(--ac)}.pips i.ok{background:var(--ok)}.pips i.er{background:var(--er)}
+.pips i.on{background:var(--tx)}.pips i.ok{background:var(--ok)}.pips i.er{background:var(--er)}
 .meta{display:flex;justify-content:space-between;align-items:baseline;color:var(--mu);font-size:14px;font-weight:500}
 
 /* nyomok */
 .clues{list-style:none;padding:0;margin:14px 0 18px;counter-reset:c}
 .clues li{background:var(--sf);border:1px solid var(--ln);border-radius:var(--r);padding:16px 16px 16px 54px;margin:8px 0;position:relative;font-size:17px;line-height:1.45;animation:in .3s ease both}
-.clues li:last-child{border-color:var(--ac)}
-.clues li b{position:absolute;left:14px;top:14px;width:28px;height:28px;border-radius:var(--r);background:var(--ac);color:var(--dk);display:grid;place-items:center;font:800 17px var(--f-d),sans-serif}
+.clues li:last-child{border-color:var(--bd)}
+.clues li b{position:absolute;left:14px;top:14px;width:28px;height:28px;border-radius:var(--r);background:var(--sf2);border:1px solid var(--ln);color:var(--tx);display:grid;place-items:center;font:800 17px var(--f-d),sans-serif}
 @keyframes in{from{opacity:0;transform:translateY(6px)}}
 .pts{font:800 56px/1 var(--f-d),sans-serif;color:var(--tx)}
 .score{font:800 80px/1 var(--f-d),sans-serif}
@@ -101,13 +103,13 @@ input[type=text]:focus,input[type=email]:focus,input[type=password]:focus{border
 .slots li.gave{background:var(--sf2)}
 .hid{color:var(--bd);letter-spacing:.2em}
 table{width:100%;border-collapse:collapse}th,td{padding:12px 6px;text-align:left;border-bottom:1px solid var(--ln)}th{color:var(--mu);font-weight:500;font-size:13px;text-transform:uppercase;letter-spacing:.06em}td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
-tr.me td{font-weight:700;background:var(--acbg)}
+tr.me td{font-weight:700;background:var(--sf2)}
 .tabs{display:flex;gap:0;margin:10px 0;border:1px solid var(--bd);border-radius:var(--r);overflow:hidden}
 .tabs button{flex:1;min-height:42px;border:0;border-left:1px solid var(--bd);background:var(--sf);color:var(--tx);font:600 14px var(--f-b),sans-serif;cursor:pointer}
 .tabs button:first-child{border-left:0}
 .tabs button[aria-pressed=true]{background:var(--tx);color:var(--dk)}
 .note{color:var(--mu);font-size:13px;margin-top:14px}
-.flag{color:var(--ac);font-size:12px;display:block}
+.flag{color:var(--mu);font-size:12px;display:block}
 .cnt{display:flex;gap:16px;color:var(--mu);font-size:14px;margin:4px 0 12px}.cnt b{color:var(--tx)}
 
 /* joker, eredménykártya */
@@ -171,9 +173,21 @@ mark{background:var(--ac);color:var(--dk);border-radius:2px;padding:0 4px;font-w
 .duo.on{background:var(--okbg);border-color:var(--ok)}
 .btn.o.on{background:var(--tx);color:var(--dk);border-color:var(--tx)}
 .bench>div{font-size:13px;color:var(--mu);padding:8px 10px;background:var(--sf2);border-radius:var(--r)}
-.btn.mcok{background:var(--okbg);color:var(--ok);border:1px solid var(--ok)}
+.btn.mcok{background:var(--okbg);color:var(--tx);border:2px solid var(--ok)}
+.btn.mcok::before{content:"✓";color:var(--ok);font-weight:800}
+.btn.mcer::before{content:"✕";color:var(--er);font-weight:800}
+.btn.mcok:disabled,.btn.mcer:disabled{opacity:1}
 .btn.mcer{background:var(--erbg);color:var(--er);border:1px solid var(--er)}
-.btn:disabled.o{opacity:.6}
+.btn:disabled.o{opacity:.45}
 .msg+.inp{margin-top:12px}
-.per{color:var(--ac);font-weight:600;white-space:nowrap}
+.per{color:var(--tx);font-weight:600;white-space:nowrap}
 p.per{margin:0 0 8px;font-size:14px;white-space:normal}
+
+/* fejléc: logó = főoldal, súgó (?) */
+.logo{background:none;border:0;color:var(--tx);cursor:pointer;padding:0;text-align:left}
+.top .back.hlp{font:700 18px var(--f-b),sans-serif;color:var(--mu)}
+.top .back.hlp[aria-pressed=true]{color:var(--dk);background:var(--ac)}
+.rules{border-left:4px solid var(--ac);font-size:15px}
+.rules p{margin:6px 0 0}
+.intro{font-size:17px;margin:4px 0 0;color:var(--tx)}
+.chip{background:var(--acbg)}
