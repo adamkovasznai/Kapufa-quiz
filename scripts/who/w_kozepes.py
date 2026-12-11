@@ -1,212 +1,247 @@
 W=[
-('Thiago Silva','🇧🇷','brazil','középhátvéd',[2000,2010,2020],[
+('Thiago Silva','🇧🇷','brazil','középhátvéd',[2000, 2010, 2020],[
  'Fiatalon Oroszországban, a Gyinamo Moszkvában tuberkulózissal hónapokig kórházban feküdtem.',
- 'A Portónál is szerződésem volt, de ott egy tétmeccsen sem léptem pályára.',
- 'A Milanból 2012-ben Párizsba igazoltam, ott nyolc évig voltam csapatkapitány.',
+ 'Fiatalon a Porto tartalékcsapatában játszottam, 2026-ban visszatértem oda, és bajnok lettem.',
+ 'A Milanból 2012-ben Párizsba igazoltam, ott lettem a klub leghosszabb ideig szolgáló csapatkapitánya.',
  '36 évesen BL-t nyertem egy londoni klubbal.',
- 'Brazil középhátvéd vagyok, a pályafutásom végén visszatértem a Fluminenséhez.']),
-('Marcelo','🇧🇷','brazil','balhátvéd',[2000,2010,2020],[
- 'Gyerekként futsaloztam Rio de Janeiróban, a nagyapám vitt edzésekre.',
+ 'Brazil középhátvéd vagyok, a Chelsea után hazatértem a Fluminenséhez.',
+]),
+('Marcelo','🇧🇷','brazil','balhátvéd',[2000, 2010, 2020],[
+ 'Gyerekként futsaloztam Rio de Janeiróban, a nagyapám beszélt rá, hogy folytassam a focit.',
  'A Fluminenséből 18 évesen igazoltam Európába, 2007 januárjában.',
- 'Roberto Carlos utódjaként érkeztem a balhátvéd posztra.',
+ 'Érkezésemkor Roberto Carlos utódjának tartottak a balhátvéd poszton.',
  'Ötször nyertem BL-t, a 2014-es döntőben gólt is lőttem.',
- 'Brazil balhátvéd vagyok, a Real Madrid csapatkapitánya is voltam.']),
-('Dani Alves','🇧🇷','brazil','jobbhátvéd',[2000,2010,2020],[
- 'Juazeiróban nőttem fel, a mezőgazdasági munkában segítettem apámnak.',
+ 'Brazil balhátvéd vagyok, a Real Madrid csapatkapitánya is voltam.',
+]),
+('Dani Alves','🇧🇷','brazil','jobbhátvéd',[2000, 2010, 2020],[
+ 'Juazeiróban születtem, földműves apa gyermekeként.',
  'Spanyolországba a Sevillához igazoltam, ott kétszer nyertem UEFA-kupát.',
- 'Egy meccsen egy pályára dobott banánt felvettem és megettem, mielőtt szögletet rúgtam.',
+ 'Egy meccsen felvettem és megettem egy pályára dobott banánt.',
  'Az egyik legtöbb trófeát nyert futballista vagyok, Barcelonában háromszor lettem BL-győztes.',
- 'Brazil jobbhátvéd vagyok, játszottam a Juventusban és a PSG-ben is.']),
-('Casemiro','🇧🇷','brazil','védekező középpályás',[2010,2020],[
- 'São José dos Campos szegény negyedében nőttem fel.',
+ 'Brazil jobbhátvéd vagyok, játszottam a Juventusban és a PSG-ben is.',
+]),
+('Casemiro','🇧🇷','brazil','védekező középpályás',[2010, 2020],[
+ 'São José dos Campos városában születtem.',
  'Kölcsönben egy idényt a Portóban játszottam.',
  'A São Paulóból 2013-ban érkeztem Spanyolországba, először a B csapatba.',
  'Ötször nyertem BL-t a madridi klubommal.',
- 'Brazil védekező középpályás vagyok, 2022-ben a Manchester Unitedhez igazoltam.']),
-('Ivan Rakitić','🇭🇷','horvát','középpályás',[2000,2010,2020],[
+ 'Brazil védekező középpályás vagyok, 2022-ben a Manchester Unitedhez igazoltam.',
+]),
+('Ivan Rakitić','🇭🇷','horvát','középpályás',[2000, 2010, 2020],[
  'Svájcban születtem, és a svájci utánpótlás-válogatottban is játszottam.',
  'Németországban a Schalkében is szerepeltem.',
  'Sevillában csapatkapitányként Európa-ligát nyertem 2014-ben.',
  'A 2015-ös BL-döntőben én lőttem az első gólt a Juventus ellen.',
- 'Horvát középpályás vagyok, a Barcelonával BL-t nyertem, a 2018-as vb-n ezüstérmes lettem.']),
-('Riyad Mahrez','🇩🇿','algériai','szélső',[2010,2020],[
- 'Franciaországban, Sarcelles-ben nőttem fel, az amatőr Quimperben kezdtem.',
+ 'Horvát középpályás vagyok, a Barcelonával BL-t nyertem, a 2018-as vb-n ezüstérmes lettem.',
+]),
+('Riyad Mahrez','🇩🇿','algériai','szélső',[2010, 2020],[
+ 'Franciaországban, Sarcelles-ben nőttem fel, a Quimperben lettem profi.',
  'A Le Havre-ból kevesebb mint félmillió fontért igazoltam Angliába.',
  '2016-ban a PFA az év játékosának választott, és szenzációs bajnoki címet nyertünk.',
  'Manchesterben triplázó csapat tagja voltam 2023-ban.',
- 'Algériai szélső vagyok, 2019-ben Afrikai Nemzetek Kupáját nyertem, 2023-ban Szaúd-Arábiába igazoltam.']),
-('Sadio Mané','🇸🇳','szenegáli','szélső',[2010,2020],[
- 'Bambalinban születtem, otthonról szöktem el, hogy Dakarban próbajátékra menjek.',
+ 'Algériai szélső vagyok, 2019-ben Afrikai Nemzetek Kupáját nyertem, 2023-ban Szaúd-Arábiába igazoltam.',
+]),
+('Sadio Mané','🇸🇳','szenegáli','szélső',[2010, 2020],[
+ 'Bambaliban születtem, 15 évesen megszöktem otthonról, hogy Dakarban focista legyek.',
  'Európában a Metzben kezdtem, aztán a Red Bull Salzburgban lettem gólerős.',
  'A Premier League leggyorsabb mesterhármasát szereztem: 2 perc 56 másodperc alatt.',
- '2022-ben Afrikai Nemzetek Kupáját nyertem, a döntőben én lőttem a győztes tizenegyest.',
- 'Szenegáli támadó vagyok, a Liverpoollal BL-t nyertem, játszottam a Bayernben is.']),
-('Roberto Firmino','🇧🇷','brazil','csatár',[2010,2020],[
+ 'Megnyertem az Afrikai Nemzetek Kupáját, a döntőben én lőttem a győztes tizenegyest.',
+ 'Szenegáli támadó vagyok, a Liverpoollal BL-t nyertem, játszottam a Bayernben is.',
+]),
+('Roberto Firmino','🇧🇷','brazil','csatár',[2010, 2020],[
  'Maceióban nőttem fel, a Figueirense csapatában lettem profi.',
  'Németországban a Hoffenheimben játszottam négy és fél évet.',
  'Hamis kilencesként a „no-look” befejezéseimről lettem híres.',
  'Csapatommal 30 év után nyertünk angol bajnokságot.',
- 'Brazil csatár vagyok, a Liverpool után Szaúd-Arábiában, az Al-Ahliban játszottam.']),
-('Jamie Vardy','🏴󠁧󠁢󠁥󠁮󠁧󠁿','angol','csatár',[2010,2020],[
- 'Fiatalon gyári munkásként dolgoztam, miközben nyolcadosztályú csapatban játszottam.',
+ 'Brazil csatár vagyok, a Liverpool után Szaúd-Arábiában, az Al-Ahliban játszottam.',
+]),
+('Jamie Vardy','🏴\U000e0067\U000e0062\U000e0065\U000e006e\U000e0067\U000e007f','angol','csatár',[2010, 2020],[
+ 'Fiatalon orvosi síneket gyártó technikusként dolgoztam, miközben amatőr csapatban játszottam.',
  'A Fleetwood Townból igazoltam a jelenlegi klubomhoz egymillió fontért.',
  '11 egymást követő Premier League-meccsen betaláltam, ez rekord.',
  '2016-ban szenzációs bajnoki címet nyertem a csapatommal.',
- 'Angol csatár vagyok, a Leicester City legendája, 2025-ben az olasz Cremonesébe igazoltam.']),
-('Christian Eriksen','🇩🇰','dán','középpályás',[2010,2020],[
+ 'Angol csatár vagyok, a Leicester City legendája, 2025-ben az olasz Cremonesébe igazoltam.',
+]),
+('Christian Eriksen','🇩🇰','dán','középpályás',[2010, 2020],[
  'Middelfartban születtem, Hollandiában, az Ajaxban lettem profi.',
  'Londonban a Tottenhamben lettem sztár.',
  'Az Interrel olasz bajnok lettem 2021-ben.',
  'A 2020-as Eb-n Finnország ellen a pályán szívleállást kaptam, és túléltem.',
- 'Dán középpályás vagyok, beültetett defibrillátorral tértem vissza, és a Manchester Unitedben is játszottam.']),
-('İlkay Gündoğan','🇩🇪','német','középpályás',[2000,2010,2020],[
+ 'Dán középpályás vagyok, beültetett defibrillátorral tértem vissza, és a Manchester Unitedben is játszottam.',
+]),
+('İlkay Gündoğan','🇩🇪','német','középpályás',[2000, 2010, 2020],[
  'Gelsenkirchenben születtem, török szülők gyermekeként.',
  'A Nürnbergben lettem Bundesliga-játékos.',
  'A 2013-as BL-döntőben tizenegyesből gólt lőttem a Bayernnek.',
  'Csapatkapitányként triplázott a csapatom 2023-ban, az FA-kupa-döntőben duplát lőttem.',
- 'Német középpályás vagyok, Dortmund és Manchester City után a Barcelonában is játszottam.']),
-('Pierre-Emerick Aubameyang','🇬🇦','gaboni','csatár',[2000,2010,2020],[
+ 'Német középpályás vagyok, Dortmund és Manchester City után a Barcelonában is játszottam.',
+]),
+('Pierre-Emerick Aubameyang','🇬🇦','gaboni','csatár',[2000, 2010, 2020],[
  'Franciaországban születtem, az apám gaboni válogatott volt.',
  'A Milan utánpótlásában nevelkedtem, de ott egy tétmeccsen sem játszottam.',
  'Saint-Étienne-ből Dortmundba igazoltam, ott Bundesliga-gólkirály lettem.',
  'Londonban FA-kupát nyertem, a döntőben kétszer betaláltam.',
- 'Gaboni csatár vagyok, a Dortmund és az Arsenal sztárja, maszkos gólörömeimről is ismert.']),
-('Alexis Sánchez','🇨🇱','chilei','támadó',[2000,2010,2020],[
- 'Tocopillában nőttem fel, gyerekként autókat mostam pénzért.',
- 'Az Udinesében lettem európai sztár.',
+ 'Gaboni csatár vagyok, a Dortmund és az Arsenal sztárja, maszkos gólörömeimről is ismert.',
+]),
+('Alexis Sánchez','🇨🇱','chilei','támadó',[2000, 2010, 2020],[
+ 'Tocopillában születtem, Chile északi részén.',
+ 'Az Udinesében egy meccsen négy gólt lőttem a Palermónak.',
  'A Barcelonában 2011 és 2014 között játszottam.',
  'A chilei válogatott örökös gólrekordere vagyok, két Copa Américát nyertem.',
- 'Chilei támadó vagyok, az Arsenalban és a Manchester Unitedben is játszottam.']),
-('James Rodríguez','🇨🇴','kolumbiai','támadó középpályás',[2000,2010,2020],[
- 'Cúcutában születtem, Argentínában, a Banfieldben lettem profi.',
+ 'Chilei támadó vagyok, az Arsenalban és a Manchester Unitedben is játszottam.',
+]),
+('James Rodríguez','🇨🇴','kolumbiai','támadó középpályás',[2000, 2010, 2020],[
+ 'Cúcutában születtem, az Envigadóban lettem profi, aztán Argentínában, a Banfieldben játszottam.',
  'A Portóval Európa-ligát nyertem, aztán a Monacóba igazoltam.',
  'A 2014-es vb-n Uruguay ellen lőtt mellel levett, kapásból lőtt gólomért Puskás-díjat kaptam.',
  'A 2014-es vb gólkirálya lettem hat góllal.',
- 'Kolumbiai támadó középpályás vagyok, a Real Madridban és a Bayernben is játszottam.']),
-('Jan Oblak','🇸🇮','szlovén','kapus',[2010,2020],[
+ 'Kolumbiai támadó középpályás vagyok, a Real Madridban és a Bayernben is játszottam.',
+]),
+('Jan Oblak','🇸🇮','szlovén','kapus',[2010, 2020],[
  'Škofja Lokában születtem, a nővérem kosárlabdázó.',
  'Portugáliában a Benficánál kezdtem, sok kölcsönjátékkal.',
  '2014-ben a spanyol kapusok rekordjáért igazoltam Madridba.',
- 'Ötször nyertem a Zamora-trófeát, a La Liga legkevesebb gólt kapó kapusaként.',
- 'Szlovén kapus vagyok, az Atlético Madrid kapuját védem.']),
-('David de Gea','🇪🇸','spanyol','kapus',[2000,2010,2020],[
+ 'Rekordot jelentő hat alkalommal nyertem el a Zamora-trófeát.',
+ 'Szlovén kapus vagyok, az Atlético Madrid kapuját védem.',
+]),
+('David de Gea','🇪🇸','spanyol','kapus',[2000, 2010, 2020],[
  'Madridban születtem, az Atlético Madridban lettem profi.',
  'Az Atléticóval Európa-ligát nyertem 2010-ben.',
  'Tizenkét évet védtem Manchesterben, négyszer választottak a klub év játékosának.',
  'Egy évet csapat nélkül töltöttem, aztán Olaszországba igazoltam.',
- 'Spanyol kapus vagyok, a Manchester United után a Fiorentina kapuját védtem.']),
-('Diego Costa','🇪🇸','spanyol','csatár',[2000,2010,2020],[
- 'Brazíliában, Lagartóban születtem, 16 éves koromig nem játszottam szervezett csapatban.',
+ 'Spanyol kapus vagyok, a Manchester United után a Fiorentina kapuját védtem.',
+]),
+('Diego Costa','🇪🇸','spanyol','csatár',[2000, 2010, 2020],[
+ 'Brazíliában, Lagartóban születtem, 15 évesen költöztem São Paulóba focizni.',
  'Portugáliában, a Bragában és a Penafielben is játszottam, és hosszú kölcsönsorozaton voltam.',
  'Brazil válogatott mérkőzésen is játszottam, aztán a spanyol válogatottat választottam.',
  'Az Atléticóval bajnok lettem 2014-ben, a Chelsea-vel kétszer.',
- 'Brazil születésű spanyol csatár vagyok, harcias stílusomról ismertek.']),
-('Philippe Coutinho','🇧🇷','brazil','támadó középpályás',[2000,2010,2020],[
+ 'Brazil születésű spanyol csatár vagyok, harcias stílusomról ismertek.',
+]),
+('Philippe Coutinho','🇧🇷','brazil','támadó középpályás',[2000, 2010, 2020],[
  '16 évesen már eladott a Vasco da Gama az Internek.',
  'Kölcsönben a Espanyolban is játszottam.',
- 'Liverpoolban öt évet töltöttem, mielőtt rekordösszegért Barcelonába igazoltam.',
+ 'Liverpoolban öt évet töltöttem, mielőtt több mint 100 millió fontért Barcelonába igazoltam.',
  'Kölcsönben a Bayernnel BL-t nyertem 2020-ban, a negyeddöntőben pont a Barcelonának lőttem két gólt a 8–2-n.',
- 'Brazil támadó középpályás vagyok, Aston Villa és Vasco da Gama is szerepel a pályafutásomban.']),
-('Marco Reus','🇩🇪','német','támadó',[2000,2010,2020],[
+ 'Brazil támadó középpályás vagyok, Aston Villa és Vasco da Gama is szerepel a pályafutásomban.',
+]),
+('Marco Reus','🇩🇪','német','támadó',[2000, 2010, 2020],[
  'Dortmundban születtem, de fiatalon elengedett a nevelőklubom.',
  'A Mönchengladbachban lettem a Bundesliga egyik legjobbja.',
  'Sérülés miatt kihagytam a 2014-es világbajnokságot, amit a válogatott megnyert.',
  'Kétszer nyertem Német Kupát, és a 2024-es BL-döntőben is pályára léptem.',
- 'Német támadó vagyok, a Dortmund legendája, 2024-ben a Los Angeles Galaxyhez igazoltam.']),
-('Mario Götze','🇩🇪','német','támadó középpályás',[2000,2010,2020],[
- 'Memmingenben születtem, az apám informatikaprofesszor.',
+ 'Német támadó vagyok, a Dortmund legendája, 2024-ben a Los Angeles Galaxyhez igazoltam.',
+]),
+('Mario Götze','🇩🇪','német','támadó középpályás',[2000, 2010, 2020],[
+ 'Memmingenben születtem, az apám egyetemi professzor Dortmundban.',
  'A Dortmundtól a legnagyobb riválishoz igazoltam 2013-ban.',
  'Később Hollandiában, a PSV-ben is játszottam.',
  'A 2014-es vb-döntőben csereként beállva én lőttem a győztes gólt Argentína ellen.',
- 'Német támadó középpályás vagyok, az Eintracht Frankfurttal Európa-ligát nyertem 2022-ben.']),
-('Bastian Schweinsteiger','🇩🇪','német','középpályás',[2000,2010],[
+ 'Német támadó középpályás vagyok, a PSV után 2022-ben az Eintracht Frankfurthoz igazoltam.',
+]),
+('Bastian Schweinsteiger','🇩🇪','német','középpályás',[2000, 2010],[
  'Fiatalon alpesi síversenyző is voltam, a sí és a futball között kellett választanom.',
  'A 2012-es hazai BL-döntőben kihagytam a döntő tizenegyesemet.',
  'Bajorországból Manchesterbe igazoltam, majd Chicagóban fejeztem be a pályafutásomat.',
- 'A 2014-es vb-döntőben vérző arccal is végigharcoltam a hosszabbítást.',
- 'Német középpályás vagyok, a Bayern legendája, egy szerb teniszezőnő a feleségem.']),
-('Cesc Fàbregas','🇪🇸','spanyol','középpályás',[2000,2010,2020],[
+ 'A 2014-es vb-n világbajnok lettem.',
+ 'Német középpályás vagyok, a Bayern legendája, egy szerb teniszcsillag volt a feleségem.',
+]),
+('Cesc Fàbregas','🇪🇸','spanyol','középpályás',[2000, 2010, 2020],[
  'A La Masiában Messivel és Piquével egy korosztályban játszottam.',
  '16 évesen Angliába igazoltam, és az Arsenal legfiatalabb gólszerzője lettem.',
  'A 2010-es vb-döntőben én adtam a gólpasszt Iniestának.',
  'Barcelona után a Chelsea-vel kétszer lettem angol bajnok.',
- 'Spanyol középpályás vagyok, a Monacóban és a Comóban is játszottam, utóbbinak ma az edzője vagyok.']),
-('David Silva','🇪🇸','spanyol','támadó középpályás',[2000,2010,2020],[
+ 'Spanyol középpályás vagyok, a Monacóban és a Comóban is játszottam, utóbbinak ma az edzője vagyok.',
+]),
+('David Silva','🇪🇸','spanyol','támadó középpályás',[2000, 2010, 2020],[
  'A Kanári-szigeteken, Arguineguínban születtem, az anyám japán felmenőkkel rendelkezik.',
  'Fiatalon kölcsönben az Eibarban és a Celtában is játszottam.',
  'A Valenciából igazoltam Angliába 2010-ben.',
  'Tíz év alatt négy bajnoki címet nyertem Manchesterben, a klub szobrot állított nekem.',
- 'Spanyol támadó középpályás vagyok, a Real Sociedadban fejeztem be a pályafutásomat.']),
-('Yaya Touré','🇨🇮','elefántcsontparti','középpályás',[2000,2010],[
+ 'Spanyol támadó középpályás vagyok, a Real Sociedadban fejeztem be a pályafutásomat.',
+]),
+('Yaya Touré','🇨🇮','elefántcsontparti','középpályás',[2000, 2010],[
  'Fiatalon Belgiumban, a Beverenben játszottam, a bátyám is profi futballista.',
  'Ukrajnában, a Metalurh Donyeckben és Görögországban, az Olympiakoszban is szerepeltem.',
  'A Barcelonában középhátvédként játszottam a 2009-es BL-döntőben.',
  'Négyszer választottak Afrika legjobb játékosának.',
- 'Elefántcsontparti középpályás vagyok, a Manchester City első bajnoki címének egyik főszereplője.']),
-('Carles Puyol','🇪🇸','spanyol','középhátvéd',[1990,2000,2010],[
+ 'Elefántcsontparti középpályás vagyok, a Manchester City első bajnoki címének egyik főszereplője.',
+]),
+('Carles Puyol','🇪🇸','spanyol','középhátvéd',[1990, 2000, 2010],[
  'La Pobla de Segurban nőttem fel, gyerekként kapus voltam.',
  'Egész pályafutásomat egyetlen klubban töltöttem.',
  'A 2010-es vb-elődöntőben fejjel én lőttem a győztes gólt Németország ellen.',
- 'Háromszor nyertem BL-t, 2011-ben a díjátadón átadtam a karszalagot egy betegségből visszatért csapattársamnak.',
- 'Spanyol középhátvéd vagyok, a Barcelona hosszú hajú legendás kapitánya.']),
-('Rio Ferdinand','🏴󠁧󠁢󠁥󠁮󠁧󠁿','angol','középhátvéd',[1990,2000,2010],[
+ 'Háromszor nyertem BL-t, a Barcelona kapitánya voltam 2004 és 2014 között.',
+ 'Spanyol középhátvéd vagyok, a Barcelona hosszú hajú legendás kapitánya.',
+]),
+('Rio Ferdinand','🏴\U000e0067\U000e0062\U000e0065\U000e006e\U000e0067\U000e007f','angol','középhátvéd',[1990, 2000, 2010],[
  'Peckhamben nőttem fel, fiatalon balettet is tanultam.',
  'Kölcsönben a Bournemouthban is játszottam.',
  'A West Hamből a Leedsbe, majd onnan két rekordösszegért igazoltam.',
  'Egy elmulasztott doppingteszt miatt nyolc hónapra eltiltottak.',
- 'Angol középhátvéd vagyok, a Manchester Uniteddel hat bajnoki címet és egy BL-t nyertem.']),
-('Raphaël Varane','🇫🇷','francia','középhátvéd',[2010,2020],[
+ 'Angol középhátvéd vagyok, a Manchester Uniteddel hat bajnoki címet és egy BL-t nyertem.',
+]),
+('Raphaël Varane','🇫🇷','francia','középhátvéd',[2010, 2020],[
  'Lille-ben születtem, a Lensben lettem profi.',
  '18 évesen, 2011-ben igazoltam Spanyolországba.',
  'Négyszer nyertem BL-t madridi csapatommal.',
  '2018-ban világbajnok lettem.',
- 'Francia középhátvéd vagyok, a Real Madrid és a Manchester United után a Comóban vonultam vissza.']),
-('Victor Osimhen','🇳🇬','nigériai','csatár',[2010,2020],[
+ 'Francia középhátvéd vagyok, a Real Madrid és a Manchester United után a Comóban vonultam vissza.',
+]),
+('Victor Osimhen','🇳🇬','nigériai','csatár',[2010, 2020],[
  'Lagosban nőttem fel, gyerekként vizet árultam az utcán.',
  'Az U17-es vb-n gólkirály lettem, és megnyertük a tornát.',
  'Németországban, a Wolfsburgban kezdtem, aztán Belgiumban, a Charleroiban és Franciaországban, a Lille-ben lettem gólerős.',
  '2023-ban a Napolival 33 év után olasz bajnok és gólkirály lettem.',
- 'Nigériai csatár vagyok, maszkban játszom, 2025-ben a Galatasarayhoz igazoltam.']),
-('Khvicha Kvaratskhelia','🇬🇪','grúz','szélső',[2010,2020],[
+ 'Nigériai csatár vagyok, maszkban játszom, a Napoli után a Galatasarayban folytattam.',
+]),
+('Khvicha Kvaratskhelia','🇬🇪','grúz','szélső',[2010, 2020],[
  'Tbilisziben születtem, Oroszországban a Rubin Kazanban is játszottam.',
  '2022-ben szinte ismeretlenül, a Dinamo Batumiból igazoltam Olaszországba.',
  'Első olasz idényemben bajnok lettem, és a Serie A legjobbjának választottak.',
  'A 2024-es Eb-n a válogatottammal első tornánkon a nyolcaddöntőig jutottunk.',
- 'Grúz szélső vagyok, a Napoli után 2025-ben a PSG-vel BL-t nyertem.']),
-('Ciro Immobile','🇮🇹','olasz','csatár',[2000,2010,2020],[
- 'Torre Annunziatában születtem, a Juventus utánpótlásából indultam.',
+ 'Grúz szélső vagyok, a Napoli után 2025-ben a PSG-vel BL-t nyertem.',
+]),
+('Ciro Immobile','🇮🇹','olasz','csatár',[2000, 2010, 2020],[
+ 'Torre Annunziatában születtem, 18 évesen kerültem a Juventus utánpótlásába.',
  'A Pescarában Zeman edzővel Serie B-gólkirály lettem.',
- 'Német és spanyol kalandom (Dortmund, Sevilla) kudarcba fulladt.',
+ 'Németországban a Dortmundban, Spanyolországban a Sevillában is játszottam.',
  '2020-ban 36 góllal beállítottam a Serie A egyidényes gólrekordját és Aranycipőt nyertem.',
- 'Olasz csatár vagyok, a Lazio örökös gólrekordere, 2021-ben Európa-bajnok.']),
-('Achraf Hakimi','🇲🇦','marokkói','jobbhátvéd',[2010,2020],[
+ 'Olasz csatár vagyok, a Lazio örökös gólrekordere, 2021-ben Európa-bajnok.',
+]),
+('Achraf Hakimi','🇲🇦','marokkói','jobbhátvéd',[2010, 2020],[
  'Madridban, Getafében születtem marokkói szülők gyermekeként.',
  'Kölcsönben két évet játszottam a Borussia Dortmundban.',
  'Az Interrel olasz bajnok lettem 2021-ben.',
  'A 2022-es vb-n Panenka-tizenegyessel juttattam elődöntőbe a válogatottat Spanyolország ellen.',
- 'Marokkói jobbhátvéd vagyok, a PSG-vel BL-t nyertem 2025-ben.']),
-('Federico Valverde','🇺🇾','uruguayi','középpályás',[2010,2020],[
+ 'Marokkói jobbhátvéd vagyok, a PSG-vel BL-t nyertem 2025-ben.',
+]),
+('Federico Valverde','🇺🇾','uruguayi','középpályás',[2010, 2020],[
  'Montevideóban születtem, a Peñarolban lettem profi.',
  'Kölcsönben egy évet a Deportivo La Coruñában játszottam.',
  'A 2020-as Szuperkupa-döntőben szándékos szabálytalanságért kiállítottak, de megkaptam a meccs legjobbja díjat.',
- 'A csapattársaim „Pajarito”, vagyis kismadár becenévvel illetnek.',
- 'Uruguayi középpályás vagyok, a Real Madriddal kétszer nyertem BL-t.']),
-('Rafael Leão','🇵🇹','portugál','szélső',[2010,2020],[
- 'Almadában születtem, a Sportingban lettem profi.',
+ 'Régen „Pajarito”, vagyis kismadár volt a becenevem, ma inkább „Halcón”, azaz sólyom.',
+ 'Uruguayi középpályás vagyok, a Real Madriddal kétszer nyertem BL-t.',
+]),
+('Rafael Leão','🇵🇹','portugál','szélső',[2010, 2020],[
+ 'Seixalban születtem, a Sportingban lettem profi.',
  'Egy szurkolói támadás után felbontottam a szerződésemet, és Franciaországba, a Lille-be igazoltam.',
  'Zenészként is ismert vagyok, „Way 45” néven rappelek.',
  '2022-ben a Serie A legjobb játékosának választottak, bajnokok lettünk.',
- 'Portugál szélső vagyok, a Milan 10-es mezét viselem.']),
-('Martin Ødegaard','🇳🇴','norvég','támadó középpályás',[2010,2020],[
+ 'Portugál szélső vagyok, a Milan 10-es mezében játszottam.',
+]),
+('Martin Ødegaard','🇳🇴','norvég','támadó középpályás',[2010, 2020],[
  '15 évesen a norvég válogatott legfiatalabb játékosa lettem.',
  '16 évesen Madridba igazoltam, de sokáig kölcsönben voltam Hollandiában.',
  'A Real Sociedadban lettem igazán meghatározó játékos.',
  'Londonban csapatkapitány lettem.',
- 'Norvég támadó középpályás vagyok, az Arsenal kapitánya.']),
-('Kalidou Koulibaly','🇸🇳','szenegáli','középhátvéd',[2010,2020],[
+ 'Norvég támadó középpályás vagyok, az Arsenal kapitánya.',
+]),
+('Kalidou Koulibaly','🇸🇳','szenegáli','középhátvéd',[2010, 2020],[
  'Franciaországban, Saint-Dié-des-Vosges-ban születtem, a Metzben lettem profi.',
  'Belgiumban, a Genkben is játszottam.',
  'Nápolyban nyolc évet töltöttem, a szurkolók kedvence lettem.',
- '2022-ben Afrikai Nemzetek Kupáját nyertem.',
- 'Szenegáli középhátvéd vagyok, a Chelsea után Szaúd-Arábiába, az Al-Hilalhoz igazoltam.']),
+ 'Szenegállal megnyertem az Afrikai Nemzetek Kupáját.',
+ 'Szenegáli középhátvéd vagyok, a Chelsea után Szaúd-Arábiába, az Al-Hilalhoz igazoltam.',
+]),
 ]
