@@ -108,9 +108,24 @@ export function makeBackend() {
     },
   };
 
+  // Push-feliratkozás mentése: biztonsági függvényen át, mindig a bejelentkezett játékoshoz kötve
+  type Sub = { endpoint?: string; keys?: { p256dh?: string; auth?: string } };
+  const push = {
+    async save(s: Sub, prefs: { m?: boolean; e?: boolean }) {
+      await uid();
+      const { error } = await sb.rpc('save_push_sub', { p_endpoint: s.endpoint, p_p256dh: s.keys?.p256dh, p_auth: s.keys?.auth, p_morning: prefs.m !== false, p_evening: prefs.e !== false });
+      if (error) throw error;
+    },
+    async remove(endpoint: string) {
+      const { error } = await sb.rpc('delete_push_sub', { p_endpoint: endpoint });
+      if (error) throw error;
+    },
+  };
+
   return {
     async use(name: string) {
       if (name === 'auth') return auth;
+      if (name === 'push') return push;
       await uid();
       if (name === 'db') return db;
       if (name === 'user') return { id: uid };

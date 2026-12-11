@@ -17,6 +17,14 @@ Next.js (PWA) + Supabase, Vercelen fut.
 
 Ha a Supabase nem érhető el, az app offline módban indul: játszani lehet, a tabella nem elérhető.
 
+## Push értesítés a napi fordulóról
+
+- Supabase SQL Editorban futtasd a `supabase/push.sql` tartalmát (tábla + 2 függvény).
+- Vercel env (titkok, nincsenek a repóban): `VAPID_PRIVATE_KEY`, `SUPABASE_SERVICE_ROLE_KEY`, `CRON_SECRET`. A nyilvános VAPID-kulcs a `lib/push.js`-ben van (`NEXT_PUBLIC_VAPID_PUBLIC_KEY`-jel felülírható).
+- Időzítés (`vercel.json`, UTC): reggel 7:00 UTC (= 8:00 Budapest télen, 9:00 nyáron) „Itt a mai forduló”, este 18:00 UTC (= 19:00 / 20:00) emlékeztető annak, aki ma még nem játszott. Hobby csomagon a Vercel az órán belül bármikor indíthatja.
+- iPhone-on csak főképernyőre tett appban működik (iOS 16.4+). Bekapcsolás: Fiók → Értesítések.
+- Kézi próba: `curl -H "Authorization: Bearer $CRON_SECRET" "https://kapufa-quiz-ysxx.vercel.app/api/push/cron?kind=morning&dry=1"` (a `dry=1` nem küld, csak megszámolja).
+
 ## Felépítés
 
 - `lib/engine.js` – a játék motorja (a Claude-os pilotból átemelve).

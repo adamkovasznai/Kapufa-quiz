@@ -1,0 +1,66 @@
+// Napi push értesítések. A Vercel Cron hívja (vercel.json):
+//   reggel: ?kind=morning – „Itt a mai forduló”
+//   este:   ?kind=evening – csak annak, aki ma még nem játszott
+// Titkok (Vercel env): VAPID_PRIVATE_KEY, SUPABASE_SERVICE_ROLE_KEY, CRON_SECRET. Ezek nincsenek a repóban.
+import webpush from 'web-push';
+import { createClient } from '@supabase/supabase-js';
+
+export const dynamic = 'force-dynamic';
+export const maxDuration = 60;
+
+const URL_ = process.env.NEXT_PUBLIC_SUPABASE_URL || 'https://tghebmwtfsluoalfbmuk.supabase.co';
+const VAPID_PUBLIC = process.env.NEXT_PUBLIC_VAPID_PUBLIC_KEY || 'BA3sE27QiCBorV3fyA1qMMNl3Eax1CUiiuvZVb1zHmAmKuO6zqMMqwkSPNYLYC1dhLQRd8HZJGhCJj05FHj-3kA';
+
+type Sub = { endpoint: string; user_id: string; p256dh: string; auth: string; morning: boolean; evening: boolean };
+
+// a mai nap Budapesten, a játék dátumformátumában (ÉÉÉÉ-HH-NN)
+function todayBudapest() {
+  return new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Budapest', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
+}
+
+const MSG = {
+  morning: { title: 'Itt a mai forduló ⚽', body: 'Új Ki vagyok? játékosok minden szinten, és új napi átigazolás-lista. Szerezd meg az első helyet a tabellán!', tag: 'kapufa-morning' },
+  evening: { title: 'Még nem játszottál ma', body: 'Éjfélig van időd a mai fordulóra. Pár perc az egész!', tag: 'kapufa-evening' },
+};
+
+export async function GET(req: Request) {
+  const secret = process.env.CRON_SECRET;
+  if (!secret || req.headers.get('authorization') !== `Bearer ${secret}`) return new Response('Unauthorized', { status: 401 });
+  const priv = process.env.VAPID_PRIVATE_KEY, svc = process.env.SUPABASE_SERVICE_ROLE_KEY;
+  if (!priv || !svc) return Response.json({ error: 'missing VAPID_PRIVATE_KEY or SUPABASE_SERVICE_ROLE_KEY' }, { status: 500 });
+
+  const kind = new URL(req.url).searchParams.get('kind') === 'evening' ? 'evening' : 'morning';
+  const dry = new URL(req.url).searchParams.get('dry') === '1';
+  webpush.setVapidDetails('https://kapufa-quiz-ysxx.vercel.app', VAPID_PUBLIC, priv);
+  const sb = createClient(URL_, svc, { auth: { persistSession: false, autoRefreshToken: false } });
+
+  const { data: subs, error } = await sb.from('push_subs').select('*').eq(kind, true);
+  if (error) return Response.json({ error: error.message }, { status: 500 });
+  let list = (subs || []) as Sub[];
+
+  if (kind === 'evening' && list.length) {
+    // aki ma már bármit játszott a Bajnokságban (Ki vagyok? vagy napi átigazolás-lista), az nem kap emlékeztetőt
+    const today = todayBudapest();
+    const ids = [...new Set(list.map((s) => s.user_id))];
+    const { data: ps, error: e2 } = await sb.from('players').select('id, days').in('id', ids);
+    if (e2) return Response.json({ error: e2.message }, { status: 500 });
+    const played = new Set((ps || []).filter((p) => Object.values((p.days || {}) as Record<string, { d?: string }>).some((v) => v && v.d === today)).map((p) => p.id));
+    list = list.filter((s) => !played.has(s.user_id));
+  }
+  if (dry) return Response.json({ kind, would_send: list.length });
+
+  const payload = JSON.stringify({ ...MSG[kind], url: '/' });
+  let sent = 0, gone = 0, failed = 0;
+  const dead: string[] = [];
+  await Promise.all(list.map(async (s) => {
+    try {
+      await webpush.sendNotification({ endpoint: s.endpoint, keys: { p256dh: s.p256dh, auth: s.auth } }, payload, { TTL: 6 * 3600, urgency: 'normal' });
+      sent++;
+    } catch (e) {
+      const code = (e as { statusCode?: number }).statusCode;
+      if (code === 404 || code === 410) { dead.push(s.endpoint); gone++; } else failed++;
+    }
+  }));
+  if (dead.length) await sb.from('push_subs').delete().in('endpoint', dead);
+  return Response.json({ kind, sent, gone, failed });
+}
