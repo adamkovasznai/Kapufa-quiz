@@ -90,3 +90,4 @@ mark{background:var(--ac);color:var(--dk);border-radius:4px;padding:0 4px;font-w
 @media(prefers-reduced-motion:reduce){.chip,.pcard,.trio .pl,.ans,.slots li.new,.msg.pop,.shake{animation:none}.conf{display:none}}
 
 #app{min-height:100vh}
+.top .back.rf{margin-left:0;font-size:22px}.top .nick{margin-left:auto}
