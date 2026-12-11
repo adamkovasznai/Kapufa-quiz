@@ -33,3 +33,6 @@ grant update (read_at) on public.messages to authenticated;
 
 -- élő frissítés (a realtime is az RLS szerint szűr)
 alter publication supabase_realtime add table public.messages;
+
+-- a szerver (push értesítés a címzettnek) a service_role-lal olvassa az üzenetet
+grant select on public.messages to service_role;
