@@ -76,6 +76,6 @@ CD=[('real','barca',50,'3–3'),('mu','liverpool',50,'2–2'),('milan','inter',5
 cd=[dict(id='cl_'+a+'_'+b,a=a,b=b,pa=pa,tip=tip) for a,b,pa,tip in CD]
 CLNOTE='1990–2026 közötti álomcsapatok 4-3-3-ban, csak olyan játékosokkal és edzőkkel, akik ebben az időszakban a klubnál voltak. Az összeállítás, az esély és a tipp a Kapufa véleménye; ezért van a szavazás.'
 names=sorted({r['n'] for s in tr for r in s['rows']}|{n for s in tr for n in s['next']}|{r['n'] for s in nat for r in s['rows']}|{n for s in nat for n in s['next']})
-out=dict(tr=tr,nat=nat,nt=NT,ntd=nt,ntnote=NTNOTE,cl=CL,cld=cd,clnote=CLNOTE,names=names)
+out=dict(tr=tr,nat=nat,names=names)  # a párbajokat Ádám kérésére kivettük
 json.dump(out,open('/home/user/kapufa-quiz/lib/modes-data.json','w'),ensure_ascii=False)
 print(len(names),'names')
