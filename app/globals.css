@@ -35,6 +35,8 @@ h1{font-size:30px;font-weight:800}h2{font-size:30px;font-weight:800}h3{font-size
 .mode .tag.g{background:var(--okbg);color:var(--ok)}
 .mode p{margin:6px 0 0;color:var(--mu);padding-right:28px}
 .mode.set{border-left:5px solid var(--a)}
+.mode.big{padding:26px 20px;min-height:150px}
+.mode.big h2{font-size:38px}
 
 /* gombok */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 20px;border-radius:var(--r);border:1px solid var(--tx);font:600 16px var(--f-b),sans-serif;cursor:pointer;background:var(--ok);color:var(--dk);border-color:var(--ok)}
@@ -49,8 +51,8 @@ h1{font-size:30px;font-weight:800}h2{font-size:30px;font-weight:800}h3{font-size
 .row{display:flex;gap:10px;flex-wrap:wrap}.row>*{flex:1}
 
 /* bevitel */
-input[type=text]{width:100%;height:54px;border-radius:var(--r);border:1px solid var(--bd);background:var(--sf);color:var(--tx);font:500 17px var(--f-b),sans-serif;padding:0 14px}
-input[type=text]:focus{border-color:var(--tx);outline:none;box-shadow:0 0 0 3px var(--acbg)}
+input[type=text],input[type=email],input[type=password]{width:100%;height:54px;border-radius:var(--r);border:1px solid var(--bd);background:var(--sf);color:var(--tx);font:500 17px var(--f-b),sans-serif;padding:0 14px}
+input[type=text]:focus,input[type=email]:focus,input[type=password]:focus{border-color:var(--tx);outline:none;box-shadow:0 0 0 3px var(--acbg)}
 .inp{position:relative}
 .sug{position:absolute;left:0;right:0;top:82px;background:var(--sf);border:1px solid var(--tx);border-radius:var(--r);z-index:5;overflow:hidden;box-shadow:0 8px 24px rgba(0,0,0,.4)}
 .sug button{display:block;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--ln);color:var(--tx);font:500 16px var(--f-b),sans-serif;padding:12px 14px;min-height:46px;cursor:pointer}
