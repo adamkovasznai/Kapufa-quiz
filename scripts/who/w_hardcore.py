@@ -1,212 +1,247 @@
 W=[
-('Cristhian Stuani','🇺🇾','uruguayi','csatár',[2000,2010,2020],[
+('Cristhian Stuani','🇺🇾','uruguayi','csatár',[2000, 2010, 2020],[
  'Tala városában születtem, a montevideói Danubióban lettem profi.',
  'Olaszországban a Regginában, Spanyolországban a Levantéban és az Espanyolban is játszottam.',
  'Angliában a Middlesbrough-ban két évet töltöttem.',
- 'Egy katalán klub örökös gólrekordere vagyok, velük BL-be jutottunk.',
- 'Uruguayi csatár vagyok, a Girona legendája.']),
-('Kevin Gameiro','🇫🇷','francia','csatár',[2000,2010,2020],[
+ 'Egy katalán klub csapatkapitánya vagyok, velük BL-be jutottunk.',
+ 'Uruguayi csatár vagyok, a Girona legendája.',
+]),
+('Kevin Gameiro','🇫🇷','francia','csatár',[2000, 2010, 2020],[
  'Senlisben születtem, a Strasbourgban lettem profi.',
  'A Lorient-ban lettem ismert, aztán a PSG-be igazoltam.',
- 'Egy andalúz klubbal háromszor egymás után Európa-ligát nyertem, a 2016-os döntőben gólt is lőttem.',
+ 'A Sevillával Európa-ligát nyertem, a 2016-os döntőben gólt is lőttem.',
  'Az Atlético Madridban és a Valenciában is játszottam.',
- 'Francia csatár vagyok, a Sevilla után Madridba igazoltam, Strasbourgban fejeztem be.']),
-('Aleksandar Mitrović','🇷🇸','szerb','csatár',[2010,2020],[
+ 'Francia csatár vagyok, a Sevilla után Madridba igazoltam, Strasbourgban fejeztem be.',
+]),
+('Aleksandar Mitrović','🇷🇸','szerb','csatár',[2010, 2020],[
  'Smederevóban születtem, a belgrádi Partizanban lettem profi.',
  'Belgiumban, az Anderlechtben bajnok lettem.',
  'Angliában a Newcastle-ben kezdtem, aztán egy londoni klubnál lettem legenda.',
  'A Championshipben egy idényben 43 gólt lőttem, ez rekord.',
- 'Szerb csatár vagyok, a válogatott örökös gólrekordere, a Fulham után az Al-Hilalba igazoltam.']),
-('Ola Toivonen','🇸🇪','svéd','csatár',[2000,2010,2020],[
+ 'Szerb csatár vagyok, a válogatott örökös gólrekordere, a Fulham után az Al-Hilalba igazoltam.',
+]),
+('Ola Toivonen','🇸🇪','svéd','csatár',[2000, 2010, 2020],[
  'A Degerforsban lettem profi, aztán a Malmöben bajnok lettem.',
  'Hollandiában, a PSV-ben öt évet töltöttem, Holland Kupát nyertem.',
  'Franciaországban a Rennes-ben és a Toulouse-ban játszottam, kölcsönben a Sunderlandben is.',
  'A 2018-as vb-n gólt lőttem Németországnak.',
- 'Svéd csatár vagyok, Ausztráliában, a Melbourne Victoryban is játszottam.']),
-('Marcus Berg','🇸🇪','svéd','csatár',[2000,2010,2020],[
- 'Torslandában születtem, az IFK Göteborgban lettem profi.',
+ 'Svéd csatár vagyok, Ausztráliában, a Melbourne Victoryban is játszottam.',
+]),
+('Marcus Berg','🇸🇪','svéd','csatár',[2000, 2010, 2020],[
+ 'Torsbyban születtem, az IFK Göteborgban lettem profi.',
  'A 2009-es hazai U21-es Eb-n hét góllal gólkirály lettem.',
  'Hollandiában a Groningenben, Németországban a Hamburgban játszottam.',
  'A Panathinaikoszban görög gólkirály lettem, aztán az Emírségekbe, az Al-Ainhoz igazoltam.',
- 'Svéd csatár vagyok, a Krasznodar után hazatértem Göteborgba.']),
-('Andrea Belotti','🇮🇹','olasz','csatár',[2010,2020],[
+ 'Svéd csatár vagyok, a Krasznodar után hazatértem Göteborgba.',
+]),
+('Andrea Belotti','🇮🇹','olasz','csatár',[2010, 2020],[
  'Calcinatéban születtem, az AlbinoLeffében lettem profi.',
  'Palermóból igazoltam Torinóba.',
  'A torinói csapat kapitánya voltam, egy idényben 26 bajnoki gólt lőttem.',
  'A 2020-as Európa-bajnokságot megnyertem a válogatottal.',
- 'Olasz csatár vagyok, „Il Gallo” a becenevem, a gólörömöm a kakas taraja.']),
-('Fabio Quagliarella','🇮🇹','olasz','csatár',[2000,2010,2020],[
+ 'Olasz csatár vagyok, „Il Gallo” a becenevem, a gólörömöm a kakas taraja.',
+]),
+('Fabio Quagliarella','🇮🇹','olasz','csatár',[2000, 2010, 2020],[
  'Castellammare di Stabiában születtem, a Torinóban lettem profi.',
- 'Egy zaklató rágalmai miatt kellett távoznom a szívem csapatától, a Napolitól.',
+ 'Egy zaklató évekig fenyegetett, ezért kellett távoznom a Napolitól.',
  'A Juventusszal háromszor lettem bajnok.',
  '36 évesen a Serie A gólkirálya lettem, 11 egymást követő bajnokin lőttem gólt.',
- 'Olasz csatár vagyok, a Sampdoria legendája, a látványos gólokról ismertek.']),
-('Antonio Di Natale','🇮🇹','olasz','csatár',[2000,2010],[
+ 'Olasz csatár vagyok, a Sampdoria legendája, a látványos gólokról ismertek.',
+]),
+('Antonio Di Natale','🇮🇹','olasz','csatár',[2000, 2010],[
  'Nápolyban születtem, az Empoliban lettem profi.',
  'Tizenkét évet töltöttem egy friuli klubban, a gólrekordere lettem.',
  '2010-ben nemet mondtam a Juventus ajánlatára.',
  'Kétszer egymás után Serie A-gólkirály lettem.',
- 'Olasz csatár vagyok, az Udinese legendája, a 2012-es Eb-n Spanyolországnak gólt lőttem.']),
-('Sergio Pellissier','🇮🇹','olasz','csatár',[2000,2010],[
+ 'Olasz csatár vagyok, az Udinese legendája, a 2012-es Eb-n Spanyolországnak gólt lőttem.',
+]),
+('Sergio Pellissier','🇮🇹','olasz','csatár',[2000, 2010],[
  'Aostában születtem, a Torino utánpótlásában nevelkedtem.',
  'Fiatalon kölcsönben Varesében és Ferrarában, a SPAL-ban játszottam.',
- 'Közel két évtizedig egy veronai klub csapatkapitánya és gólrekordere voltam.',
+ 'Közel két évtizedig játszottam egy veronai klubban, a gólrekordere is én vagyok.',
  'Egyetlen válogatott meccsemen gólt lőttem Észak-Írországnak.',
- 'Olasz csatár vagyok, a Chievo legendája, a klub csődje után új csapatot alapítottam.']),
-('Joselu','🇪🇸','spanyol','csatár',[2010,2020],[
+ 'Olasz csatár vagyok, a Chievo legendája, a klub csődje után új csapatot alapítottam.',
+]),
+('Joselu','🇪🇸','spanyol','csatár',[2010, 2020],[
  'Németországban, Stuttgartban születtem, a Celta Vigóban kezdtem.',
  'Németországban a Hoffenheimben, a Frankfurtban és a Hannoverben is játszottam.',
  'Angliában a Stoke-ban és a Newcastle-ben futballoztam.',
- 'A 2024-es BL-elődöntőben a Bayern ellen két perc alatt két gólt lőttem.',
- 'Spanyol csatár vagyok, 2024-ben a Real Madriddal BL-t, a válogatottal Eb-t nyertem.']),
-('Roberto Soldado','🇪🇸','spanyol','csatár',[2000,2010,2020],[
+ 'A 2024-es BL-elődöntő visszavágóján a Bayern ellen a hajrában két gólt lőttem.',
+ 'Spanyol csatár vagyok, 2024-ben a Real Madriddal BL-t, a válogatottal Eb-t nyertem.',
+]),
+('Roberto Soldado','🇪🇸','spanyol','csatár',[2000, 2010, 2020],[
  'Valenciában születtem, a Real Madrid akadémiáján nevelkedtem.',
  'Kölcsönben az Osasunában, aztán a Getafében lettem ismert.',
  'Szülővárosom csapatában lettem igazán gólerős csatár.',
  '2013-ban klubrekordért Londonba, a Tottenhamhez igazoltam, de ott nem találtam a kaput.',
- 'Spanyol csatár vagyok, a Valencia után a Villarrealban, a Fenerbahçében és a Granadában is játszottam.']),
-('Fernando Llorente','🇪🇸','spanyol','csatár',[2000,2010,2020],[
+ 'Spanyol csatár vagyok, a Valencia után a Villarrealban, a Fenerbahçében és a Granadában is játszottam.',
+]),
+('Fernando Llorente','🇪🇸','spanyol','csatár',[2000, 2010, 2020],[
  'Pamplonában születtem, La Riojában nőttem fel, a bilbaói akadémián nevelkedtem.',
  'Majdnem egy évtizedig egy baszk klub gólvágója voltam.',
- 'A Juventusszal kétszer lettem bajnok, a Sevillával Európa-ligát nyertem.',
+ 'A Juventusszal kétszer lettem olasz bajnok, a Sevillával Európa-liga-győztes keret tagja voltam.',
  'A 2019-es BL-negyeddöntőben a Manchester Citynek lőtt gólommal jutottunk tovább.',
- 'Spanyol csatár vagyok, a 2010-es világbajnok keret tagja, a Swansea-ben és a Tottenhamben is játszottam.']),
-('Nikola Žigić','🇷🇸','szerb','csatár',[2000,2010],[
+ 'Spanyol csatár vagyok, a 2010-es világbajnok keret tagja, a Swansea-ben és a Tottenhamben is játszottam.',
+]),
+('Nikola Žigić','🇷🇸','szerb','csatár',[2000, 2010],[
  'Bačka Topolában születtem, amatőr klubokból jutottam fel a profik közé.',
  'A belgrádi Crvena zvezdában gólkirály lettem.',
- 'Spanyolországban a Racing Santanderben és a Valenciában játszottam, Spanyol Kupát nyertem.',
+ 'Spanyolországban a Racing Santanderben és a Valenciában játszottam.',
  'A Birmingham Cityvel Ligakupát nyertem 2011-ben.',
- 'Szerb csatár vagyok, több mint két méter magas.']),
-('Vedad Ibišević','🇧🇦','bosnyák','csatár',[2000,2010,2020],[
+ 'Szerb csatár vagyok, több mint két méter magas.',
+]),
+('Vedad Ibišević','🇧🇦','bosnyák','csatár',[2000, 2010, 2020],[
  'Vlasenicában születtem, a háború elől Svájcba, majd az Egyesült Államokba költöztünk.',
  'Saint Louisban egyetemi focistaként kezdtem, onnan a PSG-be igazoltam.',
  'A Hoffenheimben egy félszezon alatt 18 gólt lőttem, aztán súlyosan megsérültem.',
  'Én lőttem a gólt, amivel Bosznia-Hercegovina először kijutott világbajnokságra.',
- 'Bosnyák csatár vagyok, a Stuttgart és a Hertha BSC csatára, a Herthában csapatkapitány voltam.']),
-('Claudio Pizarro','🇵🇪','perui','csatár',[2000,2010,2020],[
- 'Callaóban születtem, az Alianza Limában lettem profi.',
- 'Brémába igazoltam, oda később még háromszor visszatértem.',
+ 'Bosnyák csatár vagyok, a Stuttgart és a Hertha BSC csatára, a Herthában csapatkapitány voltam.',
+]),
+('Claudio Pizarro','🇵🇪','perui','csatár',[2000, 2010, 2020],[
+ 'Callaóban születtem, a Deportivo Pesquerónál lettem profi, aztán az Alianza Limához kerültem.',
+ 'A Werder Bremenben összesen öt külön időszakban játszottam.',
  'Londonban a Chelsea-ben nem találtam a helyem.',
- 'Sokáig én voltam a Bundesliga legeredményesebb külföldi játékosa, a Bayernnel BL-t nyertem.',
- 'Perui csatár vagyok, 40 évesen is gólt lőttem a Bundesligában.']),
-('Stefan Kießling','🇩🇪','német','csatár',[2000,2010],[
+ '2010-ben a Bundesliga legeredményesebb külföldi játékosa lettem, a Bayernnel BL-t nyertem.',
+ 'Perui csatár vagyok, 40 évesen is gólt lőttem a Bundesligában.',
+]),
+('Stefan Kießling','🇩🇪','német','csatár',[2000, 2010],[
  'Lichtenfelsben születtem, a Nürnbergben lettem profi.',
  '2006-tól pályafutásom végéig egyetlen klubban játszottam.',
  '2013-ban a Bundesliga gólkirálya lettem.',
  'Egyszer „fantomgólt” lőttem: a labda az oldalháló lyukán át került a kapuba, mégis megadták.',
- 'Német csatár vagyok, a Bayer Leverkusen legendája.']),
-('Alexander Meier','🇩🇪','német','csatár',[2000,2010],[
+ 'Német csatár vagyok, a Bayer Leverkusen legendája.',
+]),
+('Alexander Meier','🇩🇪','német','csatár',[2000, 2010],[
  'Buchholzban születtem, a Hamburgban nevelkedtem, a St. Paulinál lettem profi.',
  'Tizennégy évig egyetlen klubban játszottam, a szurkolók „Fußballgottnak” hívtak.',
  '2015-ben a Bundesliga gólkirálya lettem.',
  'A német válogatottban sosem léptem pályára.',
- 'Német csatár vagyok, az Eintracht Frankfurt legendája, Ausztráliában fejeztem be.']),
-('Nils Petersen','🇩🇪','német','csatár',[2000,2010,2020],[
+ 'Német csatár vagyok, az Eintracht Frankfurt legendája, Ausztráliában fejeztem be.',
+]),
+('Nils Petersen','🇩🇪','német','csatár',[2000, 2010, 2020],[
  'Wernigerodéban születtem, Cottbusban a második liga gólkirálya lettem.',
  'Egy idényt a Bayern Münchenben is töltöttem.',
  'A 2016-os olimpián ezüstérmes és társgólkirály lettem.',
  'Bundesliga-rekorder vagyok: cserejátékosként lőttem a legtöbb gólt.',
- 'Német csatár vagyok, a Freiburg örökös gólrekordere.']),
-('Grafite','🇧🇷','brazil','csatár',[2000,2010],[
+ 'Német csatár vagyok, a Freiburg Bundesliga-gólrekordere.',
+]),
+('Grafite','🇧🇷','brazil','csatár',[2000, 2010],[
  'Brazíliában a Goiásban és a São Paulóban játszottam.',
  'Franciaországban, a Le Mans-ban kezdtem az európai pályafutásomat.',
- 'A Bayern ellen sarokkal lőttem az idény gólját, miután kicseleztem a fél védelmet.',
+ 'A Bayern elleni 5–1-en több védőt kicselezve sarokkal lőttem Németország év gólját.',
  '2009-ben 28 góllal Bundesliga-gólkirály és bajnok lettem.',
- 'Brazil csatár vagyok, a Wolfsburg bajnokcsapatának gólvágója Džeko mellett.']),
-('Bafétimbi Gomis','🇫🇷','francia','csatár',[2000,2010,2020],[
+ 'Brazil csatár vagyok, a Wolfsburg bajnokcsapatának gólvágója Džeko mellett.',
+]),
+('Bafétimbi Gomis','🇫🇷','francia','csatár',[2000, 2010, 2020],[
  'La Seyne-sur-Merben születtem, a Saint-Étienne-ben lettem profi.',
  'A Lyonban öt évet töltöttem, aztán a Swansea-be igazoltam.',
  'Pályafutásom alatt többször elájultam a pályán.',
  'A Galatasarayban török gólkirály lettem, az Al-Hilallal ázsiai BL-t nyertem.',
- 'Francia csatár vagyok, a gólörömöm a párduc-póz.']),
-('Moussa Sow','🇸🇳','szenegáli','csatár',[2000,2010],[
+ 'Francia csatár vagyok, a gólörömöm a párduc-póz.',
+]),
+('Moussa Sow','🇸🇳','szenegáli','csatár',[2000, 2010],[
  'Mantes-la-Jolie-ban születtem, a Rennes-ben lettem profi.',
  'Isztambulban, a Fenerbahçében ollózós gólt lőttem a Manchester Unitednek.',
  'Francia születésű vagyok, de a szenegáli válogatottat választottam.',
  'A Lille-lel 2011-ben bajnok és Ligue 1-gólkirály lettem.',
- 'Szenegáli csatár vagyok, a Lille bajnokcsapatának gólkirálya Hazard mellett.']),
-('Obafemi Martins','🇳🇬','nigériai','csatár',[2000,2010],[
+ 'Szenegáli csatár vagyok, a Lille bajnokcsapatának gólkirálya Hazard mellett.',
+]),
+('Obafemi Martins','🇳🇬','nigériai','csatár',[2000, 2010],[
  'Lagosban születtem, tinédzserként Olaszországba, a Reggianába kerültem.',
  'Az Interben lettem ismert, a szaltós gólörömeimről.',
  'A Newcastle után Németországban, a Wolfsburgban és Oroszországban, a Rubin Kazanyban játszottam.',
  'A Birminghammel én lőttem a győztes gólt a 2011-es Ligakupa-döntőben.',
- 'Nigériai csatár vagyok, a Seattle Soundersben és Kínában, a Shanghai Shenhuában is játszottam.']),
-('Yakubu','🇳🇬','nigériai','csatár',[2000,2010],[
+ 'Nigériai csatár vagyok, a Seattle Soundersben és Kínában, a Shanghai Shenhuában is játszottam.',
+]),
+('Yakubu','🇳🇬','nigériai','csatár',[2000, 2010],[
  'Benin Cityben születtem, Izraelben, a Maccabi Haifában lettem ismert.',
  'A Maccabi Haifával BL-csoportkörben is játszottam.',
  'Angliában a Portsmouth-ban, a Middlesbrough-ban, az Evertonban és a Blackburnben is játszottam.',
  'A 2010-es vb-n Dél-Korea ellen kihagytam egy szinte üres kapus helyzetet.',
- 'Nigériai csatár vagyok, a Premier League-ben több mint 90 gólt lőttem.']),
-('Rickie Lambert','🏴󠁧󠁢󠁥󠁮󠁧󠁿','angol','csatár',[2000,2010],[
+ 'Nigériai csatár vagyok, a Premier League-ben több mint 90 gólt lőttem.',
+]),
+('Rickie Lambert','🏴\U000e0067\U000e0062\U000e0065\U000e006e\U000e0067\U000e007f','angol','csatár',[2000, 2010],[
  'Gyerekként a Liverpool akadémiájáról kitettek, később céklagyárban dolgoztam.',
  'Alsóbb ligákban, például a Bristol Roversben lőttem rengeteg gólt.',
  'Egy déli parti klubbal a harmadosztályból a Premier League-ig jutottunk.',
  '31 évesen az angol válogatottban első labdaérintésemmel gólt fejeltem Skóciának.',
- 'Angol csatár vagyok, a Southampton után gyerekkori kedvencemhez, a Liverpoolhoz igazoltam.']),
-('Troy Deeney','🏴󠁧󠁢󠁥󠁮󠁧󠁿','angol','csatár',[2000,2010,2020],[
- 'Birminghamben nőttem fel, a Walsallban lettem profi.',
- 'Pályafutásom közben három hónapot börtönben töltöttem.',
- 'A 2013-as rájátszás-elődöntőben egy kivédett tizenegyes utáni kontrából a 97. percben győztes gólt lőttem a Leicesternek.',
+ 'Angol csatár vagyok, a Southampton után gyerekkori kedvencemhez, a Liverpoolhoz igazoltam.',
+]),
+('Troy Deeney','🏴\U000e0067\U000e0062\U000e0065\U000e006e\U000e0067\U000e007f','angol','csatár',[2000, 2010, 2020],[
+ 'Solihullban születtem, Chelmsley Woodban nőttem fel, a Walsallban lettem profi.',
+ '2012-ben tíz hónapra ítéltek, de majdnem három hónap után szabadultam.',
+ 'A 2013-as rájátszás-elődöntőben egy kivédett tizenegyes utáni kontrából a hosszabbítás végén győztes gólt lőttem a Leicesternek.',
  'Egy hertfordshire-i klub csapatkapitányaként FA-kupa-döntőt játszottam 2019-ben.',
- 'Angol csatár vagyok, a Watford legendája, több mint 100 gólt lőttem a klubban.']),
-('Ádám Szalai','🇭🇺','magyar','csatár',[2000,2010,2020],[
- 'Budapesten születtem, a Stuttgart utánpótlásában kezdtem.',
+ 'Angol csatár vagyok, a Watford legendája, több mint 100 gólt lőttem a klubban.',
+]),
+('Ádám Szalai','🇭🇺','magyar','csatár',[2000, 2010, 2020],[
+ 'Budapesten születtem, a Honvédban és az Újpestben kezdtem, aztán a Stuttgart akadémiájára kerültem.',
  'A Real Madrid második csapatában is játszottam.',
  'A Mainzban lettem ismert, aztán a Schalkéba és a Hoffenheimbe igazoltam.',
  'A 2016-os Eb-n én lőttem a válogatott első gólját Ausztriának.',
- 'Magyar csatár vagyok, a válogatott csapatkapitánya voltam, Bázelben fejeztem be a pályafutásomat.']),
-('Balázs Dzsudzsák','🇭🇺','magyar','szélső',[2000,2010,2020],[
- 'Nyírlugoson születtem, Debrecenben lettem profi.',
+ 'Magyar csatár vagyok, a válogatott csapatkapitánya voltam, Bázelben fejeztem be a pályafutásomat.',
+]),
+('Balázs Dzsudzsák','🇭🇺','magyar','szélső',[2000, 2010, 2020],[
+ 'Debrecenben születtem, Nyírlugoson nőttem fel, a DVSC-ben lettem profi.',
  'Hollandiában, a PSV-vel bajnok lettem.',
- 'Oroszországban az Anzsiban és a Dinamo Moszkvában játszottam, aztán az Emírségekben.',
+ 'Oroszországban az Anzsiban és a Dinamo Moszkvában, majd a Bursasporban és az Emírségekben játszottam.',
  'A 2016-os Eb-n két gólt lőttem Portugáliának.',
- 'Magyar szélső vagyok, a legtöbbször pályára lépő magyar válogatott.']),
-('Zoltán Gera','🇭🇺','magyar','középpályás',[2000,2010],[
- 'Pécsen születtem, a PMFC-ben lettem profi.',
- 'A Ferencvárossal kétszer lettem magyar bajnok.',
+ 'Magyar szélső vagyok, a legtöbbször pályára lépő magyar válogatott.',
+]),
+('Zoltán Gera','🇭🇺','magyar','középpályás',[2000, 2010],[
+ 'Pécsen születtem, Harkányban kezdtem, aztán a PMFC-hez kerültem.',
+ 'A Ferencvárossal háromszor lettem magyar bajnok.',
  'Angliában a West Bromban kezdtem, oda később visszatértem.',
  'A Fulhammel Európa-liga-döntőt játszottam 2010-ben, az elődöntőben gólt lőttem a Hamburgnak.',
- 'Magyar középpályás vagyok, a 2016-os Eb-n Portugáliának látványos kapásgólt lőttem.']),
-('Szabolcs Huszti','🇭🇺','magyar','középpályás',[2000,2010],[
+ 'Magyar középpályás vagyok, a 2016-os Eb-n Portugáliának gyengébbik lábammal, kapásból lőttem óriási gólt.',
+]),
+('Szabolcs Huszti','🇭🇺','magyar','középpályás',[2000, 2010],[
  'Miskolcon születtem, a Ferencvárosban nevelkedtem.',
- 'Franciaországban, a Sochaux-ban kezdtem a légiós pályafutásomat.',
+ 'Franciaországban, a Metzben kezdtem a légiós pályafutásomat.',
  'A Hannoverben lettem igazán ismert, aztán Szentpétervárra igazoltam, ott orosz bajnok lettem.',
  'Kínában is játszottam, a Changchun Yatai csapatában.',
- 'Magyar középpályás vagyok, a bal lábas szabadrúgásaimról ismertek, Székesfehérváron fejeztem be.']),
-('Wilfried Bony','🇨🇮','elefántcsontparti','csatár',[2000,2010],[
+ 'Magyar középpályás vagyok, a bal lábas szabadrúgásaimról ismertek, Székesfehérváron fejeztem be.',
+]),
+('Wilfried Bony','🇨🇮','elefántcsontparti','csatár',[2000, 2010],[
  'Csehországban, a Sparta Prágában kezdtem az európai pályafutásomat.',
  'Hollandiában, a Vitessében 31 góllal gólkirály lettem.',
  'Egy walesi klubban a Premier League egyik legjobb csatára voltam.',
  '2015-ben a Manchester Citybe igazoltam, ugyanabban az évben Afrikai Nemzetek Kupáját nyertem.',
- 'Elefántcsontparti csatár vagyok, kétszer is a Swansea játékosa voltam.']),
-('Gervinho','🇨🇮','elefántcsontparti','szélső',[2000,2010,2020],[
+ 'Elefántcsontparti csatár vagyok, kétszer is a Swansea játékosa voltam.',
+]),
+('Gervinho','🇨🇮','elefántcsontparti','szélső',[2000, 2010, 2020],[
  'Az ASEC Mimosas akadémiáján nevelkedtem, onnan a belga Beverenbe kerültem.',
  'Franciaországban a Le Mans-ban, majd a Lille-ben játszottam, bajnok lettem.',
  'Londonban két évet töltöttem, de nem lettem alapember.',
  'Rómában újjászülettem, aztán Kínában és a Parmában is játszottam.',
- 'Elefántcsontparti szélső vagyok, az Arsenal és a Roma játékosa voltam, 2015-ben Afrikai Nemzetek Kupáját nyertem.']),
-('Loïc Rémy','🇫🇷','francia','csatár',[2000,2010,2020],[
+ 'Elefántcsontparti szélső vagyok, az Arsenal és a Roma játékosa voltam, 2015-ben Afrikai Nemzetek Kupáját nyertem.',
+]),
+('Loïc Rémy','🇫🇷','francia','csatár',[2000, 2010, 2020],[
  'Rillieux-la-Pape-ban születtem, a Lyon akadémiáján nevelkedtem.',
  'A Nizzában lettem ismert, aztán a Marseille-be igazoltam.',
  'Angliában a QPR-ben, kölcsönben a Newcastle-ben is játszottam.',
  'Egy londoni klubbal 2015-ben angol bajnok lettem.',
- 'Francia csatár vagyok, a Chelsea után a Las Palmasban, a Getafében és a Lille-ben is játszottam.']),
-('Papiss Cissé','🇸🇳','szenegáli','csatár',[2000,2010,2020],[
- 'Dakarban születtem, Franciaországban, a Metzben lettem profi.',
+ 'Francia csatár vagyok, a Chelsea után a Las Palmasban, a Getafében és a Lille-ben is játszottam.',
+]),
+('Papiss Cissé','🇸🇳','szenegáli','csatár',[2000, 2010, 2020],[
+ 'Dakarban születtem, az AS Douanes-ban kezdtem, aztán a francia Metzbe igazoltam.',
  'Németországban, a Freiburgban egy idényben 22 bajnoki gólt lőttem.',
  '2012 januárjában Angliába igazoltam, és fél év alatt 13 gólt lőttem.',
  'A Chelsea ellen a Stamford Bridge-en a Premier League egyik legszebb gólját lőttem külsővel.',
- 'Szenegáli csatár vagyok, a Newcastle után Kínában, a Shandong Lunengben játszottam.']),
-('Lucas Barrios','🇵🇾','paraguayi','csatár',[2000,2010],[
+ 'Szenegáli csatár vagyok, a Newcastle után Kínában, a Shandong Lunengben játszottam.',
+]),
+('Lucas Barrios','🇵🇾','paraguayi','csatár',[2000, 2010],[
  'Argentínában születtem, de az anyám révén Paraguay válogatottja lettem.',
  'A chilei Colo-Colóban 2008-ban a világ legeredményesebb első osztályú gólszerzője lettem.',
  'Egy német klubbal kétszer lettem bajnok.',
  'Kínában, a Guangzhou Evergrandében és Moszkvában, a Szpartakban is játszottam.',
- 'Paraguayi csatár vagyok, a Dortmunddal duplázott a csapatom, a 2010-es vb-n negyeddöntőig jutottunk.']),
-('Jonathan Soriano','🇪🇸','spanyol','csatár',[2000,2010],[
+ 'Paraguayi csatár vagyok, a Klopp-féle Dortmund gólvágója, a 2010-es vb-n negyeddöntőig jutottunk.',
+]),
+('Jonathan Soriano','🇪🇸','spanyol','csatár',[2000, 2010],[
  'Katalóniában születtem, az Espanyol utánpótlásában nevelkedtem.',
  'Barcelonában a B csapat gólvágója voltam.',
  'Ausztriában többször lettem bajnok és gólkirály.',
  'Salzburgból Kínába, a Beijing Guoanhoz igazoltam.',
- 'Spanyol csatár vagyok, a Red Bull Salzburg legendája.']),
+ 'Spanyol csatár vagyok, a Red Bull Salzburg legendája.',
+]),
 ]
