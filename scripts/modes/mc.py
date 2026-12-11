@@ -2,7 +2,7 @@
 MC={'könnyű':[
 ("Melyik válogatott nyerte a 2022-es világbajnokságot?","Argentína",["Franciaország","Horvátország","Brazília"],"A döntőben 3–3 után tizenegyesekkel (4–2) győzte le Franciaországot."),
 ("Melyik klubtól igazolt Cristiano Ronaldo 2009-ben a Real Madridhoz?","Manchester United",["Sporting CP","Juventus","Chelsea"],"A United 2003-ban a Sportingtól vette meg, 2009-ben adta el a Realnak."),
-("Hány Aranylabdát nyert Lionel Messi 2025 végéig?","8",["6","7","9"],"2009, 2010, 2011, 2012, 2015, 2019, 2021 és 2023."),
+("Hány Aranylabdát nyert Lionel Messi 2009 és 2023 között?","8",["6","7","9"],"2009, 2010, 2011, 2012, 2015, 2019, 2021 és 2023."),
 ("Melyik ország rendezte a 2014-es világbajnokságot?","Brazília",["Németország","Oroszország","Dél-Afrika"],"A tornát Németország nyerte meg Brazíliában."),
 ("Melyik klub menedzsere volt Sir Alex Ferguson 1986 és 2013 között?","Manchester United",["Liverpool","Arsenal","Celtic"],"27 év alatt 13 bajnoki címet és 2 BL-t nyert a Uniteddel."),
 ("Melyik csapat nyerte a 2005-ös isztambuli BL-döntőt?","Liverpool",["AC Milan","Chelsea","Barcelona"],"0–3-ról egyenlített 3–3-ra a Milan ellen, majd tizenegyesekkel nyert."),
@@ -39,7 +39,7 @@ MC={'könnyű':[
 ("Ki volt Görögország szövetségi kapitánya a 2004-es Eb-győzelemkor?","Otto Rehhagel",["Fernando Santos","Ottmar Hitzfeld","Guus Hiddink"],"A német edző 2001 és 2010 között irányította a görögöket."),
 ("Ki szerezte az Inter mindkét gólját a 2010-es BL-döntőben a Bayern ellen?","Diego Milito",["Wesley Sneijder","Samuel Eto'o","Goran Pandev"],"Az Inter ezzel Mourinho alatt triplázott."),
 ("Melyik klubtól igazolta a Liverpool Virgil van Dijket 2018 januárjában?","Southampton",["Celtic","Groningen","Ajax"],"A Transfermarkt szerint 84,7 millió euróért."),
-("Hány Serie A-gólt szerzett Gonzalo Higuaín a 2015–16-os idényben?","36",["32","35","38"],"Ezzel a Serie A egyidényes gólrekordját állította be."),
+("Hány Serie A-gólt szerzett Gonzalo Higuaín a 2015–16-os idényben?","36",["32","35","38"],"Ezzel megdöntötte Gunnar Nordahl 35 gólos Serie A-rekordját (2020-ban Immobile beállította)."),
 ("Melyik csapat nyerte a 2012-es Bajnokok Ligáját?","Chelsea",["Bayern München","Barcelona","Real Madrid"],"A müncheni döntőben tizenegyesekkel győzte le a Bayernt."),
 ("Ki szerezte a Real Madrid egyenlítő gólját a 93. percben a 2014-es BL-döntőben?","Sergio Ramos",["Gareth Bale","Cristiano Ronaldo","Raphaël Varane"],"Az Atlético ellen a végén 4–1 lett, ez volt a „La Décima”."),
 ("Melyik csapat nyerte a 2019-es Bajnokok Ligáját?","Liverpool",["Tottenham Hotspur","Barcelona","Ajax"],"A madridi döntőben 2–0-ra verte a Tottenhamet."),
