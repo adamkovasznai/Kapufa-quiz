@@ -169,3 +169,4 @@ mark{background:var(--ac);color:var(--dk);border-radius:2px;padding:0 4px;font-w
 .btn.mcok{background:var(--okbg);color:var(--ok);border:1px solid var(--ok)}
 .btn.mcer{background:var(--erbg);color:var(--er);border:1px solid var(--er)}
 .btn:disabled.o{opacity:.6}
+.msg+.inp{margin-top:12px}
