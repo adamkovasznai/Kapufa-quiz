@@ -219,3 +219,4 @@ input.bad{border-color:var(--er)!important;animation:shake .25s}
 .feed li:has(.lgrow){padding:0}
 .lgrow{display:flex;justify-content:space-between;gap:10px;width:100%;padding:12px 0;text-decoration:none;text-align:left;font-weight:400}
 .lgrow .fr{text-align:right;white-space:nowrap}
+.bub .who{display:block;font-size:12px;color:var(--ac);margin-bottom:2px}

@@ -204,8 +204,44 @@ export function makeBackend() {
           const id = await uid();
           await sb.from('messages').update({ read_at: new Date().toISOString() }).eq('to_id', id).eq('from_id', from).is('read_at', null);
         },
+        // csoportos chat (ha a groups.sql még nem futott, a groups() hibát dob, és a felület elrejti)
+        async groups() {
+          await uid();
+          const { data: mem, error } = await sb.from('chat_members').select('group_id, user_id, last_read');
+          if (error) throw error;
+          const ids = [...new Set((mem || []).map((x) => x.group_id))];
+          if (!ids.length) return { groups: [], members: [], msgs: [] };
+          const [{ data: gs }, { data: ms }] = await Promise.all([
+            sb.from('chat_groups').select('id, name, created_by, created_at').in('id', ids),
+            sb.from('group_messages').select('id, group_id, from_id, body, created_at').in('group_id', ids).order('created_at', { ascending: false }).limit(500),
+          ]);
+          return { groups: gs || [], members: mem || [], msgs: ms || [] };
+        },
+        async createGroup(name: string, members: string[]) {
+          await uid();
+          const { data, error } = await sb.rpc('create_chat_group', { p_name: name || null, p_members: members });
+          if (error) throw error;
+          return data as string;
+        },
+        async sendG(gid: string, body: string) {
+          await uid();
+          const { data, error } = await sb.from('group_messages').insert({ group_id: gid, body }).select('id').single();
+          if (error) throw error;
+          sb.auth.getSession().then(({ data: s }) => fetch('/api/push/gmsg', { method: 'POST', headers: { 'content-type': 'application/json', authorization: `Bearer ${s.session?.access_token || ''}` }, body: JSON.stringify({ id: data.id }) })).catch(() => {});
+        },
+        async readG(gid: string) {
+          const id = await uid();
+          await sb.from('chat_members').update({ last_read: new Date().toISOString() }).eq('group_id', gid).eq('user_id', id);
+        },
+        async leaveG(gid: string) {
+          const id = await uid();
+          const { error } = await sb.from('chat_members').delete().eq('group_id', gid).eq('user_id', id);
+          if (error) throw error;
+        },
         subscribe(cb: () => void) {
-          const ch = sb.channel('msgs-live').on('postgres_changes', { event: '*', schema: 'public', table: 'messages' }, () => cb()).subscribe();
+          const ch = sb.channel('msgs-live').on('postgres_changes', { event: '*', schema: 'public', table: 'messages' }, () => cb())
+            .on('postgres_changes', { event: '*', schema: 'public', table: 'group_messages' }, () => cb())
+            .on('postgres_changes', { event: '*', schema: 'public', table: 'chat_members' }, () => cb()).subscribe();
           const poll = setInterval(cb, 60000);
           return () => { clearInterval(poll); sb.removeChannel(ch); };
         },
