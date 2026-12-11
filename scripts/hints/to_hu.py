@@ -1,0 +1,12 @@
+import json
+H=json.load(open('/tmp/hb/hints_raw.json'))
+C={'Albania':('🇦🇱','albán'),'Algeria':('🇩🇿','algériai'),'Argentina':('🇦🇷','argentin'),'Armenia':('🇦🇲','örmény'),'Austria':('🇦🇹','osztrák'),'Belgium':('🇧🇪','belga'),'Bosnia-Herzegovina':('🇧🇦','bosnyák'),'Brazil':('🇧🇷','brazil'),'Bulgaria':('🇧🇬','bolgár'),'Cameroon':('🇨🇲','kameruni'),'Canada':('🇨🇦','kanadai'),'Central African Republic':('🇨🇫','közép-afrikai'),'Chile':('🇨🇱','chilei'),'Colombia':('🇨🇴','kolumbiai'),'Costa Rica':('🇨🇷','Costa Rica-i'),"Cote d'Ivoire":('🇨🇮','elefántcsontparti'),'Croatia':('🇭🇷','horvát'),'Czech Republic':('🇨🇿','cseh'),'DR Congo':('🇨🇩','kongói (KDK)'),'Denmark':('🇩🇰','dán'),'Ecuador':('🇪🇨','ecuadori'),'Egypt':('🇪🇬','egyiptomi'),'England':('🏴󠁧󠁢󠁥󠁮󠁧󠁿','angol'),'France':('🇫🇷','francia'),'Gabon':('🇬🇦','gaboni'),'Georgia':('🇬🇪','grúz'),'Germany':('🇩🇪','német'),'Ghana':('🇬🇭','ghánai'),'Greece':('🇬🇷','görög'),'Guinea':('🇬🇳','guineai'),'Hungary':('🇭🇺','magyar'),'Indonesia':('🇮🇩','indonéz'),'Ireland':('🇮🇪','ír'),'Israel':('🇮🇱','izraeli'),'Italy':('🇮🇹','olasz'),'Jamaica':('🇯🇲','jamaicai'),'Japan':('🇯🇵','japán'),'Korea, South':('🇰🇷','dél-koreai'),'Mali':('🇲🇱','mali'),'Mexico':('🇲🇽','mexikói'),'Morocco':('🇲🇦','marokkói'),'Netherlands':('🇳🇱','holland'),'Nigeria':('🇳🇬','nigériai'),'North Macedonia':('🇲🇰','észak-macedón'),'Norway':('🇳🇴','norvég'),'Poland':('🇵🇱','lengyel'),'Portugal':('🇵🇹','portugál'),'Russia':('🇷🇺','orosz'),'Scotland':('🏴󠁧󠁢󠁳󠁣󠁴󠁿','skót'),'Senegal':('🇸🇳','szenegáli'),'Serbia':('🇷🇸','szerb'),'Slovakia':('🇸🇰','szlovák'),'Slovenia':('🇸🇮','szlovén'),'Spain':('🇪🇸','spanyol'),'Sweden':('🇸🇪','svéd'),'Switzerland':('🇨🇭','svájci'),'Tunisia':('🇹🇳','tunéziai'),'Türkiye':('🇹🇷','török'),'Ukraine':('🇺🇦','ukrán'),'United States':('🇺🇸','amerikai'),'Uruguay':('🇺🇾','uruguayi'),'Wales':('🏴󠁧󠁢󠁷󠁬󠁳󠁿','walesi')}
+P={'Attacking Midfield':'támadó középpályás','Central Midfield':'középpályás','Centre-Back':'középhátvéd','Centre-Forward':'középcsatár','Defensive Midfield':'védekező középpályás','Goalkeeper':'kapus','Left Midfield':'bal oldali középpályás','Left Winger':'balszélső','Left-Back':'balhátvéd','Right Midfield':'jobb oldali középpályás','Right Winger':'jobbszélső','Right-Back':'jobbhátvéd','Second Striker':'visszavont csatár'}
+out={}
+for l,L in H.items():
+  o={}
+  for n,v in L.items():
+    f,na=C[v['na']]; o[n]=[f+' '+na, P[v['po']], v['b'] or 0]
+  out[l]=o
+json.dump(out,open('/home/user/kapufa-quiz/lib/hints-data.json','w'),ensure_ascii=False,separators=(',',':'))
+import os;print(os.path.getsize('/home/user/kapufa-quiz/lib/hints-data.json'))

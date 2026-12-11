@@ -208,3 +208,4 @@ a.lnk{color:var(--tx)}
 .inp .msg{margin:8px 0 0}.inp .msg:empty{display:none}
 input.bad{border-color:var(--er)!important;animation:shake .25s}
 @keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+.hint{display:block;font-size:13px;color:var(--ac);margin-top:2px;font-weight:500}.hico{background:none;border:0;padding:4px 6px;margin-left:6px;cursor:pointer;font-size:15px;opacity:.75}.hopts{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}.hbtn{background:var(--acbg);color:var(--ac);border:1px solid var(--ac);border-radius:var(--r);font:600 13px var(--f-b),sans-serif;padding:6px 10px;cursor:pointer}
