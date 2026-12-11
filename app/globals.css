@@ -152,3 +152,15 @@ mark{background:var(--ac);color:var(--dk);border-radius:2px;padding:0 4px;font-w
 @keyframes fall{to{transform:translate(var(--x),105vh) rotate(var(--r));opacity:.9}}
 @media(prefers-reduced-motion:reduce){.clues li,.chip,.pcard,.trio .pl,.ans,.slots li.new,.msg.pop,.shake,.bar .tr i{animation:none}.conf{display:none}}
 #app{min-height:100vh}
+
+/* párbajok (álomcsapat, válogatott) */
+.duel{display:grid;gap:6px;margin:10px 0}
+.drow{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.drow.dh{position:sticky;top:56px;z-index:3;background:var(--bg);padding:4px 0 8px;margin-bottom:4px}
+.drow.dh b{font:800 19px/1.1 var(--f-d),sans-serif;display:block}
+.duo{display:block;text-align:left;width:100%;min-height:56px;height:auto;padding:8px 10px;font:600 15px/1.25 var(--f-b),sans-serif;background:var(--sf);border:1px solid var(--ln);border-radius:var(--r);color:var(--tx)}
+.btn.duo{justify-content:flex-start;align-items:flex-start;flex-direction:column;gap:2px}
+.duo .ps,.bench .ps{display:block;font:700 11px var(--f-b),sans-serif;letter-spacing:.08em;color:var(--mu)}
+.duo.on{background:var(--okbg);border-color:var(--ok)}
+.btn.o.on{background:var(--tx);color:#fff;border-color:var(--tx)}
+.bench>div{font-size:13px;color:var(--mu);padding:8px 10px;background:var(--sf2);border-radius:var(--r)}
