@@ -11,11 +11,11 @@ Next.js (PWA) + Supabase, Vercelen fut.
    - *Project Settings → API*: innen kell a **Project URL** és az **anon public** kulcs.
 2. **Vercel**
    - *Add New → Project* → válaszd ki ezt a repót.
-   - *Environment Variables*: `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY` (lásd `.env.example`).
+   - Környezeti változó nem kell: a Supabase URL és a publishable kulcs alapértelmezésként a `lib/backend.ts`-ben van. Másik projekthez a `NEXT_PUBLIC_SUPABASE_URL` és `NEXT_PUBLIC_SUPABASE_ANON_KEY` változóval írható felül.
    - Deploy.
 3. **Helyben**: `npm install`, `.env.local` a két változóval, `npm run dev`.
 
-Ha a két változó hiányzik, az app offline módban indul: játszani lehet, a tabella nem elérhető.
+Ha a Supabase nem érhető el, az app offline módban indul: játszani lehet, a tabella nem elérhető.
 
 ## Felépítés
 

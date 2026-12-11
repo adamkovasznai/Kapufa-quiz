@@ -5,8 +5,9 @@ import { createClient, SupabaseClient } from '@supabase/supabase-js';
 type Doc = { nick?: string; days?: Record<string, unknown>; solo?: Record<string, unknown> };
 type Row = Doc & { id: string };
 
-const URL = process.env.NEXT_PUBLIC_SUPABASE_URL;
-const KEY = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
+// A publishable kulcs nyilvánosra van szánva (a jogosultságokat az RLS szabályok adják), ezért lehet itt alapértelmezett.
+const URL = process.env.NEXT_PUBLIC_SUPABASE_URL || 'https://tghebmwtfsluoalfbmuk.supabase.co';
+const KEY = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY || 'sb_publishable_ACttvi4lxO80bNfHwPKuBA_NVIt_dCp';
 
 function toDoc(r: Row): Doc {
   return { nick: r.nick ?? undefined, days: r.days ?? {}, solo: r.solo ?? {} };
