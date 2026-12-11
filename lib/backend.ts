@@ -116,6 +116,12 @@ export function makeBackend() {
       const { error } = await sb.rpc('save_push_sub', { p_endpoint: s.endpoint, p_p256dh: s.keys?.p256dh, p_auth: s.keys?.auth, p_morning: prefs.m !== false, p_evening: prefs.e !== false });
       if (error) throw error;
     },
+    async test() {
+      const { data } = await sb.auth.getSession();
+      const r = await fetch('/api/push/test', { method: 'POST', headers: { authorization: `Bearer ${data.session?.access_token || ''}` } });
+      if (!r.ok) throw new Error('test ' + r.status);
+      return (await r.json()) as { sent: number };
+    },
     async remove(endpoint: string) {
       const { error } = await sb.rpc('delete_push_sub', { p_endpoint: endpoint });
       if (error) throw error;
