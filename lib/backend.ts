@@ -63,8 +63,54 @@ export function makeBackend() {
     },
   };
 
+  // Fiók: a névtelen játékos e-mail + jelszóval menthető (ugyanaz az azonosító marad),
+  // másik eszközön ugyanezzel be lehet lépni. Belépéskor az eszközön addig gyűjtött eredmény beolvad a fiókba.
+  const auth = {
+    async info() {
+      const { data } = await sb.auth.getUser();
+      const u = data.user;
+      return u ? { email: u.email || '', anon: !!u.is_anonymous } : null;
+    },
+    async link(email: string, password: string) {
+      const { error } = await sb.auth.updateUser({ email, password });
+      if (error) throw error;
+      const { data } = await sb.auth.getUser();
+      if (data.user?.is_anonymous || data.user?.email !== email) {
+        // a Supabase megerősítő levelet akar küldeni: a „Confirm email” be van kapcsolva
+        throw Object.assign(new Error('confirm'), { code: 'confirm_needed' });
+      }
+    },
+    async login(email: string, password: string) {
+      const { data: cur } = await sb.auth.getUser();
+      let old: Row | null = null;
+      if (cur.user?.is_anonymous) {
+        const { data } = await sb.from('players').select('*').eq('id', cur.user.id).maybeSingle();
+        old = (data as Row) || null;
+      }
+      const { data, error } = await sb.auth.signInWithPassword({ email, password });
+      if (error) throw error;
+      const id = data.user.id;
+      uidP = Promise.resolve(id);
+      if (old && old.id !== id) {
+        const { data: t } = await sb.from('players').select('*').eq('id', id).maybeSingle();
+        const tgt = (t as Row) || { id };
+        const days = Object.assign({}, old.days || {}, tgt.days || {});
+        const solo: Record<string, unknown> = Object.assign({}, tgt.solo || {});
+        for (const [k, v] of Object.entries(old.solo || {})) {
+          const a = Number(solo[k]), b = Number(v);
+          if (solo[k] == null || (!isNaN(a) && !isNaN(b) && b > a)) solo[k] = v;
+        }
+        await sb.from('players').upsert({ id, nick: tgt.nick ?? old.nick ?? null, days, solo, updated_at: new Date().toISOString() });
+      }
+    },
+    async logout() {
+      await sb.auth.signOut({ scope: 'local' });
+    },
+  };
+
   return {
     async use(name: string) {
+      if (name === 'auth') return auth;
       await uid();
       if (name === 'db') return db;
       if (name === 'user') return { id: uid };
