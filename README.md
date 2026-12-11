@@ -1,4 +1,4 @@
-# Három halott kutya
+# Kapufa
 
 Foci kvíz a haverokkal: **Ki vagyok?** napi fordulók szintenként, közös tabellával, és **Edzés** (Három klub TOP 10, 3 játékos 1 klub).
 Next.js (PWA) + Supabase, Vercelen fut.

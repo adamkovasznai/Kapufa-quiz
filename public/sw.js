@@ -1,6 +1,6 @@
 // Egyszerű service worker: az oldal és a statikus fájlok offline is betöltődnek.
 // Az adatbázis-hívásokat (Supabase) sosem cache-eli.
-const CACHE = 'hhk-v1';
+const CACHE = 'kapufa-v2';
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(CACHE).then((c) => c.addAll(['/', '/names.json', '/manifest.webmanifest']))); self.skipWaiting(); });
 self.addEventListener('activate', (e) => { e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== CACHE).map((k) => caches.delete(k))))); self.clients.claim(); });
 self.addEventListener('fetch', (e) => {

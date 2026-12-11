@@ -6,10 +6,10 @@ const display = Barlow_Condensed({ subsets: ['latin', 'latin-ext'], weight: ['60
 const body = Inter({ subsets: ['latin', 'latin-ext'], variable: '--f-b' });
 
 export const metadata: Metadata = {
-  title: 'Három halott kutya',
+  title: 'Kapufa',
   description: 'Foci kvíz a haverokkal: Ki vagyok?, TOP 10, 3 játékos 1 klub.',
   manifest: '/manifest.webmanifest',
-  appleWebApp: { capable: true, title: 'Három halott kutya', statusBarStyle: 'black-translucent' },
+  appleWebApp: { capable: true, title: 'Kapufa', statusBarStyle: 'black-translucent' },
   icons: { icon: '/icons/icon-192.png', apple: '/icons/icon-180.png' },
 };
 

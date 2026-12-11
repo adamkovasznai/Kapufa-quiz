@@ -14,7 +14,7 @@ export default function Game() {
   }, []);
   return (
     <div className="app" id="app" ref={ref}>
-      <p style={{ color: '#94A3B8' }}>Három halott kutya betöltése…</p>
+      <p style={{ color: '#94A3B8' }}>Kapufa betöltése…</p>
     </div>
   );
 }

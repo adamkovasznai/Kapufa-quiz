@@ -1,4 +1,4 @@
--- Három halott kutya – adatbázis (Supabase SQL Editorban futtasd egyszer)
+-- Kapufa – adatbázis (Supabase SQL Editorban futtasd egyszer)
 create table if not exists public.players (
   id uuid primary key references auth.users (id) on delete cascade,
   nick text check (char_length(nick) <= 20),
