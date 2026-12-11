@@ -136,6 +136,8 @@ export function makeBackend() {
           const id = await uid();
           const { error } = await sb.from('feedback').insert({ user_id: id, nick: r.nick ?? null, page: r.page ?? null, msg: r.msg, contact: r.contact || null, ua: typeof navigator !== 'undefined' ? navigator.userAgent.slice(0, 200) : null });
           if (error) throw error;
+          // e-mail Ádámnak (ha nem megy ki, a visszajelzés attól még el van mentve)
+          sb.auth.getSession().then(({ data }) => fetch('/api/feedback/notify', { method: 'POST', headers: { authorization: `Bearer ${data.session?.access_token || ''}` } })).catch(() => {});
         },
       };
       if (name === 'push') return push;

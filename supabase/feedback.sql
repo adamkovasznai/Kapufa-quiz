@@ -16,3 +16,6 @@ grant usage, select on sequence public.feedback_id_seq to authenticated;
 drop policy if exists "anyone signed in can send feedback" on public.feedback;
 create policy "anyone signed in can send feedback" on public.feedback
   for insert to authenticated with check (user_id = auth.uid());
+
+-- az e-mail értesítő (Vercel /api/feedback/notify) a service_role kulccsal olvassa a visszajelzéseket
+grant select on public.feedback to service_role;
