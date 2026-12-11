@@ -166,3 +166,6 @@ mark{background:var(--ac);color:var(--dk);border-radius:2px;padding:0 4px;font-w
 .duo.on{background:var(--okbg);border-color:var(--ok)}
 .btn.o.on{background:var(--tx);color:var(--dk);border-color:var(--tx)}
 .bench>div{font-size:13px;color:var(--mu);padding:8px 10px;background:var(--sf2);border-radius:var(--r)}
+.btn.mcok{background:var(--okbg);color:var(--ok);border:1px solid var(--ok)}
+.btn.mcer{background:var(--erbg);color:var(--er);border:1px solid var(--er)}
+.btn:disabled.o{opacity:.6}
