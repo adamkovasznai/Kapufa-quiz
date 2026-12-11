@@ -53,6 +53,23 @@ export async function GET(req: Request) {
     list = list.filter((s) => ids.has(s.user_id));
     if (dry) return Response.json({ kind: 'custom', nick, players: ids.size, would_send: list.length });
   }
+  // kind=custom&except=…: mindenkinek, kivéve az adott becenevű játékos(oka)t
+  const except = custom ? (q.get('except') || '').trim() : '';
+  if (except) {
+    const { data: ps, error: e4 } = await sb.from('players').select('id').ilike('nick', except);
+    if (e4) return Response.json({ error: e4.message }, { status: 500 });
+    const ids = new Set((ps || []).map((p) => p.id));
+    list = list.filter((s) => !ids.has(s.user_id));
+  }
+  // kind=custom&dry=1&who=1: a feliratkozók becenevei (eszközszámmal), hogy lássuk, kinek menne
+  if (custom && dry && q.get('who') === '1') {
+    const ids = [...new Set(list.map((s) => s.user_id))];
+    const { data: ps } = await sb.from('players').select('id, nick').in('id', ids);
+    const nickOf = new Map((ps || []).map((p) => [p.id, p.nick || '(nincs becenév)']));
+    const who: Record<string, number> = {};
+    for (const s of list) { const n = nickOf.get(s.user_id) || '(nincs játékos sor)'; who[n] = (who[n] || 0) + 1; }
+    return Response.json({ kind: 'custom', except, would_send: list.length, who });
+  }
 
   if (!custom && kind === 'evening' && list.length) {
     // aki ma már bármit játszott a Bajnokságban (Ki vagyok? vagy napi átigazolás-lista), az nem kap emlékeztetőt
