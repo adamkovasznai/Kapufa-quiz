@@ -35,6 +35,9 @@ export async function GET(req: Request) {
   // kind=custom: egyedi üzenet mindenkinek (csak a CRON_SECRET birtokában, kézzel indítva)
   const custom = q.get('kind') === 'custom' ? { title: (q.get('title') || 'Kapufa').slice(0, 80), body: (q.get('body') || '').slice(0, 200), tag: 'kapufa-custom-' + Date.now() } : null;
   const kind = q.get('kind') === 'evening' ? 'evening' : 'morning';
+  // on=ÉÉÉÉ-HH-NN: csak azon a napon (Budapest) küld – egyszeri, időzített üzenetekhez a vercel.json-ban
+  const on = q.get('on');
+  if (on && on !== todayBudapest()) return Response.json({ skipped: true, on, today: todayBudapest() });
   const dry = new URL(req.url).searchParams.get('dry') === '1';
   webpush.setVapidDetails('https://kapufa-quiz-ysxx.vercel.app', VAPID_PUBLIC, priv);
   const sb = createClient(URL_, svc, { auth: { persistSession: false, autoRefreshToken: false } });

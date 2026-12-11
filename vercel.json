@@ -1,6 +1,16 @@
 {
   "crons": [
-    { "path": "/api/push/cron?kind=morning", "schedule": "0 7 * * *" },
-    { "path": "/api/push/cron?kind=evening", "schedule": "0 18 * * *" }
+    {
+      "path": "/api/push/cron?kind=morning",
+      "schedule": "0 7 * * *"
+    },
+    {
+      "path": "/api/push/cron?kind=evening",
+      "schedule": "0 18 * * *"
+    },
+    {
+      "path": "/api/push/cron?kind=custom&title=Kapufa&body=rom%C3%A1n&on=2026-12-12",
+      "schedule": "0 6 * * *"
+    }
   ]
 }
