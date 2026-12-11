@@ -15,7 +15,12 @@ h1{font-size:30px;font-weight:800}h2{font-size:30px;font-weight:800}h3{font-size
 
 /* fejléc */
 .top{display:flex;align-items:center;gap:8px;min-height:56px;margin:0 -4px 14px;position:sticky;top:0;z-index:4;background:rgba(14,23,38,.92);backdrop-filter:blur(6px)}
-.top h2{font-size:24px;flex:1}
+.top h2{font-size:24px;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.top .sp{flex:1}
+.top .back.acc{color:var(--mu);display:grid;place-items:center;position:relative}
+.top .back.acc.on{color:var(--tx)}
+.top .back.acc.on::after{content:"";position:absolute;right:9px;top:9px;width:7px;height:7px;border-radius:50%;background:var(--ok)}
+.row.help{margin-top:10px}
 .top .back{background:none;border:0;color:var(--tx);border-radius:var(--r);min-width:44px;height:44px;font-size:22px;cursor:pointer}
 .top .back:hover{background:var(--sf2)}
 .top .back.rf{font-size:20px;color:var(--mu)}
