@@ -209,3 +209,9 @@ a.lnk{color:var(--tx)}
 input.bad{border-color:var(--er)!important;animation:shake .25s}
 @keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
 .hint{display:block;font-size:13px;color:var(--ac);margin-top:2px;font-weight:500}.hico{background:none;border:0;padding:4px 6px;margin-left:6px;cursor:pointer;font-size:15px;opacity:.75}.hopts{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}.hbtn{background:var(--acbg);color:var(--ac);border:1px solid var(--ac);border-radius:var(--r);font:600 13px var(--f-b),sans-serif;padding:6px 10px;cursor:pointer}
+.msgb{position:relative;font-size:18px}.msgb .dot{position:absolute;top:2px;right:0;min-width:16px;height:16px;padding:0 4px;border-radius:8px;background:var(--er);color:#fff;font:700 10px/16px var(--f-b),sans-serif;text-align:center}
+.badge{display:inline-block;min-width:18px;padding:0 5px;border-radius:9px;background:var(--er);color:#fff;font:700 11px/18px var(--f-b),sans-serif;text-align:center;margin-left:4px}
+.row-btn{display:flex;justify-content:space-between;width:100%;text-align:left;text-decoration:none;color:inherit;gap:10px}
+.chat{display:flex;flex-direction:column;gap:8px;min-height:40vh}
+.bub{max-width:80%;align-self:flex-start;background:var(--sf2);border:1px solid var(--ln);border-radius:var(--r);padding:8px 12px}.bub p{margin:0;white-space:pre-wrap;word-break:break-word}.bub small{display:block;color:var(--mu);font-size:11px;margin-top:2px}
+.bub.mine{align-self:flex-end;background:var(--okbg);border-color:var(--ok)}

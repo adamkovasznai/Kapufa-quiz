@@ -141,6 +141,30 @@ export function makeBackend() {
         },
       };
       if (name === 'push') return push;
+      if (name === 'msg') return {
+        async me() { return uid(); },
+        async list() {
+          const id = await uid();
+          const { data, error } = await sb.from('messages').select('id, created_at, from_id, to_id, body, read_at').or(`from_id.eq.${id},to_id.eq.${id}`).order('created_at', { ascending: false }).limit(300);
+          if (error) throw error;
+          return data || [];
+        },
+        async send(to: string, body: string) {
+          await uid();
+          const { data, error } = await sb.from('messages').insert({ to_id: to, body }).select('id').single();
+          if (error) throw error;
+          sb.auth.getSession().then(({ data: s }) => fetch('/api/push/msg', { method: 'POST', headers: { 'content-type': 'application/json', authorization: `Bearer ${s.session?.access_token || ''}` }, body: JSON.stringify({ id: data.id }) })).catch(() => {});
+        },
+        async markRead(from: string) {
+          const id = await uid();
+          await sb.from('messages').update({ read_at: new Date().toISOString() }).eq('to_id', id).eq('from_id', from).is('read_at', null);
+        },
+        subscribe(cb: () => void) {
+          const ch = sb.channel('msgs-live').on('postgres_changes', { event: '*', schema: 'public', table: 'messages' }, () => cb()).subscribe();
+          const poll = setInterval(cb, 60000);
+          return () => { clearInterval(poll); sb.removeChannel(ch); };
+        },
+      };
       await uid();
       if (name === 'db') return db;
       if (name === 'user') return { id: uid };
