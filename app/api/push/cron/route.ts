@@ -44,6 +44,16 @@ export async function GET(req: Request) {
   if (error) return Response.json({ error: error.message }, { status: 500 });
   let list = (subs || []) as Sub[];
 
+  // kind=custom&nick=…: csak az adott becenevű játékos(ok) eszközeire
+  const nick = custom ? (q.get('nick') || '').trim() : '';
+  if (nick) {
+    const { data: ps, error: e3 } = await sb.from('players').select('id').ilike('nick', nick);
+    if (e3) return Response.json({ error: e3.message }, { status: 500 });
+    const ids = new Set((ps || []).map((p) => p.id));
+    list = list.filter((s) => ids.has(s.user_id));
+    if (dry) return Response.json({ kind: 'custom', nick, players: ids.size, would_send: list.length });
+  }
+
   if (!custom && kind === 'evening' && list.length) {
     // aki ma már bármit játszott a Bajnokságban (Ki vagyok? vagy napi átigazolás-lista), az nem kap emlékeztetőt
     const today = todayBudapest();
