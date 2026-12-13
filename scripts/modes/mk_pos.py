@@ -1,5 +1,5 @@
 import json
-T=json.load(open('/tmp/build/transfers.json'))
+T=[t for t in json.load(open('/tmp/build/transfers.json')) if t['y']>=2000]  # 2026-12-13 (Ádám): csak a 2000 nyarától kötött átigazolások
 exec(open('/tmp/build/mk_tr.py').read().split("SETS=[")[0].split("T=json.load")[1].split('\n',1)[1])  # CN, cn
 PM={'GK':'kapus','CB':'középhátvéd','SW':'középhátvéd','LB':'szélső hátvéd','RB':'szélső hátvéd','DM':'középpályás','CM':'középpályás','AM':'középpályás','LM':'középpályás','RM':'középpályás','LW':'szélső','RW':'szélső','CF':'középcsatár','SS':'középcsatár'}
 OV=json.load(open('/tmp/build/pos_ov.json')) if __import__('os').path.exists('/tmp/build/pos_ov.json') else {}
