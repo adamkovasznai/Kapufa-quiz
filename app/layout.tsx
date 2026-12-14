@@ -1,9 +1,10 @@
 import type { Metadata, Viewport } from 'next';
-import { Barlow_Condensed, Inter } from 'next/font/google';
+import { Rubik } from 'next/font/google';
 import './globals.css';
 
-const display = Barlow_Condensed({ subsets: ['latin', 'latin-ext'], weight: ['600', '700', '800'], variable: '--f-d' });
-const body = Inter({ subsets: ['latin', 'latin-ext'], variable: '--f-b' });
+/* Gyep stílus (Ádám, 2026-12-14): egy betűcsalád, a Rubik */
+const display = Rubik({ subsets: ['latin', 'latin-ext'], weight: ['500', '700', '800'], variable: '--f-d' });
+const body = Rubik({ subsets: ['latin', 'latin-ext'], weight: ['400', '500', '700'], variable: '--f-b' });
 
 export const metadata: Metadata = {
   title: 'Kapufa',
@@ -13,7 +14,7 @@ export const metadata: Metadata = {
   icons: { icon: '/icons/icon-192.png', apple: '/icons/icon-180.png' },
 };
 
-export const viewport: Viewport = { themeColor: '#0D1611', width: 'device-width', initialScale: 1 };
+export const viewport: Viewport = { themeColor: '#1E9B57', width: 'device-width', initialScale: 1 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
