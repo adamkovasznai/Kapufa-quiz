@@ -271,3 +271,65 @@ input.bad{border-color:var(--er)!important;animation:shake .25s}
 .xt{font:700 20px var(--f-d),sans-serif;color:var(--mu);padding:2px 0;border-bottom:2px solid transparent}
 .xt.on{color:var(--tx);border-bottom-color:var(--ac)}
 .xt.dn{color:var(--tx)}
+
+/* ---- UX-terv 2026-12-14: alsó sáv, egy fő gomb, listasorok, rang, jelvények ---- */
+.app.withnav{padding-bottom:96px}
+.tabbar{position:fixed;left:0;right:0;bottom:0;z-index:6;display:flex;justify-content:center;background:rgba(13,22,17,.97);border-top:1px solid var(--ln);padding:4px 0 calc(6px + env(safe-area-inset-bottom))}
+.tabbar button{flex:1;max-width:173px;display:flex;flex-direction:column;align-items:center;gap:2px;background:none;border:0;color:var(--mu);font:500 12px var(--f-b),sans-serif;padding:8px 0;min-height:52px;cursor:pointer}
+.tabbar button.on{color:var(--tx)}
+.top h2.root{font-size:26px}
+.top .logo{display:flex;align-items:center;gap:8px;flex:1}
+.top .ttl{flex:1;display:flex;align-items:center;gap:6px;background:none;border:0;color:var(--tx);padding:0 4px;min-height:44px;cursor:pointer;text-align:left;min-width:0}
+.top .ttl h2{flex:0 1 auto;font-size:26px}
+.menu{position:relative;margin:-8px 0 12px;background:var(--sf2);border:1px solid var(--ln);border-radius:var(--r);padding:4px 0;display:flex;flex-direction:column}
+.menu button{background:none;border:0;color:var(--tx);font:inherit;text-align:left;padding:12px 16px;cursor:pointer;min-height:44px}
+.menu button:hover{background:var(--sf)}.menu .dg{color:var(--er)}.menu .dg:first-of-type{border-top:1px solid var(--ln)}
+.lbl{margin:22px 0 2px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mu)}
+.rows{list-style:none;margin:0;padding:0}
+.rows li{border-bottom:1px solid var(--ln)}
+.rows.in{border-top:1px solid var(--ln);margin:6px 0 14px}
+.rows button{width:100%;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0;min-height:56px;background:none;border:0;color:var(--tx);font:inherit;text-align:left;cursor:pointer}
+.rows button:hover b,.rows button:hover>span:first-child{text-decoration:underline;text-underline-offset:3px}
+.rows button>span:first-child{display:flex;flex-direction:column;gap:1px;align-items:flex-start}
+.rows button>span:first-child:not(:has(b)){flex-direction:row;align-items:center;gap:8px}
+.rows small{color:var(--mu);font-size:13px}
+.rows .ic{color:var(--mu);flex:0 0 auto}
+.rows .st{color:var(--mu);font-size:14px;white-space:nowrap}.rows .st.ok{color:var(--ok)}
+.rows .note{margin:0}
+.card.today .meta{display:flex;align-items:baseline;justify-content:space-between}
+.card.today .meta .note{margin:0}
+.note.fin{margin:0;color:var(--ok)}
+.note.season{margin:10px 0 14px}
+.meta .seg{display:flex;border:1px solid var(--ln);border-radius:var(--r);overflow:hidden}
+.seg button{background:none;border:0;color:var(--mu);font:inherit;font-size:13px;padding:8px 12px;min-height:36px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--tx);color:var(--dk)}
+table.tab td.c,table.tab th.c{text-align:center;color:var(--mu);font-size:14px}table.tab td.c.ok{color:var(--ok)}
+.rkc{display:inline-block;margin-left:6px;padding:1px 6px;border:1px solid var(--ln);border-radius:var(--r);font-size:11px;color:var(--mu);font-weight:500;vertical-align:2px;white-space:nowrap}
+.rnk{margin:0 0 6px}
+.rnkh{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.rnkn{font:700 20px var(--f-d),sans-serif}
+.rnkh .note{margin:0;font-size:12px;text-align:right}
+.xpb{height:6px;background:var(--ln);border-radius:3px;overflow:hidden;margin-top:6px}.xpb i{display:block;height:100%;background:var(--ac)}
+.rnk.big{background:var(--sf);border:1px solid var(--ln);border-radius:var(--r);padding:16px;margin:0 0 18px}.rnk.big .rnkn{font-size:36px}
+.rnk.sm{margin:12px 0 0}.rnk.sm .rnkn{font-size:16px}
+.xpt{background:var(--sf);border:1px solid var(--ac);border-radius:var(--r);padding:12px 14px;margin:0 0 14px}
+.xph{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}.xph b{font:700 22px var(--f-d),sans-serif;color:var(--ac)}.xph .note{margin:0;font-size:12px}
+.xpup,.xpbg{margin:8px 0 0;display:flex;align-items:center;gap:6px}.xpbg .ic{color:var(--ac)}
+.stat3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0 0 6px}
+.stat3 b{display:flex;align-items:center;gap:4px;font:700 28px var(--f-d),sans-serif}.stat3 b .ic{color:var(--ac)}.stat3 span{display:block;color:var(--mu);font-size:13px;line-height:1.3}
+.bdg{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px 6px;margin:8px 0 4px}
+.bd{display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center}
+.bdi{width:48px;height:48px;display:grid;place-items:center;border:1px solid var(--ln);border-radius:var(--r);color:#4C6354}
+.bd.on .bdi{border-color:var(--ac);color:var(--ac);background:var(--acbg)}
+.bdn{font-size:11px;line-height:1.2;color:var(--mu)}.bd.on .bdn{color:var(--tx)}
+.card.hero h3{margin:0}
+.sheet-bg{position:fixed;inset:0;z-index:8;background:rgba(5,10,7,.7);border:0;padding:0;cursor:default}
+.sheet{position:fixed;left:0;right:0;bottom:0;z-index:9;max-width:520px;margin:0 auto;background:var(--sf);border-top:1px solid var(--ln);border-radius:var(--r) var(--r) 0 0;padding:14px 18px calc(22px + env(safe-area-inset-bottom));max-height:85vh;overflow:auto}
+.sheet-h{display:flex;align-items:center;justify-content:space-between}.sheet-h h3{margin:0}.sheet-h .back{background:none;border:0;color:var(--tx);min-width:44px;height:44px;margin-right:-10px;cursor:pointer}
+.sheet .note{margin:2px 0 12px}
+.opts{display:flex;flex-direction:column;gap:8px;margin-bottom:14px}
+.opts button{display:flex;align-items:center;justify-content:space-between;min-height:48px;padding:0 14px;border-radius:var(--r);border:1px solid var(--ln);background:none;color:var(--tx);font:inherit;cursor:pointer}
+.opts button[aria-checked=true]{border-color:var(--tx);background:var(--sf2)}.opts small{color:var(--mu);font-size:13px}
+/* megerősítés: középre ugró ablak (Ádám, 2026-12-14) */
+.modal-bg{position:fixed;inset:0;z-index:10;background:rgba(5,10,7,.75);border:0;padding:0;cursor:default}
+.card.modal{position:fixed;z-index:11;left:50%;top:50%;transform:translate(-50%,-50%);width:calc(100% - 36px);max-width:440px;margin:0;box-shadow:0 12px 40px rgba(0,0,0,.5)}
