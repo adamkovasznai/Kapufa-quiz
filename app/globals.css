@@ -16,7 +16,7 @@ h1,h2,h3,.dsp{font-family:var(--f-d),var(--f-b),sans-serif;margin:0;line-height:
 h1{font-size:30px;font-weight:800}h2{font-size:30px;font-weight:800}h3{font-size:22px;font-weight:700}
 
 /* fejléc */
-.top{display:flex;align-items:center;gap:8px;min-height:56px;margin:0 -4px 14px;position:sticky;top:0;z-index:4;background:rgba(13,22,17,.94);backdrop-filter:blur(6px)}
+.top{display:flex;align-items:center;gap:8px;min-height:56px;margin:0 -4px 14px;position:sticky;top:0;z-index:4;background:rgba(30,155,87,.94);backdrop-filter:blur(6px)}
 .top h2{font-size:22px;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .top .sp{flex:1}
 .top .back.acc{color:var(--mu);display:grid;place-items:center;position:relative}
@@ -416,3 +416,14 @@ input.bad{border-color:var(--rd)!important}
 .rows button.lgrw .mono{width:40px;height:40px}
 .bd .bdi{background:rgba(255,255,255,.15);border-color:rgba(255,255,255,.35);color:#fff}.bdn{color:#fff}
 .pcard{background:#fff;color:var(--ink);border:0;border-radius:var(--r)}
+/* következetes színek (Ádám, 22:42): sárga = fő gomb, lila = Ki vagyok?, kék = átigazolások, narancs = edzés, piros = hiba/törlés, sötétzöld = bajnokság */
+.hbtn.wo{background:#fff;color:var(--or)}
+.rows .mono,.mono{background:var(--ink);color:#fff}
+/* maradék régi elemek */
+.card .pkchips button,.pkchips button{background:#fff;color:var(--ink);border:2px solid #E3EFE6;border-radius:20px}
+.pkchips button[aria-pressed=true]{background:var(--yl);color:var(--ink);border-color:var(--yl)}
+.trio .pl{background:#fff;color:var(--ink);border:0;border-radius:var(--r);box-shadow:0 4px 0 rgba(0,0,0,.14)}
+.pitch{background:repeating-linear-gradient(180deg,#2BB36A 0 46px,#27A862 46px 92px);border:3px solid #fff;border-radius:var(--r)}
+.pitch .frm{color:#fff}
+.card h3{color:var(--ink)}
+.duo{background:#fff;color:var(--ink);border:2px solid #E3EFE6}
