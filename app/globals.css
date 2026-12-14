@@ -254,3 +254,14 @@ input.bad{border-color:var(--er)!important;animation:shake .25s}
 .lvppl li:last-child{border-bottom:0}
 .lvppl .tag{font:600 12px var(--f-b),sans-serif;color:var(--mu);border:1px solid var(--ln);border-radius:var(--r);padding:2px 6px;margin-left:6px}
 .lvtab tr.off td{color:var(--mu)}
+
+/* Döntők kezdőcsapatai */
+.xi{margin-top:12px}.xi h3{margin:0 0 8px}
+.xr{display:grid;grid-template-columns:84px 1fr;gap:8px;align-items:start;padding:6px 0;border-top:1px solid var(--ln)}
+.xr .note{margin:4px 0 0;font-size:13px}
+.xr>div{display:flex;flex-wrap:wrap;gap:6px}
+.xp{display:inline-flex;align-items:center;min-height:32px;padding:4px 8px;background:var(--sf2);border:1px solid var(--ln);border-radius:var(--r);font-size:14px;font-weight:600}
+.xp.hit{background:var(--okbg);border-color:var(--ok)}
+.xp.gave{color:var(--mu);font-weight:400}
+.xp.new{animation:pop .4s ease}
+@media(prefers-reduced-motion:reduce){.xp.new{animation:none}}
