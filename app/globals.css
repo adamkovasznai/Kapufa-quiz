@@ -242,3 +242,15 @@ input.bad{border-color:var(--er)!important;animation:shake .25s}
 .cmenu{margin-top:0}
 .rules details{margin-top:8px}.rules summary{cursor:pointer;color:var(--mu);font-size:13px}.rules p:first-child{margin-top:0}
 .card .modes{margin:8px 0 0;font-size:13px;color:var(--tx);line-height:1.6}
+
+/* élő meccs */
+.lvbar{height:6px;background:var(--ln);border-radius:var(--r);overflow:hidden;margin:8px 0 0}
+.lvbar i{display:block;height:100%;background:var(--ac);transition:width .25s linear}
+.lvbar i.rev{background:var(--mu)}
+.lvcode{text-align:center}
+.lvcode b{display:block;font:800 44px var(--f-d),sans-serif;letter-spacing:.18em;margin-top:2px}
+.lvppl{list-style:none;padding:0;margin:8px 0 0}
+.lvppl li{padding:10px 0;border-bottom:1px solid var(--ln);font-weight:600}
+.lvppl li:last-child{border-bottom:0}
+.lvppl .tag{font:600 12px var(--f-b),sans-serif;color:var(--mu);border:1px solid var(--ln);border-radius:var(--r);padding:2px 6px;margin-left:6px}
+.lvtab tr.off td{color:var(--mu)}

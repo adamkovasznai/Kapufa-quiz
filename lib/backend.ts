@@ -176,8 +176,32 @@ export function makeBackend() {
     },
   };
 
+  // Élő meccs: Realtime csatorna szobánként (broadcast + presence), adatbázis-tábla nem kell hozzá
+  type LiveMeta = { id: string; nick: string; host: boolean };
+  type LiveOn = { st(p: any): void; ans(p: any): void; hello(p: any): void; bye(p: any): void; presence(l: LiveMeta[]): void; status(s: string): void };
+  const live = {
+    me: () => uid(),
+    join(code: string, meta: LiveMeta, on: LiveOn) {
+      const ch = sb.channel('kapufa-live-' + code, { config: { broadcast: { self: false, ack: false }, presence: { key: meta.id } } });
+      for (const ev of ['st', 'ans', 'hello', 'bye'] as const) ch.on('broadcast', { event: ev }, (m) => on[ev](m.payload));
+      ch.on('presence', { event: 'sync' }, () => {
+        const st = ch.presenceState() as Record<string, LiveMeta[]>;
+        on.presence(Object.values(st).map((a) => a[0]).filter(Boolean));
+      });
+      ch.subscribe(async (status) => {
+        if (status === 'SUBSCRIBED') { await ch.track(meta); on.status('on'); }
+        else on.status(status);
+      });
+      return {
+        send(event: string, payload: unknown) { ch.send({ type: 'broadcast', event, payload }); },
+        leave() { sb.removeChannel(ch); },
+      };
+    },
+  };
+
   return {
     async use(name: string) {
+      if (name === 'live') { await uid(); return live; }
       if (name === 'leagues') return leagues;
       if (name === 'auth') return auth;
       if (name === 'feedback') return {
