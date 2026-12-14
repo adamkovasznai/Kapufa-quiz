@@ -434,3 +434,6 @@ input.bad{border-color:var(--rd)!important}
 /* táblák: kevesebb vastag betű (Ádám) */
 td{font-weight:400}tr.me td{font-weight:500}tr.me td:first-child,tr.me td:nth-child(2){font-weight:600}
 td b{font-weight:600}
+/* gépelés: a javaslatlista lebegő réteg a mező alatt, nem tolja el a tartalmat */
+form.inp{position:relative}
+form.inp .sug{position:absolute;left:0;right:0;top:calc(100% - 6px);z-index:30;margin-top:0;box-shadow:0 10px 24px rgba(0,0,0,.25)}
