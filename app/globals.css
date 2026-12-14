@@ -324,3 +324,6 @@ table.tab td.c,table.tab th.c{text-align:center;color:var(--mu);font-size:14px}t
 .opts{display:flex;flex-direction:column;gap:8px;margin-bottom:14px}
 .opts button{display:flex;align-items:center;justify-content:space-between;min-height:48px;padding:0 14px;border-radius:var(--r);border:1px solid var(--ln);background:none;color:var(--tx);font:inherit;cursor:pointer}
 .opts button[aria-checked=true]{border-color:var(--tx);background:var(--sf2)}.opts small{color:var(--mu);font-size:13px}
+/* megerősítés: középre ugró ablak (Ádám, 2026-12-14) */
+.modal-bg{position:fixed;inset:0;z-index:10;background:rgba(5,10,7,.75);border:0;padding:0;cursor:default}
+.card.modal{position:fixed;z-index:11;left:50%;top:50%;transform:translate(-50%,-50%);width:calc(100% - 36px);max-width:440px;margin:0;box-shadow:0 12px 40px rgba(0,0,0,.5)}
