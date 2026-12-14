@@ -427,3 +427,7 @@ input.bad{border-color:var(--rd)!important}
 .pitch .frm{color:#fff}
 .card h3{color:var(--ink)}
 .duo{background:#fff;color:var(--ink);border:2px solid #E3EFE6}
+.card.lgempty{text-align:center;padding:22px 18px}
+.card.lgempty .mono{margin:0 auto 10px;width:52px;height:52px;border-radius:16px}
+.card.lgempty .note{margin:6px 0 14px}
+.card.lgempty .row .btn{min-height:48px}
