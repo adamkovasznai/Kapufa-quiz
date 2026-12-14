@@ -255,16 +255,22 @@ input.bad{border-color:var(--er)!important;animation:shake .25s}
 .lvppl .tag{font:600 12px var(--f-b),sans-serif;color:var(--mu);border:1px solid var(--ln);border-radius:var(--r);padding:2px 6px;margin-left:6px}
 .lvtab tr.off td{color:var(--mu)}
 
-/* Döntők kezdőcsapatai */
-.xi{margin-top:12px}.xi h3{margin:0 0 8px}
-.xr{display:grid;grid-template-columns:84px 1fr;gap:8px;align-items:start;padding:6px 0;border-top:1px solid var(--ln)}
-.xr .note{margin:4px 0 0;font-size:13px}
-.xr>div{display:flex;flex-wrap:wrap;gap:6px}
-.xp{display:inline-flex;align-items:center;min-height:32px;padding:4px 8px;background:var(--sf2);border:1px solid var(--ln);border-radius:var(--r);font-size:14px;font-weight:600}
+/* Döntők kezdőcsapatai: pálya a felállással */
+.xi{margin-top:12px}
+.pitch{position:relative;display:flex;flex-direction:column;justify-content:space-between;gap:14px;min-height:380px;padding:30px 6px 14px;border:1px solid var(--ln);border-radius:var(--r);
+  background:linear-gradient(var(--ln),var(--ln)) center/100% 1px no-repeat,radial-gradient(circle at 50% 50%,transparent 44px,var(--ln) 45px,transparent 46px),repeating-linear-gradient(0deg,#13241A 0 48px,#152a1d 48px 96px)}
+.pitch .frm{position:absolute;top:6px;left:8px;font:700 13px var(--f-b),sans-serif;color:var(--mu)}
+.pr{display:flex;justify-content:space-around;align-items:center;gap:4px}
+.xp{display:inline-flex;align-items:center;justify-content:center;min-height:34px;min-width:58px;max-width:92px;padding:4px 6px;background:var(--sf2);border:1px solid var(--ln);border-radius:var(--r);font-size:13px;font-weight:600;line-height:1.15;text-align:center;overflow-wrap:anywhere}
 .xp.hit{background:var(--okbg);border-color:var(--ok)}
 .xp.gave{color:var(--mu);font-weight:400}
 .xp.new{animation:pop .4s ease}
+.coach{display:flex;align-items:center;gap:10px;margin-top:8px}.coach .note{margin:0}.coach .xp{max-width:none}
 @media(prefers-reduced-motion:reduce){.xp.new{animation:none}}
+.xts{display:flex;justify-content:center;align-items:center;gap:8px;margin-top:8px;flex-wrap:wrap}
+.xt{font:700 20px var(--f-d),sans-serif;color:var(--mu);padding:2px 0;border-bottom:2px solid transparent}
+.xt.on{color:var(--tx);border-bottom-color:var(--ac)}
+.xt.dn{color:var(--tx)}
 
 /* ---- UX-terv 2026-12-14: alsó sáv, egy fő gomb, listasorok, rang, jelvények ---- */
 .app.withnav{padding-bottom:96px}
