@@ -57,10 +57,10 @@ W=[
 ]),
 ('Jamie Vardy','🏴\U000e0067\U000e0062\U000e0065\U000e006e\U000e0067\U000e007f','angol','csatár',[2010, 2020],[
  'Fiatalon orvosi síneket gyártó technikusként dolgoztam, miközben amatőr csapatban játszottam.',
- 'A Fleetwood Townból igazoltam a jelenlegi klubomhoz egymillió fontért.',
+ '2012-ben a Fleetwood Townból egymillió fontért, akkori non-league rekordösszegért igazoltam a Championshipbe.',
  '11 egymást követő Premier League-meccsen betaláltam, ez rekord.',
  '2016-ban szenzációs bajnoki címet nyertem a csapatommal.',
- 'Angol csatár vagyok, a Leicester City legendája, 2025-ben az olasz Cremonesébe igazoltam.',
+ 'Angol csatár vagyok, a Leicester City legendája, 2025-ben az olasz Cremonesébe, 2026-ban a Burnley-be igazoltam.',
 ]),
 ('Christian Eriksen','🇩🇰','dán','középpályás',[2010, 2020],[
  'Middelfartban születtem, Hollandiában, az Ajaxban lettem profi.',
