@@ -543,3 +543,5 @@ form.inp .sug{position:absolute;left:0;right:0;top:calc(100% - 6px);z-index:30;m
 .nxb>i{display:grid;place-items:center;flex:none;width:46px;height:46px;border-radius:50%;background:#FFF4D1;color:#A8680F}
 .nxb div{flex:1;min-width:0;font:500 13px/1.35 var(--f-b)}.nxb b{display:block;font:700 16px/1.3 var(--f-d);color:var(--ink)}
 @media (max-width:359px){.lad li{font-size:9.5px}.g4 button{font-size:11px}.bdg button{font-size:9.5px}.bdg i{width:42px;height:42px}.pfc .sh{width:68px;height:78px}.stat3 div{font-size:12px}}
+/* Másik csapat, ifista: a csapat alatt, hogy nyitott billentyűzetnél is látszódjon (Ádám, 2026-12-27) */
+.szo{margin-top:12px}.szo+.szf{margin-top:12px}
