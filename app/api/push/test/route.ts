@@ -19,7 +19,7 @@ export async function POST(req: Request) {
   const { data: subs, error } = await sb.from('push_subs').select('*').eq('user_id', u.user.id);
   if (error) return Response.json({ error: error.message }, { status: 500 });
   webpush.setVapidDetails('https://kapufa-quiz-ysxx.vercel.app', VAPID_PUBLIC, priv);
-  const payload = JSON.stringify({ title: 'Próbaértesítés ⚽', body: 'Működik! Reggel így szólunk, ha itt a mai forduló.', tag: 'kapufa-test', url: '/' });
+  const payload = JSON.stringify({ title: 'Próbaértesítés ⚽', body: 'Működik! Reggel így szólunk, ha itt a mai kihívás.', tag: 'kapufa-test', url: '/' });
   let sent = 0, failed = 0; const dead: string[] = [];
   await Promise.all((subs || []).map(async (s) => {
     try { await webpush.sendNotification({ endpoint: s.endpoint, keys: { p256dh: s.p256dh, auth: s.auth } }, payload, { TTL: 600 }); sent++; }

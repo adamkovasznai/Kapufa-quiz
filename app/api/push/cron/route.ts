@@ -19,8 +19,8 @@ function todayBudapest() {
 }
 
 const MSG = {
-  morning: { title: 'Itt a mai forduló ⚽', body: 'Új Ki vagyok? játékosok minden szinten, és új napi átigazolás-lista. Szerezd meg az első helyet a tabellán!', tag: 'kapufa-morning' },
-  evening: { title: 'Még nem játszottál ma', body: 'Éjfélig van időd a mai fordulóra. Pár perc az egész!', tag: 'kapufa-evening' },
+  morning: { title: 'Itt a mai kihívás ⚽', body: 'Új Ki vagyok? játékosok minden szinten, és új napi átigazolás-lista. Szerezd meg az első helyet a tabellán!', tag: 'kapufa-morning' },
+  evening: { title: 'Még nem játszottál ma', body: 'Éjfélig van időd a mai kihívásra. Pár perc az egész!', tag: 'kapufa-evening' },
 };
 
 export async function GET(req: Request) {
