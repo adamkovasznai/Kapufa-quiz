@@ -448,6 +448,10 @@ form.inp .sug{position:absolute;left:0;right:0;top:calc(100% - 6px);z-index:30;m
 .rows.ico button{gap:12px}.rows.ico button>span:nth-child(2){flex:1;min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:1px}
 .rows.ico .gi .ic,.rows .mono .ic{color:#fff}.rows button.lgrw>.mono{display:grid;place-items:center;gap:0}
 @media (max-width:359px){.logo h1{font-size:22px}.hrkc{padding-right:10px}.hrkc b{font-size:12px}}
+/* játékonként saját szín; lila = Ki vagyok?, kék = átigazolások */
+:root{--c-k3:#00897B;--c-mc:#D81B78;--c-fin:#A8680F;--c-abc:#6B8500;--c-solo:#51636E;--c-nat:#0A8FC2}
+.rows.ico .rec{flex:none;display:flex;flex-direction:column;align-items:flex-end;font:700 15px/1.2 var(--f-d);color:var(--ink);font-variant-numeric:tabular-nums}
+.rows.ico .rec small{font:500 12px var(--f-b);color:var(--ink2)}
 .two{display:flex;gap:10px;margin-top:14px}
 .two button{flex:1;min-height:44px;border:0;border-radius:12px;background:rgba(0,0,0,.18);color:#fff;font:500 15px var(--f-b);cursor:pointer}
 .lbl.first{margin-top:4px}
