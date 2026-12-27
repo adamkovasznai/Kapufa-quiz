@@ -91,3 +91,8 @@ test('rangsor: a többi játékos között, kevés e heti szezonnál az örök r
   assert.deepEqual([r.n, r.i, r.week], [3, 2, false]);
   assert.deepEqual([C.ranking([], me, 'H').n, C.ranking(null, me, 'H').n], [1, 0]);
 });
+
+test('rangsor bajnokságban: csak az e heti szezonok számítanak, akárhány haver játszott', () => {
+  const me = [80, 1, 1, 1], r = C.ranking([{ nick: 'A', z: { w: { H: [90, 1, 1, 1] }, b: [95, 1, 1, 1, 'x'] } }, { nick: 'B', z: { w: {}, b: [85, 1, 1, 1, 'x'] } }, { nick: 'C' }], me, 'H', true);
+  assert.deepEqual([r.n, r.i, r.week], [2, 1, true]);
+});
