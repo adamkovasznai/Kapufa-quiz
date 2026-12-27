@@ -430,6 +430,7 @@ form.inp .sug{position:absolute;left:0;right:0;top:calc(100% - 6px);z-index:30;m
 /* Főoldal, Haverok, Játékok (2026-12-27) */
 .hrkc{display:flex;align-items:center;gap:8px;min-height:44px;background:#fff;color:var(--ink);border:0;border-radius:22px;padding:4px 14px 4px 7px;font:inherit;text-align:left;cursor:pointer}
 .hrkc .sh{width:26px;height:30px;flex:none}.hrkc .sh path{fill:var(--yl);stroke:var(--ink);stroke-width:3}.hrkc .sh text{font-weight:800;fill:var(--ink)}
+.hrkc small{display:block;font:500 11px/1.2 var(--f-b);color:var(--ink2)}
 .hrkc b{display:block;font:700 13px/1.15 var(--f-b);white-space:nowrap}
 .hrkc .xpb{display:block;height:5px;margin-top:4px}.hrkc .xpb i{display:block;height:100%}
 .day{--mu:var(--ink2);background:#fff;color:var(--ink);border-radius:18px;box-shadow:0 5px 0 rgba(0,0,0,.14);padding:16px}
