@@ -10,6 +10,8 @@
   --ok:#5DB97C;--okbg:#17301F;--er:#E5676A;--erbg:#33191B;--ac:#E2BC45;--acbg:#2A2715;
   --pitch:#5DB97C;--r:4px}
 *{box-sizing:border-box;min-width:0}
+/* játék közben a lehúzás ne frissítse az oldalt (lib/stay.js) */
+html.ing,html.ing body{overscroll-behavior-y:none}
 html,body{margin:0;background:radial-gradient(120% 50% at 50% -10%,#16271D 0%,var(--bg) 60%) fixed var(--bg);color:var(--tx);font:16px/1.5 var(--f-b),system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
 .app{max-width:520px;margin:0 auto;padding:12px 18px 48px;min-height:100vh}
 h1,h2,h3,.dsp{font-family:var(--f-d),var(--f-b),sans-serif;margin:0;line-height:1.05;letter-spacing:.005em}
