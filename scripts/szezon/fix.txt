@@ -1,0 +1,18 @@
+[CB]
+92 Walter Samuel; 91 Sol Campbell; 90 Ricardo Carvalho; 89 Ronald Araújo; 84 Martín Cáceres, Javi Martínez, Michael Keane; 82 Lugano, Glik, Mina, Todibo, Boumsong, Danilo Pereira, Pezzella, Pubill, Chyhrynskyi, Coloccini, Juanito, Patrick Müller, Živković, Kapsis, Sanchís Hontiyuelo; 86 Frank Lebœuf; 79 Vallejo, Ogbonna, Paletta, Tolói, Klavan, Quansah, Zabarnyi, Nianzou, Wasilewski, Sergio Rodríguez García, Julien Rodriguez, Givet; 86 Eric García
+[CB RB]
+93 Lilian Thuram; 82 Micah Richards
+[LB]
+85 Jérémy Mathieu; 86 Amedeo Carboni; 85 Mathías Olivera; 79 Braafheid, van Aanholt, Angeliño, Warnock, Sergio Gómez, Baba Rahman
+[RB]
+90 Jérémie Frimpong; 83 De Sciglio, Calabria, Arias, Aleix Vidal, Ibarra, Clerc, Weiser, Sebescen, Neco Williams; 86 Nélson Semedo
+[CM]
+94 Patrick Vieira; 93 Roy Keane; 91 Arturo Vidal; 89 Blaise Matuidi; 86 Tymoshchuk, Mousa Dembélé, Fekir, Xavi Simons, Simon Rolfes, Guti; 85 Youri Djorkaeff; 86 Amine Adli; 84 Hasebe, Torreira, Gueye, Benayoun, Højbjerg, Cristante, Ugarte, Pedro Mendes, Zahović, Adrien Silva, Lemina, İnler, Trochowski, Šmicer, Brocchi, Christoph Kramer, Akis Zikos; 82 Delph, Endo, Larsson Sebastian, Sebastian Rode, Pessina, Saelemaekers, Almada, Amiri, Cabella, Soler, Klaassen, Romeu, Larsson, Rafinha, Aleñá, Grujić, Héctor Herrera, Arthur Melo, Kalvin Phillips, Nico Paz, Harvey Elliott, Rincón, Guido Rodríguez; 84 Leonardo Araújo, Mathieu Valbuena, Mathieu Flamini; 87 William Carvalho
+[RB CM]
+91 Kimmich
+[RW LW]
+90 Son; 84 Minamino, Lingard, Azmoun, Thorgan Hazard, Zaha, Giaccherini; 82 Pjaca, Guedes, Sosa, Cuenca, Vieirinha, Mark González, Kakuta, Halilović, Jeffrén, Harry Wilson, Reiss Nelson, Ilie, Papu Gómez, Berardi, Dejagah, Luiz Araújo, Adama Traoré, Pranjić, Sabitzer, Stoch
+[ST]
+97 Ronaldo; 91 Michael Owen; 88 Claudio Pizarro; 83 Kramarić, Batshuayi, Soldado, Hugo Almeida, Salas, Belotti, Borini, Mariano Díaz, Iglesias, Bobic, Okafor, Juan Sánchez Romero, Di Vaio, Maxi López, Ings, Hložek; 85 Fraizer Campbell; 80 Macheda, Diouf, Szalai, Aliadière, Bahebeck, Delap, Obinna, Vietto, Streller, Mayoral, Víctor Muñoz, Ayoze Pérez, Jordan Ayew, Piazon, Sandro Ramírez, Broja, Bertrand Traoré; 84 Kevin-Prince Boateng; 91 Marcus Thuram; 86 Nelson Valdez
+[GK]
+83 Cillessen, Rulli, Armani, Vorm, Zieler; 80 Eduardo Carvalho, Lindegaard, Adán, Masip, Danny Ward, Peña, Tenas, Olazábal, Pantilimon, Chalkias, Ben Amos, Audero, Luca Zidane

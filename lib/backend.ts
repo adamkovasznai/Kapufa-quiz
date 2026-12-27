@@ -1,5 +1,6 @@
 // Supabase-adapter: ugyanazt a kis felületet adja, amit a játékmotor a pilotban használt
 // (db.doc('players/<id>').get/set, db.collection('players').onSnapshot, user.id()).
+import { mergeSz } from './szezon-core.js';
 import { createClient, SupabaseClient } from '@supabase/supabase-js';
 
 type Doc = { nick?: string; days?: Record<string, unknown>; solo?: Record<string, unknown> };
@@ -102,6 +103,8 @@ export function makeBackend() {
         const { data: t } = await sb.from('players').select('*').eq('id', id).maybeSingle();
         const tgt = (t as Row) || { id };
         const days = Object.assign({}, old.days || {}, tgt.days || {});
+        // a két fiók szezonjaiból hetente a jobbik marad
+        if (old.days?._sz || tgt.days?._sz) (days as Record<string, unknown>)._sz = mergeSz(tgt.days?._sz, old.days?._sz);
         const solo: Record<string, unknown> = Object.assign({}, tgt.solo || {});
         for (const [k, v] of Object.entries(old.solo || {})) {
           const a = Number(solo[k]), b = Number(v);
