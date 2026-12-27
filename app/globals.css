@@ -310,18 +310,10 @@ table.tab td.c,table.tab th.c{text-align:center;color:var(--mu);font-size:14px}t
 .rnkn{font:700 20px var(--f-d),sans-serif}
 .rnkh .note{margin:0;font-size:12px;text-align:right}
 .xpb{height:6px;background:var(--ln);border-radius:3px;overflow:hidden;margin-top:6px}.xpb i{display:block;height:100%;background:var(--ac)}
-.rnk.big{background:var(--sf);border:1px solid var(--ln);border-radius:var(--r);padding:16px;margin:0 0 18px}.rnk.big .rnkn{font-size:36px}
 .rnk.sm{margin:12px 0 0}.rnk.sm .rnkn{font-size:16px}
 .xpt{background:var(--sf);border:1px solid var(--ac);border-radius:var(--r);padding:12px 14px;margin:0 0 14px}
 .xph{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}.xph b{font:700 22px var(--f-d),sans-serif;color:var(--ac)}.xph .note{margin:0;font-size:12px}
 .xpup,.xpbg{margin:8px 0 0;display:flex;align-items:center;gap:6px}.xpbg .ic{color:var(--ac)}
-.stat3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0 0 6px}
-.stat3 b{display:flex;align-items:center;gap:4px;font:700 28px var(--f-d),sans-serif}.stat3 b .ic{color:var(--ac)}.stat3 span{display:block;color:var(--mu);font-size:13px;line-height:1.3}
-.bdg{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px 6px;margin:8px 0 4px}
-.bd{display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center}
-.bdi{width:48px;height:48px;display:grid;place-items:center;border:1px solid var(--ln);border-radius:var(--r);color:#4C6354}
-.bd.on .bdi{border-color:var(--ac);color:var(--ac);background:var(--acbg)}
-.bdn{font-size:11px;line-height:1.2;color:var(--mu)}.bd.on .bdn{color:var(--tx)}
 .card.hero h3{margin:0}
 .sheet-bg{position:fixed;inset:0;z-index:8;background:rgba(5,10,7,.7);border:0;padding:0;cursor:default}
 .sheet{position:fixed;left:0;right:0;bottom:0;z-index:9;max-width:520px;margin:0 auto;background:var(--sf);border-top:1px solid var(--ln);border-radius:var(--r) var(--r) 0 0;padding:14px 18px calc(22px + env(safe-area-inset-bottom));max-height:85vh;overflow:auto}
@@ -383,7 +375,6 @@ input.bad{border-color:var(--rd)!important}
 .xpb{background:#E3EFE6;border-radius:10px;height:10px;overflow:hidden}.xpb i{background:linear-gradient(90deg,var(--yl),#FF8A1A);border-radius:10px}
 .xpt{--tx:var(--ink);--mu:var(--ink2);--ac:#157A43;background:#fff;color:var(--ink);border:0;border-radius:16px;box-shadow:0 5px 0 rgba(0,0,0,.14);font-weight:500}
 ul.res.card{padding:4px 14px}
-.bd.on .bdi{background:var(--yl);color:var(--ink);border-color:var(--yld)}
 /* új főoldal (Gyep) */
 .lgi.mono,.mono{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;color:#fff;font-weight:800;font-size:14px;flex:none}
 .rows button.lgrw{gap:12px;align-items:center}
@@ -391,10 +382,8 @@ ul.res.card{padding:4px 14px}
 .plc{font:800 26px var(--f-d);color:var(--ink)}.plc.first{color:var(--yld)}
 .lbl small{display:inline}
 .clues li{background:#fff;color:var(--ink);border:0;border-radius:var(--r);box-shadow:0 4px 0 rgba(0,0,0,.14);--tx:var(--ink);--mu:var(--ink2)}
-.rnk.big{background:#fff;color:var(--ink);border:0;border-radius:var(--r);box-shadow:0 5px 0 rgba(0,0,0,.14);--tx:var(--ink);--mu:var(--ink2);--ln:#E3EFE6}
 .rows button.lgrw>span:nth-child(2){display:flex;flex-direction:column;align-items:flex-start;gap:1px}
 .rows button.lgrw .mono{width:40px;height:40px}
-.bd .bdi{background:rgba(255,255,255,.15);border-color:rgba(255,255,255,.35);color:#fff}.bdn{color:#fff}
 .pcard{background:#fff;color:var(--ink);border:0;border-radius:var(--r)}
 /* következetes színek (Ádám, 22:42): sárga = fő gomb, lila = Ki vagyok?, kék = átigazolások, narancs = edzés, piros = hiba/törlés, sötétzöld = bajnokság */
 .rows .mono,.mono{background:var(--ink);color:#fff}
@@ -466,3 +455,95 @@ form.inp .sug{position:absolute;left:0;right:0;top:calc(100% - 6px);z-index:30;m
 .lbl.first{margin-top:4px}
 .card.live .note{margin:0 0 12px}.card.live .btn+.btn{margin-top:12px}
 .tabbar button{position:relative}.udot{position:absolute;top:8px;left:calc(50% + 8px);width:9px;height:9px;border-radius:50%;background:var(--rd)}
+
+/* ---- Szezon (2026-12-27): főoldali kártya, pörgetés, pálya, szezon vége, heti tabella ---- */
+:root{--c-sz:#1E9B57}
+.jrs{flex:none;display:block}
+.szbig{min-height:56px;font-size:18px}
+.szh{background:#fff;color:var(--ink);border-radius:18px;box-shadow:0 5px 0 rgba(0,0,0,.14);padding:18px 16px 20px;margin:0 0 14px}
+.szh h2{margin:0;font:800 27px var(--f-d);color:var(--ink)}.szh>p{margin:4px 0 0;color:var(--ink2);font-size:15px;line-height:1.35}
+.szh .js{display:flex;justify-content:space-between;margin:14px 0}
+.szh .js .jrs{width:14%;max-width:46px;height:auto}
+.szh .s2{display:flex;border-top:1px solid #E3EFE6;border-bottom:1px solid #E3EFE6;margin:0 0 16px;padding:10px 0}
+.szh .s2 div{flex:1;min-width:0}.szh .s2 div+div{border-left:1px solid #E3EFE6;padding-left:16px}
+.szh .s2 b{display:block;font:800 26px/1.1 var(--f-d)}.szh .s2 small{display:block;color:var(--ink2);font-size:13px;line-height:1.3}
+.rows.ico button.sub{padding-left:10px}.rows.ico button .st{flex:none}
+.szct{flex:none;font:700 15px var(--f-b);padding-right:4px}
+.szr{position:relative;background:#fff;border-radius:18px;box-shadow:0 5px 0 rgba(0,0,0,.14);overflow:hidden;height:216px;color:var(--ink)}
+.szr .rw{display:flex;align-items:center;gap:14px;height:72px;padding:0 20px;font:700 21px var(--f-d);box-sizing:border-box}
+.szr .rw span{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.szr .rw em{font-style:normal;font-weight:500;color:var(--ink2)}
+.szr .o{opacity:.35}.szr .m,.szr .mk{background:var(--yl)}.szr .m.q{justify-content:center;font-size:20px;text-align:center}
+.szr .mk{position:absolute;left:0;right:0;top:72px;height:72px}
+.szr .st{position:relative;animation:szroll 1150ms cubic-bezier(.12,.6,.2,1) both;will-change:transform}
+@keyframes szroll{from{transform:translateY(0)}to{transform:translateY(var(--to))}}
+.szr+.szbig{margin:18px 0 20px}.szbig:disabled{opacity:.7}
+.szp{position:relative;height:392px;background:repeating-linear-gradient(180deg,#2BB36A 0 44px,#27A862 44px 88px);border:3px solid #fff;border-radius:14px;overflow:hidden;margin-top:14px}
+.szp:before{content:"";position:absolute;left:50%;top:-52px;width:104px;height:104px;margin-left:-54px;border:2px solid rgba(255,255,255,.55);border-radius:50%}
+.szp:after{content:"";position:absolute;left:25%;right:25%;bottom:-2px;height:50px;border:2px solid rgba(255,255,255,.55)}
+.szpl{position:absolute;width:88px;margin-left:-44px;text-align:center;z-index:2}
+.szpl i{width:38px;height:38px;margin:0 auto;border-radius:50%;display:grid;place-items:center;font:800 15px var(--f-d);background:#fff;color:var(--ink);box-shadow:0 3px 0 rgba(0,0,0,.18);box-sizing:border-box}
+.szpl span{display:block;margin-top:5px;font:500 13px/1.15 var(--f-b);color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.szpl.e i{background:rgba(0,0,0,.2);color:#fff;border:2px dashed rgba(255,255,255,.8);box-shadow:none;font-size:12px;font-weight:700}
+.szpl.y i{background:#DDE8E0}.szpl.w i{background:var(--rd);color:#fff}
+.szpl.in i{animation:szin .45s cubic-bezier(.2,1.6,.4,1) both;background:var(--yl)}
+@keyframes szin{from{transform:scale(.2)}to{transform:scale(1)}}
+.szt{display:flex;align-items:center;gap:14px;background:#fff;color:var(--ink);border-radius:18px;box-shadow:0 5px 0 rgba(0,0,0,.14);padding:12px 16px}
+.szt>div{flex:1;min-width:0}.szt b{display:block;font:800 23px/1.15 var(--f-d)}.szt div small{display:block;color:var(--ink2);font-size:14px;line-height:1.3;margin-top:2px}
+.szk{flex:none;display:grid;grid-template-columns:repeat(3,auto);gap:4px;justify-content:center}.szk i{width:11px;height:11px;border-radius:50%;background:#DDE8E0}.szk i.on{background:var(--yl)}
+.szk small{grid-column:1/-1;color:var(--ink2);font-size:12px;text-align:center}
+.szf{margin:14px 0 0}.szf input{width:100%;box-sizing:border-box;border-radius:14px}
+/* a javaslatok és az üzenet ugyanazon a fix helyen: gépelés közben nem ugrál a pálya */
+.szs{height:58px;display:flex;align-items:center;overflow:hidden}
+.szs p{margin:0;font-size:15px;line-height:1.3;color:#fff}.szs p.er{background:var(--rd);border-radius:10px;padding:7px 12px}.szs p.ok{font-weight:600}
+.szs .sug{position:static;display:flex;gap:8px;width:100%;margin:0;background:none;box-shadow:none;border:0;border-radius:0;overflow-x:auto;scrollbar-width:none}
+.szs .sug::-webkit-scrollbar{display:none}
+.szs .sug button{flex:none;width:auto;background:#fff;color:var(--ink);border:0;border-radius:20px;min-height:44px;padding:0 14px;font:500 15px var(--f-b);white-space:nowrap}
+.szf+.szp{margin-top:0}
+.two button:disabled{opacity:.5}.two button.sure{background:var(--rd)}.two button .ic{vertical-align:-3px}
+.szn{text-align:center;margin:12px 0 0;font-size:14px;color:#fff}.szl{background:none;border:0;color:#fff;font:500 14px var(--f-b);text-decoration:underline;text-underline-offset:3px;min-height:44px;padding:0 12px;cursor:pointer}
+.sze{text-align:center;padding:0 0 14px}.sze>span{display:inline-block;background:rgba(0,0,0,.18);border-radius:20px;padding:7px 14px;font:600 14px var(--f-b)}.sze>span.new{background:var(--yl);color:var(--ink);font-weight:700}
+.sze .n{font:700 24px var(--f-d);margin-top:6px}.sze .n b{font:800 82px/1 var(--f-d);letter-spacing:-.02em;text-shadow:0 4px 0 rgba(0,0,0,.14);font-variant-numeric:tabular-nums}.sze p{margin:6px 0 0;font-size:16px}
+.szb{background:#fff;color:var(--ink);border-radius:16px;box-shadow:0 5px 0 rgba(0,0,0,.14);overflow:hidden;margin:0 0 18px}
+.szb .r{display:flex;align-items:center;gap:10px;padding:0 16px;min-height:46px;font-size:16px;border-bottom:1px solid #E3EFE6}.szb .r:last-child{border:0}
+.szb .p{width:24px;color:var(--ink2)}.szb .m{flex:1;min-width:0}.szb .r b{font-weight:700;font-variant-numeric:tabular-nums}.szb .r.me{background:#FFF4D1;font-weight:600}
+.szb .r small{display:block;color:var(--ink2);font-size:13px;font-weight:400;margin-top:1px}.szb.l .r{min-height:66px}.szb.l .r b{font:800 23px var(--f-d)}
+.szw{background:rgba(0,0,0,.18);border-radius:14px;padding:12px 14px;margin:0 0 18px;font-size:15px;line-height:1.4;color:#fff}.szw b{font-weight:700}
+.szsg{display:flex;background:rgba(0,0,0,.18);border-radius:12px;padding:4px;margin:0 0 16px}
+.szsg button{flex:1;min-height:44px;border:0;background:none;color:#fff;border-radius:9px;font:500 15px var(--f-b);cursor:pointer;padding:0 4px}.szsg button[aria-pressed=true]{background:#fff;color:var(--ink);font-weight:700}
+.szhd{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin:0 2px 10px;font-size:14px}.szhd h3{font:800 21px var(--f-d);margin:0;flex:none}.szhd span{text-align:right}
+@media (prefers-reduced-motion:reduce){.szpl.in i{animation:none}}
+.msg+.szr,.msg+.szbig{margin-top:14px}.szn+.two{margin-top:14px}#szxp{margin-top:18px}#szxp:empty{display:none}.szn+.rows{margin-top:18px}
+
+/* Profil (2026-12-27) */
+.pfc{position:relative;overflow:hidden;background:linear-gradient(160deg,#FFD65A,#FFC21A 55%,#F5A800);color:var(--ink);border-radius:20px;padding:18px 16px 16px;box-shadow:0 5px 0 #C98A00}
+.pfc::before{content:"";position:absolute;right:-50px;top:-60px;width:210px;height:210px;border-radius:50%;border:16px solid rgba(255,255,255,.28)}
+.pfc>*{position:relative}
+.pfc .h{display:flex;gap:16px;align-items:center}.pfc .h>div{min-width:0}
+.pfc .sh{width:86px;height:98px;flex:none}.pfc .sh path{fill:#fff;stroke:var(--ink);stroke-width:2.4}.pfc .sh text{font-weight:800;fill:var(--ink)}
+.pfc h2{margin:0;font:800 27px/1.1 var(--f-d);color:var(--ink);overflow-wrap:anywhere}.pfc p{margin:4px 0 0;font:700 17px var(--f-b)}
+.pfc .b{height:12px;margin:16px 0 6px;border-radius:8px;background:rgba(20,52,31,.18);overflow:hidden}.pfc .b i{display:block;height:100%;border-radius:8px;background:var(--ink)}
+.pfc small{font:500 14px var(--f-b)}
+.lad{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:2px}
+.lad li{text-align:center;font:500 11px/1.2 var(--f-b);color:#fff}
+.lad i{display:grid;place-items:center;width:28px;height:28px;margin:0 auto 6px;border-radius:50%;background:rgba(0,0,0,.22);font:700 13px var(--f-b)}
+.lad .ok i{background:#fff;color:#157A43}.lad .on{font-weight:700}.lad .on i{background:var(--yl);color:var(--ink);box-shadow:0 0 0 3px #fff}
+.stat3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:18px 0 0}
+.stat3 div{background:#fff;color:var(--ink);border-radius:14px;box-shadow:0 4px 0 rgba(0,0,0,.14);padding:12px 4px;text-align:center;font:500 13px/1.25 var(--f-b)}
+.stat3 b{display:flex;justify-content:center;align-items:center;gap:4px;font:800 25px/1.2 var(--f-d)}.stat3 .ic{color:var(--or)}
+.g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px 2px;background:#fff;border-radius:16px;box-shadow:0 5px 0 rgba(0,0,0,.14);padding:8px 6px}
+.g4 button{display:block;min-width:0;padding:8px 0;border:0;border-radius:12px;background:none;color:var(--ink);font:500 12px/1.25 var(--f-b);text-align:center;cursor:pointer}
+.g4 i{display:grid;place-items:center;width:42px;height:42px;margin:0 auto 5px;border-radius:12px;color:#fff}
+.g4 b{display:block;font:700 16px/1.25 var(--f-d);font-variant-numeric:tabular-nums}.g4 b.no{color:var(--ink2)}
+.bdg{grid-template-columns:repeat(5,minmax(0,1fr))}
+.bdg button{align-self:start;color:var(--ink2)}.bdg button.on{color:var(--ink)}
+.bdg i{width:48px;height:48px;border-radius:50%;background:#EAF2EC;color:#8AA493}.bdg .on i{color:#fff}
+.bdg [aria-pressed=true] i{box-shadow:0 0 0 2px #fff,0 0 0 4px var(--ink)}
+.nxb{display:flex;gap:12px;align-items:center;min-height:78px;background:#fff;color:var(--ink2);border-radius:14px;box-shadow:0 5px 0 rgba(0,0,0,.14);padding:12px 14px;margin-bottom:14px}
+.nxb>i{display:grid;place-items:center;flex:none;width:46px;height:46px;border-radius:50%;background:#FFF4D1;color:#A8680F}
+.nxb div{flex:1;min-width:0;font:500 13px/1.35 var(--f-b)}.nxb b{display:block;font:700 16px/1.3 var(--f-d);color:var(--ink)}
+@media (max-width:359px){.lad li{font-size:9.5px}.g4 button{font-size:11px}.bdg button{font-size:9.5px}.bdg i{width:42px;height:42px}.pfc .sh{width:68px;height:78px}.stat3 div{font-size:12px}}
+/* Másik csapat, ifista: a csapat alatt, hogy nyitott billentyűzetnél is látszódjon (Ádám, 2026-12-27) */
+.szo{margin-top:12px}.szo+.szf{margin-top:12px}
+.szb>button{display:block;width:100%;min-height:46px;border:0;background:none;color:var(--ink2);font:500 15px var(--f-b);cursor:pointer}
+.szn.up{margin:-6px 0 16px}

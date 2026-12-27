@@ -29,6 +29,7 @@ Ha a Supabase nem érhető el, az app offline módban indul: játszani lehet, a 
 
 - `lib/engine.js` – a játék motorja (a Claude-os pilotból átemelve).
 - `lib/backend.ts` – Supabase-adapter (bejelentkezés, `players` tábla, élő frissítés).
+- `lib/szezon.js`, `lib/szezon-core.js`, `lib/szezon-data.json` – a Szezon (alapjáték): képernyők, tiszta logika, keretek és erők (készítése: `scripts/szezon`).
 - `lib/data.json` – ellenőrzött kérdésbank (forrásai: a pilot `whoami_*.json`, `top10_*.json`, `klub3.json` fájljai).
 - `public/names.json` – ~35 600 játékosnév a névkiegészítéshez.
 - `public/sw.js`, `public/manifest.webmanifest` – telepíthető PWA, offline indulás.

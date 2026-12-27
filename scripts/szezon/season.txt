@@ -1,0 +1,48 @@
+Lamine Yamal 2024=91;2025=95;2026=95
+Kylian Mbappé 2017=90;2018=94;2019=95
+Lionel Messi 2005=84;2006=91;2022=97
+Luka Modrić 2018=96;2020=93;2022=94;2024=89
+Cristiano Ronaldo 2007=94;2008=97;2016=97;2017=97;2018=97
+Paolo Maldini 2003=94;2004=94;2005=93;2007=91
+Javier Zanetti 2009=93;2010=93
+Andrea Pirlo 2012=95;2013=94;2014=93;2015=92
+Fabio Cannavaro 2006=95;2007=91;2008=90
+Karim Benzema 2022=97;2020=94;2007=80;2008=88
+Iker Casillas 2000=87;2001=88;2002=90;2003=92
+Cesc Fàbregas 2004=72;2006=89;2008=91
+Jude Bellingham 2024=94
+João Neves 2025=91
+Désiré Doué 2025=91;2026=93
+Pau Cubarsí 2025=88;2026=90
+Toni Kroos 2008=76;2010=82;2012=90;2024=94
+Robert Lewandowski 2011=82;2012=90;2023=92;2025=92;2026=88
+Zlatan Ibrahimović 2013=94;2014=95;2015=94;2016=95;2022=84
+Didier Drogba 2010=95;2012=93
+Frank Lampard 2010=94;2012=92
+John Terry 2012=92;2015=91
+Thiago Silva 2021=90
+Dani Alves 2015=92;2016=91;2018=89;2019=88
+Gianluigi Donnarumma 2020=91
+Ryan Giggs 2007=91;2008=90;2009=90;2011=90
+Paul Scholes 2007=94;2008=93;2009=91;2011=90
+Wayne Rooney 2007=92;2008=93
+Franck Ribéry 2013=95
+Ronaldo 2002=97;2003=96;2007=88
+Francesco Totti 2001=94;2006=93
+Lilian Thuram 2000=93
+Didier Deschamps 2000=89
+Laurent Blanc 2000=91
+Fernando Hierro 2002=90;2003=88
+Jamal Musiala 2023=91
+Florian Wirtz 2024=92
+Xavi Simons 2023=80
+Pedri 2023=91;2025=94
+Gavi 2023=88
+Luis Suárez 2021=91
+Thomas Müller 2010=88
+David Beckham 2013=84
+Oliver Kahn 2001=95;2006=90;2008=88
+Vitinha 2023=84;2024=91
+Warren Zaïre-Emery 2024=86
+Harry Kane 2025=95;2026=95
+Bukayo Saka 2026=93
