@@ -96,3 +96,10 @@ test('rangsor bajnokságban: csak az e heti szezonok számítanak, akárhány ha
   const me = [80, 1, 1, 1], r = C.ranking([{ nick: 'A', z: { w: { H: [90, 1, 1, 1] }, b: [95, 1, 1, 1, 'x'] } }, { nick: 'B', z: { w: {}, b: [85, 1, 1, 1, 'x'] } }, { nick: 'C' }], me, 'H', true);
   assert.deepEqual([r.n, r.i, r.week], [2, 1, true]);
 });
+
+test('félkész szezon túléli az adatbővítést: a nevek alapján új sorszámot kap, a régi csapat helyett új jön', () => {
+  const m = D.p.findIndex((p) => p[0] === 'Lionel Messi'), o = { t: 5, used: [5], no: [1], tries: 1, left: 1, xi: [null, { i: 9999, n: 'Lionel Messi', r: 95, pos: ['RW'] }, { i: -1, n: 'Ifista', y: 1, r: 60, pos: [] }] };
+  const r = C.migrate(D, o);
+  assert.deepEqual([r.t, r.used, r.xi[1].i, r.xi[2].i, r.left, r.v], [null, [], m, -1, 1, D.t.length]);
+  assert.equal(C.migrate(D, r), r);
+});

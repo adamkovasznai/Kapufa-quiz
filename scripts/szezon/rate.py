@@ -33,13 +33,26 @@ for l in list(open('ratings.txt'))+['#FIX']+list(open('fix.txt')):
 for p,x in R.items():
     if x['r']<=88 and not x['fx']:
         l=P[p]['l'];x['r']-=0 if l>=62 else 1 if l>=52 else 2 if l>=44 else 3 if l>=36 else 4 if l>=28 else 5
+# 2. bővítés: csak azok, akiknek még nincs erejük; a szám a legjobb éveiket jelenti, ismertség szerinti levonás nincs
+R0=set(R)
+for l in open('ratings2.txt'):
+    l=l.strip()
+    if l.startswith('['): pos=l[1:-1].split();continue
+    for seg in l.split(';'):
+        m=re.match(r'\s*(\d+) (.*)',seg)
+        for n in m[2].split(','):
+            w=set(nz(n).split());h=[p for p in P if w<=IDX[p] and p not in R0 and (grp(P[p])=='GK')==(pos[0]=='GK')]
+            ex=[p for p in h if nz(P[p]['n'])==nz(n) or nz(P[p]['t'])==nz(n)];h=ex or h
+            if not h: no.append('R2 '+n.strip());continue
+            p=max(h,key=lambda p:P[p]['l'])
+            R[p]=dict(r=int(m[1]),pos=sorted(set(R.get(p,{}).get('pos',[])+pos),key=lambda q:q!=pos[0]))
 for l in open('ovr.txt'):
     n,v=l.strip().rsplit('=',1);v=v.split();h=[p for p in P if nz(P[p]['n'])==nz(n) or nz(P[p].get('xn',''))==nz(n)]
     if not h: no.append('OVR '+n);continue
     h=max(h,key=lambda p:P[p]['l']);R[h]=dict(r=int(v[0]),pos=v[1].split(',') if len(v)>1 else (R[h]['pos'] if h in R else ['CM']))
 json.dump(R,open('data/rate.json','w'))
 if __name__=='__main__':
-    print(len(R));print('NINCS',[n for n in no if n.startswith('OVR') or n in open('fix.txt').read()]);
+    print(len(R));print('NINCS',[n for n in no if n[:2] in('OV','R2') or n in open('fix.txt').read()]);
     for r in range(98,86,-1): print(r,'; '.join(P[p]['n']+' '+'/'.join(x['pos']) for p,x in R.items() if x['r']==r))
     from dump import sel
     for g in ('GK','CB','FB','W','ST','M'):

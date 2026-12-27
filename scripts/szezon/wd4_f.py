@@ -1,7 +1,7 @@
 import json,time,urllib.request,urllib.parse
 from concurrent.futures import ThreadPoolExecutor
 UA={'User-Agent':'quiz-research/1.0'}
-EN={'Franciaország':'France','Görögország':'Greece','Spanyolország':'Spain','Portugália':'Portugal','Olaszország':'Italy','Brazília':'Brazil','Németország':'Germany','Argentína':'Argentina'}
+EN={'Franciaország':'France','Görögország':'Greece','Spanyolország':'Spain','Portugália':'Portugal','Olaszország':'Italy','Brazília':'Brazil','Németország':'Germany','Argentína':'Argentina','Hollandia':'Netherlands','Csehország':'Czech Republic','Oroszország':'Russia','Törökország':'Turkey','Wales':'Wales','Anglia':'England','Dánia':'Denmark','Dél-Korea':'South Korea','Uruguay':'Uruguay','Horvátország':'Croatia','Belgium':'Belgium','Marokkó':'Morocco'}
 def q(s):
     for i in range(4):
         try: return json.load(urllib.request.urlopen(urllib.request.Request('https://query.wikidata.org/sparql?format=json',data=urllib.parse.urlencode({'query':s}).encode(),headers=UA),timeout=60))['results']['bindings']
