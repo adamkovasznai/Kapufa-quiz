@@ -15,16 +15,17 @@ def tpl(s):  # keret-sablonok nevei
     out=set()
     for t in re.findall(r'\{\{\s*(?:[Ee]?fs player|[Ff]ootball squad player|[Ee]xtended football squad player|[Ee]fs player)[^\n]*',s): out|=links(t)
     return out
-def squad(n,y):
-    s=raw(title(n,y));L={nz(a) for a in links(s)};tp={nz(a) for a in tpl(s)};out={}
+def squad(n,y,nl=False):
+    s='' if nl else raw(title(n,y));L={nz(a) for a in links(s)};tp={nz(a) for a in tpl(s)};out={}
     for p,rs in D[n].items():
         for x in rs:
             a=int(x['s'][:4]);am=int(x['s'][5:7]) if int(x['sp'])>=10 else 0;b=int(x['e'][:4]) if 'e' in x else 2027
-            keys={nz(x.get('t','~')),nz(x['n'])};inl=bool(keys&L);intp=bool(keys&tp)
+            keys={nz(x.get('t','~')),nz(x['n'])};inl=not L or bool(keys&L);intp=bool(keys&tp)
             full=a<=y-1 and b>=y
             winter=a==y and ((am in(1,2)) or intp) 
             left=b==y-1 and a<=y-1 and intp
             if (full or winter or left) and inl: out[p]=dict(x,tp=intp,full=full)
+    if len(out)<17 and not nl: return squad(n,y,True) # hiányos szezoncikk: csak a Wikidata
     return out,len(tp)
 if __name__=='__main__':
     tot=miss=0

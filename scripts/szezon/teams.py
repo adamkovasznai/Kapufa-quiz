@@ -5,3 +5,6 @@ CH={'e':'Manchester United,Arsenal,Manchester United,Arsenal,Chelsea,Chelsea,Man
 'i':'Roma,Juventus,Juventus,AC Milan,,Inter,Inter,Inter,Inter,Inter,AC Milan,Juventus,Juventus,Juventus,Juventus,Juventus,Juventus,Juventus,Juventus,Juventus,Inter,AC Milan,Napoli,Inter,Napoli',
 'g':'Bayern München,Borussia Dortmund,Bayern München,Werder Bremen,Bayern München,Bayern München,Stuttgart,Bayern München,Wolfsburg,Bayern München,Borussia Dortmund,Borussia Dortmund'+',Bayern München'*11+',Bayer Leverkusen,Bayern München',
 'f':'Nantes'+',Lyon'*7+',Bordeaux,Marseille,Lille,Montpellier'+',Paris Saint-Germain'*4+',Monaco,Paris Saint-Germain,Paris Saint-Germain,Paris Saint-Germain,Lille'+',Paris Saint-Germain'*4}
+
+from teams2 import C2
+C.update(C2)
