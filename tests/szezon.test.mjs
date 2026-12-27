@@ -82,3 +82,12 @@ test('két mentés egyesítése: minden hétből a jobbik', () => {
   assert.deepEqual([m.w.a[0], m.w.b[0], m.b[0], m.n], [55, 60, 60, 3]);
   assert.deepEqual(C.mergeSz(null, null), C.EMPTY());
 });
+
+test('rangsor: a többi játékos között, kevés e heti szezonnál az örök rekordokhoz mérve', () => {
+  const z = (w, b) => ({ w: w ? { H: [w, 1, 1, 1] } : {}, b: [b, 1, 1, 1, 'x'] }), me = [80, 1, 1, 1];
+  let r = C.ranking([{ nick: 'A', z: z(90, 95) }, { nick: 'B', z: z(70, 85) }, { nick: 'C', z: z(80, 80) }, { nick: 'D' }], me, 'H');
+  assert.deepEqual([r.n, r.i, r.week], [4, 1, true]);
+  r = C.ranking([{ nick: 'A', z: z(90, 95) }, { nick: 'B', z: z(0, 85) }], me, 'H');
+  assert.deepEqual([r.n, r.i, r.week], [3, 2, false]);
+  assert.deepEqual([C.ranking([], me, 'H').n, C.ranking(null, me, 'H').n], [1, 0]);
+});
