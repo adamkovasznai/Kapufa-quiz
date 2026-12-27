@@ -47,7 +47,7 @@ for c,n,y in W:
         x=I.get(t)
         if not x: un.append((n,y,t,pos));continue
         add(x['p'],clean(t),t,x.get('b'),x['l'],x.get('po'));ids.add(x['p'])
-    for nm,pos in XI[(c,n,y)]:
+    for nm,pos in XI.get((c,n,y),[]):
         h=match(nm,ids)
         if not h: un.append((n,y,nm,pos));continue
         P[h[0]]['xp'].append(pos);P[h[0]].setdefault('xn',nm);ids.add(h[0])
