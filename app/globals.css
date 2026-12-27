@@ -384,31 +384,10 @@ input.bad{border-color:var(--rd)!important}
 .xpt{background:var(--yl);color:var(--ink);border-radius:20px;font-weight:800}
 .bd.on .bdi{background:var(--yl);color:var(--ink);border-color:var(--yld)}
 /* új főoldal (Gyep) */
-.hrank{display:flex;gap:14px;align-items:center;padding:14px 16px;margin:4px 0 0}
-.hrank .sh{width:56px;height:64px;flex:none}
-.hrank .sh path{fill:var(--yl);stroke:var(--ink);stroke-width:2}.hrank .sh text{font:800 11px var(--f-b);fill:var(--ink)}
-.hrank .m{flex:1}.hrank small{display:block;color:var(--ink2);font-size:13px}.hrank b{display:block;font:800 26px var(--f-d);line-height:1.1}
-.hstreak{display:inline-flex;align-items:center;gap:4px;background:#fff;color:var(--or);border-radius:20px;padding:4px 12px 4px 8px;font-weight:800;border:0}
-.hstreak .ic{color:var(--or)}
-.htiles{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.htile{background:#fff;color:var(--ink);border:0;border-radius:var(--r);box-shadow:0 5px 0 rgba(0,0,0,.14);padding:14px;min-height:156px;display:flex;flex-direction:column;align-items:flex-start;gap:3px;text-align:left;font:inherit;cursor:pointer}
-.htile .gi{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;color:#fff;margin-bottom:8px}
-.htile b{font:800 18px var(--f-d)}.htile small{color:var(--ink2);font-size:13px}
-.htile .go{margin-top:auto;align-self:stretch;text-align:center;background:var(--yl);border-radius:12px;padding:8px 0;font-weight:800;box-shadow:0 4px 0 var(--yld)}
-.htile .dn{margin-top:auto;color:var(--g1);font-weight:800;font-size:15px}
-.hrk{display:block;text-align:center;margin:10px 0 0;color:#fff;font-weight:500;font-size:14px;background:none;border:0;width:100%;cursor:pointer}
-.hrk b{font-weight:800}
-.hbtns{display:flex;gap:12px}
-.hbtn{flex:1;display:flex;align-items:center;gap:10px;padding:16px 14px;border:0;border-radius:var(--r);color:#fff;font:800 16px var(--f-b);cursor:pointer;box-shadow:0 5px 0 rgba(0,0,0,.18)}
-.hbtn.or{background:var(--or)}.hbtn.pu{background:var(--pu)}
-.hlinks{display:flex;gap:18px;margin:10px 2px 0}.hlinks button{background:none;border:0;color:#fff;font:500 15px var(--f-b);padding:6px 0;cursor:pointer}
 .lgi.mono,.mono{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;color:#fff;font-weight:800;font-size:14px;flex:none}
 .rows button.lgrw{gap:12px;align-items:center}
 .rows button.lgrw>span:nth-child(2){flex:1}
 .plc{font:800 26px var(--f-d);color:var(--ink)}.plc.first{color:var(--yld)}
-.hrank{width:100%;text-align:left;font:inherit;cursor:pointer;color:var(--ink)}
-.hrank .xpb{height:10px}
-.htile:disabled{opacity:.6}
 .lbl small{display:inline}
 .clues li{background:#fff;color:var(--ink);border:0;border-radius:var(--r);box-shadow:0 4px 0 rgba(0,0,0,.14);--tx:var(--ink);--mu:var(--ink2)}
 .rnk.big{background:#fff;color:var(--ink);border:0;border-radius:var(--r);box-shadow:0 5px 0 rgba(0,0,0,.14);--tx:var(--ink);--mu:var(--ink2);--ln:#E3EFE6}
@@ -417,7 +396,6 @@ input.bad{border-color:var(--rd)!important}
 .bd .bdi{background:rgba(255,255,255,.15);border-color:rgba(255,255,255,.35);color:#fff}.bdn{color:#fff}
 .pcard{background:#fff;color:var(--ink);border:0;border-radius:var(--r)}
 /* következetes színek (Ádám, 22:42): sárga = fő gomb, lila = Ki vagyok?, kék = átigazolások, narancs = edzés, piros = hiba/törlés, sötétzöld = bajnokság */
-.hbtn.wo{background:#fff;color:var(--or)}
 .rows .mono,.mono{background:var(--ink);color:#fff}
 /* maradék régi elemek */
 .card .pkchips button,.pkchips button{background:#fff;color:var(--ink);border:2px solid #E3EFE6;border-radius:20px}
@@ -438,19 +416,37 @@ td b{font-weight:600}
 form.inp{position:relative}
 form.inp .sug{position:absolute;left:0;right:0;top:calc(100% - 6px);z-index:30;margin-top:0;box-shadow:0 10px 24px rgba(0,0,0,.25)}
 
-/* Folytatod? – félbehagyott játékok a főoldal tetején (2026-12-14) */
-.hres{list-style:none;margin:0 0 24px;padding:0;display:grid;gap:12px}
-.hres li{position:relative}
-.hres-go{width:100%;display:flex;align-items:center;gap:12px;background:#fff;color:var(--ink);border:0;border-radius:var(--r);box-shadow:0 5px 0 rgba(0,0,0,.14);padding:12px 14px 12px 12px;font:inherit;text-align:left;cursor:pointer}
-.hres-go:active{transform:translateY(3px);box-shadow:0 2px 0 rgba(0,0,0,.14)}
-.hres .gi{width:44px;height:44px;flex:none;border-radius:12px;display:grid;place-items:center;color:#fff;background:var(--c)}
+/* Folytatod? – félbehagyott játék egy vékony sorban (2026-12-27) */
+.hres{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:8px}
+.hres li{display:flex;align-items:center;background:rgba(0,0,0,.18);border-radius:var(--r)}
+.hres-go{flex:1;min-width:0;display:flex;align-items:center;gap:10px;min-height:52px;padding:6px 4px 6px 12px;background:none;border:0;color:#fff;font:inherit;text-align:left;cursor:pointer}
+.hres-go>.ic{flex:none}
 .hres .m{flex:1;min-width:0}
-.hres .m b{display:block;font:700 17px var(--f-d);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.hres .m small{display:block;color:var(--ink2);font-size:13px;margin-top:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.hres .pg{display:block;height:6px;border-radius:6px;background:#E3EFE6;margin-top:8px;overflow:hidden}
-.hres .pg i{display:block;height:100%;border-radius:6px;background:var(--c)}
-.hres .pn{flex:none;font:700 17px var(--f-d);color:var(--ink);font-variant-numeric:tabular-nums}
-.hres .play{flex:none;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--yl);color:var(--ink);box-shadow:0 3px 0 var(--yld)}
-.hres .play svg{margin-left:2px}
-.hres-x{position:absolute;top:-8px;right:-6px;width:28px;height:28px;border-radius:50%;border:2px solid #fff;background:var(--ink);color:#fff;display:grid;place-items:center;padding:0;cursor:pointer;box-shadow:0 2px 0 rgba(0,0,0,.18)}
-.hres-x::before{content:"";position:absolute;inset:-8px}
+.hres .m b,.hres .m small{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hres .m b{font:700 15px var(--f-b)}.hres .m small{font-size:13px;opacity:.9}
+.hres .cta{flex:none;font:700 15px var(--f-b)}
+.hres-x{flex:none;width:44px;height:44px;border:0;background:none;color:#fff;display:grid;place-items:center;padding:0;cursor:pointer}
+
+/* Főoldal, Haverok, Játékok (2026-12-27) */
+.hrkc{display:flex;align-items:center;gap:8px;min-height:44px;background:#fff;color:var(--ink);border:0;border-radius:22px;padding:4px 14px 4px 7px;font:inherit;text-align:left;cursor:pointer}
+.hrkc .sh{width:26px;height:30px;flex:none}.hrkc .sh path{fill:var(--yl);stroke:var(--ink);stroke-width:3}.hrkc .sh text{font-weight:800;fill:var(--ink)}
+.hrkc b{display:block;font:700 13px/1.15 var(--f-b);white-space:nowrap}
+.hrkc .xpb{display:block;height:5px;margin-top:4px}.hrkc .xpb i{display:block;height:100%}
+.day{--mu:var(--ink2);background:#fff;color:var(--ink);border-radius:18px;box-shadow:0 5px 0 rgba(0,0,0,.14);padding:16px}
+.day-h{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.day h2{font:800 24px var(--f-d);margin:0;color:var(--ink)}
+.day>p{margin:2px 0 8px;color:var(--ink2);font-size:14px}
+.day-t{flex:none;background:none;border:0;color:var(--ink2);font:500 14px var(--f-b);min-height:44px;margin:-8px 0;padding:0;cursor:pointer}
+.day-r{width:100%;display:flex;align-items:center;gap:12px;padding:10px 0;background:none;border:0;border-top:1px solid #E3EFE6;color:var(--ink);font:inherit;text-align:left;cursor:pointer}
+.day-r .m{flex:1;min-width:0}.day-r b{display:block;font:700 17px var(--f-d)}.day-r small{display:block;color:var(--ink2);font-size:13px}
+.day-r .r{flex:none;color:var(--ink2);font-weight:500;font-size:14px}.day-r .r.ok{color:#157A43;font-weight:700}
+.day .btn{margin-top:8px}.day .btn.o{background:#F0F6F1;box-shadow:0 3px 0 #C9DACD}
+.day-r .gi,.rows.ico .gi{width:42px;height:42px;flex:none;border-radius:12px;display:grid;place-items:center;color:#fff}
+.rows.ico button{gap:12px}.rows.ico button>span:nth-child(2){flex:1;min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:1px}
+.rows.ico .gi .ic,.rows .mono .ic{color:#fff}.rows button.lgrw>.mono{display:grid;place-items:center;gap:0}
+@media (max-width:359px){.logo h1{font-size:22px}.hrkc{padding-right:10px}.hrkc b{font-size:12px}}
+.two{display:flex;gap:10px;margin-top:14px}
+.two button{flex:1;min-height:44px;border:0;border-radius:12px;background:rgba(0,0,0,.18);color:#fff;font:500 15px var(--f-b);cursor:pointer}
+.lbl.first{margin-top:4px}
+.card.live .note{margin:0 0 12px}.card.live .btn+.btn{margin-top:12px}
+.tabbar button{position:relative}.udot{position:absolute;top:8px;left:calc(50% + 8px);width:9px;height:9px;border-radius:50%;background:var(--rd)}
